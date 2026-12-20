@@ -1,0 +1,77 @@
+{
+  "name": "pc-builder-cn",
+  "version": "2.9.2",
+  "private": true,
+  "type": "module",
+  "main": "electron/main.mjs",
+  "description": "Rem装机参谋：自动分析电脑配置、多平台报价均价、按预算与偏好（性能/稳定/颜值/性价比）生成配置单的本地优先软件",
+  "scripts": {
+    "start": "node server.mjs",
+    "desktop": "electron .",
+    "build-data": "node scripts/build-data.mjs",
+    "build-mfg": "node scripts/build-mfg.mjs",
+    "build-web": "node scripts/build-web.mjs",
+    "cli": "node cli.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "dist": "electron-builder --win"
+  },
+  "devDependencies": {
+    "electron": "45.7.0",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "cn.zhuangjicanmou.pcbuilder",
+    "productName": "Rem装机参谋",
+    "artifactName": "Rem装机参谋-Setup-${version}.${ext}",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "electron/**",
+      "server.mjs",
+      "cli.mjs",
+      "lib/**",
+      "public/**",
+      "assets/icon.ico",
+      "data/parts.json",
+      "data/parts.seed.mjs",
+      "data/reference-builds.json",
+      "package.json",
+      "data/market.json",
+      "data/zhuoxing-prices.json",
+      "data/mfg.json",
+      "data/price-baseline.json",
+      "data/wechat-configs.json",
+      "data/price-index.json",
+      "data/user-prices.json",
+      "data/price-check.json",
+      "!node_modules/**",
+      "!**/*.map",
+      "!**/*.md"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "assets/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Rem装机参谋",
+      "artifactName": "Rem装机参谋-Setup-${version}.${ext}"
+    },
+    "electronVersion": "45.7.0",
+    "npmRebuild": false,
+    "asar": true,
+    "asarUnpack": []
+  }
+}

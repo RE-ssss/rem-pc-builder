@@ -1,0 +1,350 @@
+{
+  "updatedAt": "2026-12-17",
+  "meta": {
+    "basis": "作者提供的 Excel 批发基准线",
+    "retailSource": "航业算力 ai.olbaba.com 型号统计日均价（Top 200）",
+    "retailDate": "",
+    "rule": "样本收窄到 ≥2 条自营口径；公开均价/基准价 < 0.90 渠道偏高；0.90–1.38 一致；> 1.38 渠道偏低；spread>1.35 视为分歧区间",
+    "compared": 9
+  },
+  "summary": {
+    "一致": 7,
+    "渠道偏高": 1,
+    "渠道偏低": 1
+  },
+  "items": [
+    {
+      "id": "gpu-rtx5060-8g-techan",
+      "name": "七彩虹 战斧 RTX 5060 8G",
+      "category": "gpu",
+      "channel": 3099,
+      "retailMedian": 2950,
+      "retailRange": [
+        2950,
+        3377
+      ],
+      "spread": 1.14,
+      "samples": 11,
+      "ratio": 0.952,
+      "verdict": "一致",
+      "sampleRows": [
+        {
+          "name": "技嘉 RTX 5060 风魔",
+          "price": 3280,
+          "count": 1
+        },
+        {
+          "name": "PNY RTX 5060 双风扇",
+          "price": 3080,
+          "count": 1
+        },
+        {
+          "name": "RTX 5060 万图师",
+          "price": 2955,
+          "count": 1
+        },
+        {
+          "name": "RTX 5060 冰猎鹰",
+          "price": 2950,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "gpu-rtx5060-8g-ultraw",
+      "name": "七彩虹 iGame RTX 5060 Ultra W OC 8G 白色",
+      "category": "gpu",
+      "channel": 3099,
+      "retailMedian": 2950,
+      "retailRange": [
+        2950,
+        3377
+      ],
+      "spread": 1.14,
+      "samples": 11,
+      "ratio": 0.952,
+      "verdict": "一致",
+      "sampleRows": [
+        {
+          "name": "技嘉 RTX 5060 风魔",
+          "price": 3280,
+          "count": 1
+        },
+        {
+          "name": "PNY RTX 5060 双风扇",
+          "price": 3080,
+          "count": 1
+        },
+        {
+          "name": "RTX 5060 万图师",
+          "price": 2955,
+          "count": 1
+        },
+        {
+          "name": "RTX 5060 冰猎鹰",
+          "price": 2950,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "gpu-rtx5060ti-8g",
+      "name": "微星 RTX 5060 Ti VENTUS 2X 8G",
+      "category": "gpu",
+      "channel": 3700,
+      "retailMedian": 3500,
+      "retailRange": [
+        3333,
+        4833
+      ],
+      "spread": 1.45,
+      "samples": 6,
+      "ratio": 0.946,
+      "verdict": "一致",
+      "sampleRows": [
+        {
+          "name": "PNY RTX 5060 Ti",
+          "price": 4833,
+          "count": 1
+        },
+        {
+          "name": "RTX 5060 Ti Twin",
+          "price": 3500,
+          "count": 1
+        },
+        {
+          "name": "RTX 5060 Ti 双风",
+          "price": 3500,
+          "count": 1
+        },
+        {
+          "name": "RTX 5060 Ti 耀夜 8G",
+          "price": 3500,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "gpu-rtx5060ti-16g-ultraw",
+      "name": "七彩虹 iGame RTX 5060 Ti Ultra W OC 16G 白色",
+      "category": "gpu",
+      "channel": 4599,
+      "retailMedian": 3500,
+      "retailRange": [
+        3333,
+        4950
+      ],
+      "spread": 1.49,
+      "samples": 6,
+      "ratio": 0.761,
+      "verdict": "渠道偏高",
+      "sampleRows": [
+        {
+          "name": "PNY RTX 5060 Ti",
+          "price": 4833,
+          "count": 1
+        },
+        {
+          "name": "RTX 5060 Ti 16G",
+          "price": 4950,
+          "count": 1
+        },
+        {
+          "name": "RTX 5060 Ti Twin",
+          "price": 3500,
+          "count": 1
+        },
+        {
+          "name": "RTX 5060 Ti 双风",
+          "price": 3500,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "gpu-rtx5070-12g",
+      "name": "微星 RTX 5070 VENTUS 3X OC 12G",
+      "category": "gpu",
+      "channel": 6499,
+      "retailMedian": 6400,
+      "retailRange": [
+        5542,
+        7039
+      ],
+      "spread": 1.27,
+      "samples": 17,
+      "ratio": 0.985,
+      "verdict": "一致",
+      "sampleRows": [
+        {
+          "name": "影驰 RTX 5070 圣刃",
+          "price": 5542,
+          "count": 2
+        },
+        {
+          "name": "影驰 RTX 5070 金属大师",
+          "price": 5732,
+          "count": 2
+        },
+        {
+          "name": "PNY RTX 5070 三风",
+          "price": 6100,
+          "count": 1
+        },
+        {
+          "name": "万丽 RTX 5070 三风扇",
+          "price": 6399,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "gpu-rtx5070-12g-white",
+      "name": "七彩虹 iGame RTX 5070 Ultra W OC 12G 白色",
+      "category": "gpu",
+      "channel": 6499,
+      "retailMedian": 6400,
+      "retailRange": [
+        5542,
+        7039
+      ],
+      "spread": 1.27,
+      "samples": 17,
+      "ratio": 0.985,
+      "verdict": "一致",
+      "sampleRows": [
+        {
+          "name": "影驰 RTX 5070 圣刃",
+          "price": 5542,
+          "count": 2
+        },
+        {
+          "name": "影驰 RTX 5070 金属大师",
+          "price": 5732,
+          "count": 2
+        },
+        {
+          "name": "PNY RTX 5070 三风",
+          "price": 6100,
+          "count": 1
+        },
+        {
+          "name": "万丽 RTX 5070 三风扇",
+          "price": 6399,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "gpu-rtx5070ti-16g",
+      "name": "微星 RTX 5070 Ti VENTUS 3X 16G",
+      "category": "gpu",
+      "channel": 7459,
+      "retailMedian": 7102,
+      "retailRange": [
+        6800,
+        7800
+      ],
+      "spread": 1.15,
+      "samples": 5,
+      "ratio": 0.952,
+      "verdict": "一致",
+      "sampleRows": [
+        {
+          "name": "PNY RTX 5070 Ti",
+          "price": 7800,
+          "count": 1
+        },
+        {
+          "name": "RTX 5070 Ti 三风扇 16G",
+          "price": 6800,
+          "count": 1
+        },
+        {
+          "name": "RTX 5070 Ti 凤凰 16G",
+          "price": 7000,
+          "count": 1
+        },
+        {
+          "name": "RTX 5070 Ti 猎鹰 16G",
+          "price": 7102,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "gpu-rtx5080-16g",
+      "name": "微星 RTX 5080 GAMING TRIO OC 16G",
+      "category": "gpu",
+      "channel": 14309,
+      "retailMedian": 13625,
+      "retailRange": [
+        11255,
+        15950
+      ],
+      "spread": 1.42,
+      "samples": 12,
+      "ratio": 0.952,
+      "verdict": "一致",
+      "sampleRows": [
+        {
+          "name": "英伟达 RTX 5080 涡轮 16G",
+          "price": 13500,
+          "count": 2
+        },
+        {
+          "name": "RTX 5080 涡轮",
+          "price": 13240,
+          "count": 2
+        },
+        {
+          "name": "技嘉 RTX 5080 魔鹰",
+          "price": 12000,
+          "count": 1
+        },
+        {
+          "name": "RTX 5080 超级雕",
+          "price": 15100,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "gpu-rtx5090-32g",
+      "name": "微星 RTX 5090 SUPRIM 32G",
+      "category": "gpu",
+      "channel": 24399,
+      "retailMedian": 48050,
+      "retailRange": [
+        39900,
+        57500
+      ],
+      "spread": 1.44,
+      "samples": 4,
+      "ratio": 1.969,
+      "verdict": "渠道偏低",
+      "sampleRows": [
+        {
+          "name": "英伟达 RTX 5090 32G 涡轮",
+          "price": 49900,
+          "count": 2
+        },
+        {
+          "name": "RTX 5090",
+          "price": 46200,
+          "count": 2
+        },
+        {
+          "name": "英伟达 RTX 5090 32G 单涡轮双宽",
+          "price": 39900,
+          "count": 1
+        },
+        {
+          "name": "英伟达 RTX5090 32G 单涡轮 双宽",
+          "price": 57500,
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

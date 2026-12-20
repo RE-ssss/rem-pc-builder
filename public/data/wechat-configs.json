@@ -1,0 +1,520 @@
+{
+  "meta": {
+    "source": "微信小程序（装机DIY助手 / 装机喵）",
+    "collectedAt": "2026-12-17",
+    "note": "装机猫-PCDIY电脑装机助手 小程序「TOP榜」全部 10 条配置（TOP 1–TOP 10，列表底部显示“没有更多了”）。逐条打开详情页读取“配置清单”。该小程序未提供游戏/办公/生产力用途标签，故 usage 留空；详情页不显示单件配件价格，故 price 均为 null；第 7 条清单未列内存、第 10 条清单未列显卡（页面原样，未补造）。",
+    "count": 10
+  },
+  "configs": [
+    {
+      "source": "装机猫",
+      "title": "#12600KF+RTX5060#",
+      "total": 8800,
+      "usage": null,
+      "collectedAt": "2026-12-17",
+      "note": "9 个配件",
+      "parts": [
+        {
+          "category": "cpu",
+          "name": "Intel Core i5 12600KF",
+          "price": null
+        },
+        {
+          "category": "mb",
+          "name": "铭瑄 MS-B760M D4 WIFI 挑战者",
+          "price": null
+        },
+        {
+          "category": "ram",
+          "name": "阿斯加特 32GB(16x2) DDR4 3600 海力士CJR C18 金伦加-黑橙甲 TUF联名",
+          "price": null
+        },
+        {
+          "category": "gpu",
+          "name": "七彩虹 RTX5060 8GB DUO 战斧",
+          "price": null
+        },
+        {
+          "category": "ssd",
+          "name": "宏碁掠夺者 GM7 1TB 读速7200MB/s",
+          "price": null
+        },
+        {
+          "category": "psu",
+          "name": "酷冷至尊 雷霆650W 黑色",
+          "price": null
+        },
+        {
+          "category": "cooler",
+          "name": "红戟风冷/A6L 黑化版（双塔六热管 ARGB 双平台）",
+          "price": null
+        },
+        {
+          "category": "fan",
+          "name": "PCDIY棱镜5S定制版机箱风扇 黑色反叶 ×3",
+          "price": null
+        },
+        {
+          "category": "fan",
+          "name": "PCDIY棱镜5S定制版机箱风扇 黑色正叶 ×6",
+          "price": null
+        }
+      ]
+    },
+    {
+      "source": "装机猫",
+      "title": "#5600GT刚需应急#",
+      "total": 3099,
+      "usage": null,
+      "collectedAt": "2026-12-17",
+      "note": "7 个配件",
+      "parts": [
+        {
+          "category": "cpu",
+          "name": "AMD Ryzen5 5600GT",
+          "price": null
+        },
+        {
+          "category": "mb",
+          "name": "微星 A520M-A PRO DDR4",
+          "price": null
+        },
+        {
+          "category": "ram",
+          "name": "阿斯加特 16GB(8x2) DDR4 3200频 金伦加-黑橙甲 TUF联名款",
+          "price": null
+        },
+        {
+          "category": "ssd",
+          "name": "宏碁 N3500 512G 读速3500MB/s 暗影骑士龙",
+          "price": null
+        },
+        {
+          "category": "psu",
+          "name": "酷冷至尊 雷霆650W 黑色",
+          "price": null
+        },
+        {
+          "category": "cooler",
+          "name": "红戟 红戟A4 新品台式机 炫彩4热管CPU散热器高性能散热器电脑风扇 红戟风冷/A4（单塔四热管 幻彩 AMD平台）",
+          "price": null
+        },
+        {
+          "category": "case",
+          "name": "红戟机箱/M7 黑色",
+          "price": null
+        }
+      ]
+    },
+    {
+      "source": "装机猫",
+      "title": "#5700X+RTX5060#",
+      "total": 7599,
+      "usage": null,
+      "collectedAt": "2026-12-17",
+      "note": "值大师 1013572 分，AI 算力 19.18，3D MARK 13735；9 个配件",
+      "parts": [
+        {
+          "category": "cpu",
+          "name": "AMD 锐龙7 5700X 8核16线程",
+          "price": null
+        },
+        {
+          "category": "mb",
+          "name": "华硕（ASUS）PRIME B550M-K ARGB",
+          "price": null
+        },
+        {
+          "category": "ram",
+          "name": "阿斯加特 16GB(8x2) DDR4 3200频 金伦加-黑橙甲 TUF联名款",
+          "price": null
+        },
+        {
+          "category": "gpu",
+          "name": "七彩虹 RTX5060 8GB DUO 战斧",
+          "price": null
+        },
+        {
+          "category": "ssd",
+          "name": "宏碁掠夺者 GM7 1TB 读速7200MB/s",
+          "price": null
+        },
+        {
+          "category": "psu",
+          "name": "酷冷至尊 雷霆650W 黑色",
+          "price": null
+        },
+        {
+          "category": "cooler",
+          "name": "乔思伯 CR-1400EVO ARGB 单塔四热管 黑",
+          "price": null
+        },
+        {
+          "category": "case",
+          "name": "航嘉 S900 沙尘暴 无立柱 海景房 黑",
+          "price": null
+        },
+        {
+          "category": "fan",
+          "name": "玩嘉 棱镜四代ARGB黑色正向风扇 ×7",
+          "price": null
+        }
+      ]
+    },
+    {
+      "source": "装机猫",
+      "title": "#14600KF+RTX5060#",
+      "total": 8488,
+      "usage": null,
+      "collectedAt": "2026-12-17",
+      "note": "值大师 1695755 分，AI 算力 19.18，3D MARK 13735；7 个配件",
+      "parts": [
+        {
+          "category": "cpu",
+          "name": "Intel Core i5 14600KF",
+          "price": null
+        },
+        {
+          "category": "mb",
+          "name": "微星 PRO B760M-A WIFI DDR4 II",
+          "price": null
+        },
+        {
+          "category": "ram",
+          "name": "阿斯加特 32GB(16x2) DDR4 3200频 金伦加-黑橙甲 TUF联名款",
+          "price": null
+        },
+        {
+          "category": "gpu",
+          "name": "七彩虹 RTX5060 8GB DUO 战斧",
+          "price": null
+        },
+        {
+          "category": "ssd",
+          "name": "宏碁 N3500 512G 读速3500MB/s 暗影骑士龙",
+          "price": null
+        },
+        {
+          "category": "psu",
+          "name": "酷冷至尊 雷霆650W 黑色",
+          "price": null
+        },
+        {
+          "category": "cooler",
+          "name": "红戟风冷/A6L 黑化版（双塔六热管 ARGB 双平台）",
+          "price": null
+        }
+      ]
+    },
+    {
+      "source": "装机猫",
+      "title": "#12400F+RTX5060#",
+      "total": 7499,
+      "usage": null,
+      "collectedAt": "2026-12-17",
+      "note": "值大师 1521125 分，AI 算力 19.18，3D MARK 13735；8 个配件",
+      "parts": [
+        {
+          "category": "cpu",
+          "name": "INTEL CPU/I5 12400F（4.4GHz 六核心十二线程）",
+          "price": null
+        },
+        {
+          "category": "mb",
+          "name": "华硕 PRIME H610M-K D4 ARGB",
+          "price": null
+        },
+        {
+          "category": "ram",
+          "name": "阿斯加特 16GB(8x2) DDR4 3200频 金伦加-黑橙甲 TUF联名款",
+          "price": null
+        },
+        {
+          "category": "gpu",
+          "name": "七彩虹 RTX5060 8GB DUO 战斧",
+          "price": null
+        },
+        {
+          "category": "ssd",
+          "name": "宏碁掠夺者 GM7 1TB 读速7200MB/s",
+          "price": null
+        },
+        {
+          "category": "psu",
+          "name": "酷冷至尊 雷霆650W 黑色",
+          "price": null
+        },
+        {
+          "category": "cooler",
+          "name": "乔思伯 CR-1400 单塔四热管 幻彩 黑",
+          "price": null
+        },
+        {
+          "category": "case",
+          "name": "航嘉 S900 沙尘暴 无立柱 海景房 黑",
+          "price": null
+        }
+      ]
+    },
+    {
+      "source": "装机猫",
+      "title": "#14600KF+B760#",
+      "total": 9799,
+      "usage": null,
+      "collectedAt": "2026-12-17",
+      "note": "值大师 1931815 分，AI 算力 19.16，3D MARK 13735；9 个配件",
+      "parts": [
+        {
+          "category": "cpu",
+          "name": "Intel Core i5 14600KF",
+          "price": null
+        },
+        {
+          "category": "mb",
+          "name": "微星 PRO B760M-A WIFI DDR4 II",
+          "price": null
+        },
+        {
+          "category": "ram",
+          "name": "阿斯加特 32GB(16x2) DDR4 3600 海力士CJR C18 金伦加-黑橙甲 TUF联名",
+          "price": null
+        },
+        {
+          "category": "gpu",
+          "name": "七彩虹 RTX5060 8GB DUO 战斧",
+          "price": null
+        },
+        {
+          "category": "ssd",
+          "name": "宏碁掠夺者 GM7 1TB 读速7200MB/s",
+          "price": null
+        },
+        {
+          "category": "psu",
+          "name": "航嘉 GX650M 650W 金牌全模 黑色",
+          "price": null
+        },
+        {
+          "category": "cooler",
+          "name": "钛坦水冷/SJ-A090-360（黑 ARGB 双平台 S523）",
+          "price": null
+        },
+        {
+          "category": "fan",
+          "name": "玩嘉 棱镜四代ARGB黑色正向风扇 ×3",
+          "price": null
+        },
+        {
+          "category": "fan",
+          "name": "玩嘉 棱镜四代ARGB黑色反向风扇 ×3",
+          "price": null
+        }
+      ]
+    },
+    {
+      "source": "装机猫",
+      "title": "#14600KF+Z790#",
+      "total": 12999,
+      "usage": null,
+      "collectedAt": "2026-12-17",
+      "note": "值大师 1733139 分，AI 算力 19.18，3D MARK 13735；8 个配件；页面配件清单未列内存。",
+      "parts": [
+        {
+          "category": "cpu",
+          "name": "Intel Core i5 14600KF",
+          "price": null
+        },
+        {
+          "category": "mb",
+          "name": "技嘉 Z790M AORUS ELITE AX DDR5 小雕",
+          "price": null
+        },
+        {
+          "category": "gpu",
+          "name": "七彩虹 RTX5060 8GB DUO 战斧",
+          "price": null
+        },
+        {
+          "category": "ssd",
+          "name": "宏碁掠夺者 GM7 1TB 读速7200MB/s",
+          "price": null
+        },
+        {
+          "category": "psu",
+          "name": "航嘉 GX650M 650W 金牌全模 黑色",
+          "price": null
+        },
+        {
+          "category": "cooler",
+          "name": "酷冷至尊 冰神 B360LCD 水冷散热器 黑色",
+          "price": null
+        },
+        {
+          "category": "case",
+          "name": "爱国者 星璨岚 屏显版 海景房 黑色",
+          "price": null
+        },
+        {
+          "category": "fan",
+          "name": "丛林豹 棱镜4代RS Ultra【黑色正叶】 ×3",
+          "price": null
+        }
+      ]
+    },
+    {
+      "source": "装机猫",
+      "title": "#9700X+RTX5060#",
+      "total": 12999,
+      "usage": null,
+      "collectedAt": "2026-12-17",
+      "note": "值大师 1990567 分，AI 算力 19.18，3D MARK 13735；8 个配件",
+      "parts": [
+        {
+          "category": "cpu",
+          "name": "AMD Ryzen7 9700X",
+          "price": null
+        },
+        {
+          "category": "mb",
+          "name": "华硕 TUF GAMING B650EM-PLUS WIFI 重炮手",
+          "price": null
+        },
+        {
+          "category": "ram",
+          "name": "阿斯加特 32G(16Gx2) 6000 C28 A-die RGB 女武神·瓦尔基里Ⅱ代 黑",
+          "price": null
+        },
+        {
+          "category": "gpu",
+          "name": "七彩虹 RTX5060 8GB DUO 战斧",
+          "price": null
+        },
+        {
+          "category": "ssd",
+          "name": "宏碁掠夺者 GM7 1TB 读速7200MB/s",
+          "price": null
+        },
+        {
+          "category": "psu",
+          "name": "酷冷至尊 GX GOLD 750 Plus ATX3.1 金牌全模",
+          "price": null
+        },
+        {
+          "category": "cooler",
+          "name": "酷冷至尊 冰神 B360LCD 水冷散热器 黑色",
+          "price": null
+        },
+        {
+          "category": "case",
+          "name": "酷冷至尊 elite 神殿600 ATX 海景房机箱 黑色 一体曲面玻璃",
+          "price": null
+        }
+      ]
+    },
+    {
+      "source": "装机猫",
+      "title": "#7800X3D+RTX5060TI#",
+      "total": 14688,
+      "usage": null,
+      "collectedAt": "2026-12-17",
+      "note": "值大师 1889085 分，AI 算力 23.7，3D MARK 15926；8 个配件",
+      "parts": [
+        {
+          "category": "cpu",
+          "name": "AMD Ryzen7 7800X3D",
+          "price": null
+        },
+        {
+          "category": "mb",
+          "name": "华硕 TUF GAMING B850M-PLUS WIFI7 重炮手",
+          "price": null
+        },
+        {
+          "category": "ram",
+          "name": "阿斯加特 32G(16Gx2) 6000 C28 A-die RGB 女武神·瓦尔基里Ⅱ代 黑",
+          "price": null
+        },
+        {
+          "category": "gpu",
+          "name": "七彩虹 RTX5060Ti 战斧 豪华版 8G 战斧豪华版 V2",
+          "price": null
+        },
+        {
+          "category": "ssd",
+          "name": "宏碁掠夺者 GM7 1TB 读速7200MB/s",
+          "price": null
+        },
+        {
+          "category": "psu",
+          "name": "酷冷至尊 GX GOLD 750 Plus ATX3.1 金牌全模",
+          "price": null
+        },
+        {
+          "category": "cooler",
+          "name": "瓦尔基里 B360-GT VK 一体式水冷散热器 黑色",
+          "price": null
+        },
+        {
+          "category": "case",
+          "name": "爱国者 星璨 辰 +副屏版 黑色套装",
+          "price": null
+        }
+      ]
+    },
+    {
+      "source": "装机猫",
+      "title": "#9800X3D+RTX5080#",
+      "total": 31666,
+      "usage": null,
+      "collectedAt": "2026-12-17",
+      "note": "值大师 1518001 分，AI 算力 0，3D MARK 0；9 个配件；页面配件清单未列显卡。",
+      "parts": [
+        {
+          "category": "cpu",
+          "name": "AMD Ryzen7 9800X3D",
+          "price": null
+        },
+        {
+          "category": "mb",
+          "name": "华硕 TUF GAMING B850M-PLUS WIFI7 重炮手",
+          "price": null
+        },
+        {
+          "category": "ram",
+          "name": "阿斯加特 32G(16Gx2) 6000 C28 A-die RGB 女武神·瓦尔基里Ⅱ代 黑",
+          "price": null
+        },
+        {
+          "category": "ssd",
+          "name": "宏碁掠夺者 GM7 1TB 读速7200MB/s",
+          "price": null
+        },
+        {
+          "category": "psu",
+          "name": "酷冷至尊 GX GOLD 850 Plus ATX3.1 金牌全模",
+          "price": null
+        },
+        {
+          "category": "cooler",
+          "name": "瓦尔基里 B360-GT VK 一体式水冷散热器 黑色",
+          "price": null
+        },
+        {
+          "category": "case",
+          "name": "爱国者 星璨 辰 +副屏版 黑色套装",
+          "price": null
+        },
+        {
+          "category": "fan",
+          "name": "丛林豹 棱镜4代RS Ultra【黑色正叶】 ×5",
+          "price": null
+        },
+        {
+          "category": "fan",
+          "name": "丛林豹 棱镜4代RS Ultra【黑色反叶】 ×3",
+          "price": null
+        }
+      ]
+    }
+  ]
+}

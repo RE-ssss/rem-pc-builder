@@ -1,0 +1,152 @@
+/* ==========================================================================
+   Rem装机参谋 · 2.7 设计令牌（Design Tokens）
+   Liquid Glass 参数、色板、字号、间距、圆角、层级、动效全部集中于此。
+   禁止在其它样式里硬编码这些值；组件只引用 var(--token)。
+   ========================================================================== */
+
+:root {
+  /* ---------- 色彩：沿用既有蓝白体系（仅做明度/透明度/渐变延展） ---------- */
+  --c-bg-0: #eef4fd;
+  --c-bg-1: #f6f9ff;
+  --c-ink-0: #0b1730;
+  --c-ink-1: #1e3a5f;
+  --c-ink-2: #41587a;
+  --c-ink-3: #64748b;
+  --c-ink-4: #94a3b8;
+
+  --c-blue-700: #1d4ed8;
+  --c-blue-600: #2563eb;
+  --c-blue-500: #3b82f6;
+  --c-blue-400: #60a5fa;
+  --c-blue-300: #93c5fd;
+  --c-blue-200: #bfdbfe;
+  --c-blue-100: #dbeafe;
+  --c-blue-050: #eff6ff;
+  --c-navy-900: #0f172a;
+  --c-navy-800: #15233b;
+
+  --c-ok: #1d4ed8;      /* 语义色保持蓝系，不用绿 */
+  --c-bad: #1e3a8a;
+  --c-warn: #64748b;
+  --c-line: rgba(37, 99, 235, .16);
+  --c-line-strong: rgba(37, 99, 235, .28);
+
+  /* ---------- 字体：思源黑体（Noto Sans SC 为同源 OFL 发行版） ---------- */
+  --font-sans: "Noto Sans SC", "Source Han Sans SC", "Noto Sans CJK SC", "Microsoft YaHei UI", sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Mono", "Consolas", ui-monospace, monospace;
+
+  --fs-11: 11px;
+  --fs-12: 12px;
+  --fs-13: 13px;
+  --fs-14: 14px;
+  --fs-16: 16px;
+  --fs-18: 18px;
+  --fs-22: 22px;
+  --fs-28: 28px;
+  --fs-36: 36px;
+  --fs-48: 48px;
+
+  --lh-tight: 1.25;
+  --lh-body: 1.6;
+
+  /* ---------- 间距：4 / 8 倍数 ---------- */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 20px;
+  --sp-6: 24px;
+  --sp-8: 32px;
+  --sp-10: 40px;
+  --sp-12: 48px;
+  --sp-16: 64px;
+
+  /* ---------- 圆角：外大内小成体系 ---------- */
+  --r-xs: 8px;
+  --r-sm: 12px;
+  --r-md: 16px;
+  --r-lg: 22px;
+  --r-xl: 28px;
+  --r-2xl: 34px;
+  --r-pill: 999px;
+
+  /* ---------- Liquid Glass（四类参数：specularity / blur / translucency / shadow） ---------- */
+  --glass-specularity: .55;     /* 内高光强度 */
+  --glass-blur: 26px;           /* 背板模糊 */
+  --glass-saturate: 1.7;
+  --glass-translucency: .58;    /* 填充透明度（0.5~0.7 为 Regular） */
+  --glass-shadow: 0 24px 60px rgba(23, 58, 120, .18), 0 2px 8px rgba(23, 58, 120, .08);
+  --glass-shadow-strong: 0 32px 90px rgba(17, 45, 96, .26), 0 4px 14px rgba(17, 45, 96, .10);
+  --glass-tint: 255, 255, 255;
+  --glass-edge: rgba(255, 255, 255, .72);
+  --glass-inner: inset 0 1px 0 rgba(255, 255, 255, .85), inset 0 -1px 0 rgba(255, 255, 255, .28);
+  --glass-sheen: linear-gradient(115deg, rgba(255,255,255,.55) 0%, rgba(255,255,255,0) 32%, rgba(255,255,255,0) 68%, rgba(255,255,255,.30) 100%);
+
+  /* 内容层（非玻璃）填充 */
+  --surface: #ffffff;
+  --surface-soft: #f3f7fe;
+  --surface-tint: #e9f1fd;
+
+  /* ---------- 层级 ---------- */
+  --z-ambient: 0;
+  --z-base: 10;
+  --z-sticky: 40;
+  --z-sidebar: 60;
+  --z-bottombar: 70;
+  --z-popover: 90;
+  --z-modal: 120;
+  --z-toast: 200;
+
+  /* ---------- 动效 ---------- */
+  --ease-liquid: cubic-bezier(.22, .8, .24, 1);
+  --ease-out: cubic-bezier(.16, 1, .3, 1);
+  --dur-1: 120ms;
+  --dur-2: 180ms;
+  --dur-3: 260ms;
+  --dur-4: 420ms;
+  --dur-float: 7.5s;
+
+  /* ---------- 布局 ---------- */
+  --sidebar-w: 312px;
+  --topbar-h: 64px;
+  --bottombar-h: 68px;
+  --content-max: 1480px;
+
+  /* ---------- 可访问性降级 ---------- */
+  --a11y-opacity-boost: 0;
+}
+
+/* 减少透明度：提高填充不透明度、减弱模糊，保证对比度 */
+html[data-reduce-transparency="1"] {
+  --glass-translucency: .94;
+  --glass-blur: 6px;
+  --glass-shadow: 0 10px 24px rgba(23, 58, 120, .14);
+  --glass-edge: rgba(255, 255, 255, .95);
+}
+
+/* 减少动态效果：关掉动画与过渡 */
+html[data-reduce-motion="1"] *,
+html[data-reduce-motion="1"] *::before,
+html[data-reduce-motion="1"] *::after {
+  animation-duration: .001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: .001ms !important;
+  scroll-behavior: auto !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: .001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .001ms !important;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  :root {
+    --glass-translucency: .94;
+    --glass-blur: 6px;
+  }
+}

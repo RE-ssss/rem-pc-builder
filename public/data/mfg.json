@@ -1,0 +1,937 @@
+{
+ "meta": {
+  "title": "厂家用料分析",
+  "updatedAt": "2026-12-17T08:51:00.051Z",
+  "note": "规格取自Excel 报价单 2026-12-13 报价单中厂家公示字段（供电相数/内存插槽/网卡/显存/位宽/建议电源/尺寸）；颗粒、主控、电容等用料另引官方页面与公开拆解，逐条标注可信度。官方未公示的一律写「未公示」，不推测；同型号不同批次用料可能变化，以实物为准。",
+  "sources": [
+   {
+    "name": "作者提供的 Excel 报价单",
+    "url": ""
+   },
+   {
+    "name": "长江存储官方 TiPlus7100 产品页",
+    "url": "https://www.ymtc.com/cn/products/43.html?cat=41"
+   },
+   {
+    "name": "快科技 TiPlus7100 主控拆解",
+    "url": "https://news.mydrivers.com/1/872/872007.htm"
+   },
+   {
+    "name": "ZOL TiPlus7100 / 990 PRO 评测",
+    "url": "https://diy.zol.com.cn/1281/12813126.html"
+   },
+   {
+    "name": "三星半导体消费级存储",
+    "url": "https://semiconductor.samsung.com/cn/consumer-storage/"
+   },
+   {
+    "name": "新浪众测 银爵 DDR5 6400 海力士 A-die（料号 H5CG48AGBD）",
+    "url": "https://zhongce.sina.com.cn/article/view/166582/"
+   },
+   {
+    "name": "什么值得买 银爵 DDR5 长鑫颗粒版 72h 烤机",
+    "url": "https://post.smzdm.com/p/a95mp2np/"
+   },
+   {
+    "name": "少数派 银爵国产颗粒 DDR5 调试与超频",
+    "url": "https://sspai.com/post/95171"
+   },
+   {
+    "name": "海韵官方产品页",
+    "url": "https://seasonic.com/zh/power-supplies/"
+   }
+  ]
+ },
+ "entries": [
+  {
+   "id": "ssd-nvme-1tb-gen4",
+   "category": "ssd",
+   "product": "致态 TiPlus7100 1TB",
+   "vendor": "致态",
+   "verdict": "长江存储自产 TLC + 联芸 MAP1602 无缓主控，HMB 借系统内存做缓存；单面 2 颗粒",
+   "note": "参考价 ¥999（Excel 报价单（威刚 S30 1TB ¥1009 参考））。颗粒为长江存储晶栈 Xtacking 3.0；无独立 DRAM 缓存，4K 随机弱于带缓存盘，顺序读写与温控更好，5 年质保。",
+   "confidence": "高（官方规格 + 多家拆解一致）；报价单未收录该型号规格",
+   "sources": [
+    {
+     "name": "长江存储官方 TiPlus7100 产品页",
+     "url": "https://www.ymtc.com/cn/products/43.html?cat=41"
+    },
+    {
+     "name": "快科技 TiPlus7100 主控拆解",
+     "url": "https://news.mydrivers.com/1/872/872007.htm"
+    },
+    {
+     "name": "ZOL TiPlus7100 / 990 PRO 评测",
+     "url": "https://diy.zol.com.cn/1281/12813126.html"
+    }
+   ]
+  },
+  {
+   "id": "ssd-nvme-2tb-gen4",
+   "category": "ssd",
+   "product": "致态 TiPlus7100 2TB",
+   "vendor": "致态",
+   "verdict": "同 1TB 方案（长江存储 TLC + MAP1602 无缓），2TB 为双面颗粒",
+   "note": "参考价 ¥1899（折算参考（1TB 价 ×1.9））。双面颗粒不适合超薄本；台式机无影响。",
+   "confidence": "高；报价单未收录该型号规格",
+   "sources": [
+    {
+     "name": "长江存储官方 TiPlus7100 产品页",
+     "url": "https://www.ymtc.com/cn/products/43.html?cat=41"
+    },
+    {
+     "name": "快科技 TiPlus7100 主控拆解",
+     "url": "https://news.mydrivers.com/1/872/872007.htm"
+    },
+    {
+     "name": "ZOL TiPlus7100 / 990 PRO 评测",
+     "url": "https://diy.zol.com.cn/1281/12813126.html"
+    }
+   ]
+  },
+  {
+   "id": "ssd-nvme-1tb-990pro",
+   "category": "ssd",
+   "product": "三星 990 PRO 1TB",
+   "vendor": "SAMSUNG",
+   "verdict": "三星自研 Pascal 主控 + 第七代 V-NAND TLC，带 LPDDR4 独立缓存",
+   "note": "参考价 ¥1099（折算参考（S50 Pro 1TB 渠道 ¥1039））。原厂颗粒 + 原厂主控，随机与能效 PCIe4.0 第一梯队；比国产方案贵约 10%。",
+   "confidence": "高（官方 + 评测拆解）",
+   "sources": [
+    {
+     "name": "三星半导体消费级存储",
+     "url": "https://semiconductor.samsung.com/cn/consumer-storage/"
+    },
+    {
+     "name": "长江存储官方 TiPlus7100 产品页",
+     "url": "https://www.ymtc.com/cn/products/43.html?cat=41"
+    },
+    {
+     "name": "快科技 TiPlus7100 主控拆解",
+     "url": "https://news.mydrivers.com/1/872/872007.htm"
+    },
+    {
+     "name": "ZOL TiPlus7100 / 990 PRO 评测",
+     "url": "https://diy.zol.com.cn/1281/12813126.html"
+    },
+    {
+     "name": "Excel 报价单《内存硬盘、U盘》第 176 行",
+     "url": ""
+    }
+   ],
+   "zx": {
+    "id": "zx-663",
+    "name": "三星990 PRO 1TB PCIE4.0 NVME M.2 6900/7450MB/S固态硬盘",
+    "price": 1430,
+    "priceText": "特价：1430",
+    "sheet": "内存硬盘、U盘",
+    "row": 176,
+    "inStock": false
+   },
+   "specs": []
+  },
+  {
+   "id": "ssd-nvme-2tb-990pro",
+   "category": "ssd",
+   "product": "三星 990 PRO 2TB",
+   "vendor": "SAMSUNG",
+   "verdict": "与 1TB 同方案，2TB 单面颗粒",
+   "note": "参考价 ¥2099（未公示）。单面设计，主板第二条 M.2 也放得下。",
+   "confidence": "高",
+   "sources": [
+    {
+     "name": "三星半导体消费级存储",
+     "url": "https://semiconductor.samsung.com/cn/consumer-storage/"
+    },
+    {
+     "name": "长江存储官方 TiPlus7100 产品页",
+     "url": "https://www.ymtc.com/cn/products/43.html?cat=41"
+    },
+    {
+     "name": "快科技 TiPlus7100 主控拆解",
+     "url": "https://news.mydrivers.com/1/872/872007.htm"
+    },
+    {
+     "name": "ZOL TiPlus7100 / 990 PRO 评测",
+     "url": "https://diy.zol.com.cn/1281/12813126.html"
+    },
+    {
+     "name": "Excel 报价单《内存硬盘、U盘》第 177 行",
+     "url": ""
+    }
+   ],
+   "zx": {
+    "id": "zx-666",
+    "name": "三星990 PRO 2TB PCIE4.0 NVME M.2 6900/7450MS/S固态硬盘",
+    "price": 2330,
+    "priceText": "特价：2330",
+    "sheet": "内存硬盘、U盘",
+    "row": 177,
+    "inStock": false
+   },
+   "specs": []
+  },
+  {
+   "id": "ssd-nvme-1tb-gen5",
+   "category": "ssd",
+   "product": "三星 9100 PRO 1TB",
+   "vendor": "SAMSUNG",
+   "verdict": "三星 PCIe5.0 旗舰，自研主控 + 第八代 V-NAND，带独立缓存",
+   "note": "参考价 ¥1425（Excel 报价单 渠道价）。顺序读约 14.8GB/s；发热大，必须配散热马甲。",
+   "confidence": "中高（官方规格）",
+   "sources": [
+    {
+     "name": "三星半导体消费级存储",
+     "url": "https://semiconductor.samsung.com/cn/consumer-storage/"
+    },
+    {
+     "name": "Excel 报价单《内存硬盘、U盘》第 179 行",
+     "url": ""
+    }
+   ],
+   "zx": {
+    "id": "zx-670",
+    "name": "三星9100PRO 1T PCIE 5.0/M.2 13300/14700MB/S固态硬盘",
+    "price": 1425,
+    "priceText": "特价：1425",
+    "sheet": "内存硬盘、U盘",
+    "row": 179,
+    "inStock": true
+   },
+   "specs": []
+  },
+  {
+   "id": "ssd-nvme-2tb-gen5",
+   "category": "ssd",
+   "product": "三星 9100 PRO 2TB",
+   "vendor": "SAMSUNG",
+   "verdict": "同 9100 PRO 1TB 方案",
+   "note": "参考价 ¥2585（Excel 报价单 渠道价）。PCIe5.0 盘建议只装直连 CPU 的 M.2 槽。",
+   "confidence": "中高",
+   "sources": [
+    {
+     "name": "三星半导体消费级存储",
+     "url": "https://semiconductor.samsung.com/cn/consumer-storage/"
+    },
+    {
+     "name": "Excel 报价单《内存硬盘、U盘》第 180 行",
+     "url": ""
+    }
+   ],
+   "zx": {
+    "id": "zx-673",
+    "name": "三星 9100PRO 2T PCIE 5.0/M.2 13400/14700MB/S固态硬盘",
+    "price": 2585,
+    "priceText": "2585",
+    "sheet": "内存硬盘、U盘",
+    "row": 180,
+    "inStock": true
+   },
+   "specs": []
+  },
+  {
+   "id": "ssd-sata-1tb",
+   "category": "ssd",
+   "product": "金士顿 A400 1TB SATA",
+   "vendor": "Kingston",
+   "verdict": "SATA3 入门盘，主控与颗粒为金士顿自封装，官方未公示具体颗粒型号",
+   "note": "参考价 ¥899（折算参考（渠道 SATA 1TB 约 ¥900））。只适合仓库盘/老机升级；同价 NVMe 快 10 倍以上。",
+   "confidence": "中（官方未公示颗粒）；报价单未收录该型号规格",
+   "sources": [
+    {
+     "name": "金士顿 A400 产品页",
+     "url": "https://www.kingston.com/cn/ssd/a400-solid-state-drive"
+    }
+   ]
+  },
+  {
+   "id": "ram-ddr5-32g-6000-silver",
+   "category": "ram",
+   "product": "金百达 银爵 32GB(16G×2) DDR5 6000",
+   "vendor": "KingBank",
+   "verdict": "海力士 A-die 与长鑫颗粒两个版本并行出货，同型号不同批次颗粒可能不同，以实物丝印为准",
+   "note": "参考价 ¥2950（vramglass 12-17 DDR5-6000 32GB 行情）。A-die 版（料号 H5CG48AGBD）超频空间大；长鑫版 6000 CL36 默认稳、超频余量小。铝合金马甲，XMP3.0/EXPO，AMD B650 部分板需手动开 EXPO。",
+   "confidence": "中高（多篇拆解，但批次混发）；报价单未收录该型号规格",
+   "sources": [
+    {
+     "name": "新浪众测 银爵 DDR5 6400 海力士 A-die（料号 H5CG48AGBD）",
+     "url": "https://zhongce.sina.com.cn/article/view/166582/"
+    },
+    {
+     "name": "什么值得买 银爵 DDR5 长鑫颗粒版 72h 烤机",
+     "url": "https://post.smzdm.com/p/a95mp2np/"
+    },
+    {
+     "name": "少数派 银爵国产颗粒 DDR5 调试与超频",
+     "url": "https://sspai.com/post/95171"
+    }
+   ]
+  },
+  {
+   "id": "ram-ddr5-16g-6000-silver",
+   "category": "ram",
+   "product": "金百达 银爵 16GB(8G×2) DDR5 6000",
+   "vendor": "KingBank",
+   "verdict": "同银爵 DDR5 系列 8G×2 套条，颗粒批次同上（海力士 A-die / 长鑫）",
+   "note": "参考价 ¥1659（折算参考（5600 折算价 + 6000 溢价））。8G×2 在 DDR5 平台带宽利用率不如 16G×2，预算够优先 32G 套条。",
+   "confidence": "中高；报价单未收录该型号规格",
+   "sources": [
+    {
+     "name": "新浪众测 银爵 DDR5 6400 海力士 A-die（料号 H5CG48AGBD）",
+     "url": "https://zhongce.sina.com.cn/article/view/166582/"
+    },
+    {
+     "name": "什么值得买 银爵 DDR5 长鑫颗粒版 72h 烤机",
+     "url": "https://post.smzdm.com/p/a95mp2np/"
+    },
+    {
+     "name": "少数派 银爵国产颗粒 DDR5 调试与超频",
+     "url": "https://sspai.com/post/95171"
+    }
+   ]
+  },
+  {
+   "id": "ram-ddr4-32g-3200-silver",
+   "category": "ram",
+   "product": "金百达 银爵 32GB(16G×2) DDR4 3200",
+   "vendor": "KingBank",
+   "verdict": "DDR4 3200 16G×2，颗粒为白片/原厂混封，官方未公示具体颗粒",
+   "note": "参考价 ¥1199（Excel 报价单（16G-3200 ¥595×2 折算））。DDR4 已停产涨价，同价不如直接上 DDR5 平台。",
+   "confidence": "中（官方未公示）；报价单未收录该型号规格",
+   "sources": [
+    {
+     "name": "金百达官网",
+     "url": "https://www.kingbank.com.cn/"
+    }
+   ]
+  },
+  {
+   "id": "ram-ddr5-32g-6400-rgb-black",
+   "category": "ram",
+   "product": "金士顿 叛逆者 32GB(16G×2) DDR5 6400 RGB",
+   "vendor": "Kingston",
+   "verdict": "金士顿 FURY 叛逆者，SK 海力士颗粒为主（官方仅标「精选颗粒」，未逐条公示型号）",
+   "note": "参考价 ¥3399（折算参考（同上，金士顿品牌溢价））。带 RGB 灯条，高度较高，注意风冷限高。",
+   "confidence": "中；报价单未收录该型号规格",
+   "sources": [
+    {
+     "name": "金士顿 FURY Renegade DDR5",
+     "url": "https://www.kingston.com/cn/memory/gaming/fury-renegade-ddr5"
+    }
+   ]
+  },
+  {
+   "id": "ram-ddr5-64g-6000",
+   "category": "ram",
+   "product": "芝奇 焰锋戟 64GB(32G×2) DDR5 6000 CL30",
+   "vendor": "G.SKILL",
+   "verdict": "芝奇 Trident Z5 Neo，海力士 A-die/M-die 精选（CL30 通常为 A-die）",
+   "note": "参考价 ¥5899（折算参考（32G 行情 ×2））。64G 大容量，AMD EXPO 认证；价格接近整机其他大件，非生产力刚需不必上。",
+   "confidence": "中",
+   "sources": [
+    {
+     "name": "芝奇 Trident Z5 Neo",
+     "url": "https://www.gskill.com/product/165/390/1662627679/Trident-Z5-Neo-DDR5"
+    },
+    {
+     "name": "Excel 报价单《内存硬盘、U盘》第 174 行",
+     "url": ""
+    }
+   ],
+   "zx": {
+    "id": "zx-655",
+    "name": "焰锋戟 EXPO 64G-6000 (32GX2) 套条 黑色 c30",
+    "price": 8299,
+    "priceText": "8299",
+    "sheet": "内存硬盘、U盘",
+    "row": 174,
+    "inStock": true
+   },
+   "specs": []
+  },
+  {
+   "id": "ram-ddr5-16g-5600",
+   "category": "ram",
+   "product": "光威 天策 16GB(8G×2) DDR5 5600",
+   "vendor": "GLOWAY",
+   "verdict": "光威天策 DDR5 5600，长鑫颗粒版本为主，官方未逐条公示",
+   "note": "参考价 ¥1599（Excel 报价单（8G-5600 ¥839×2 折算））。入门 DDR5，频率偏低；AMD 平台建议 6000 起步。",
+   "confidence": "中低；报价单未收录该型号规格",
+   "sources": [
+    {
+     "name": "光威官网",
+     "url": "https://www.gloway.com.cn/"
+    }
+   ]
+  },
+  {
+   "id": "ram-ddr4-16g-3200",
+   "category": "ram",
+   "product": "金士顿 16GB(8G×2) DDR4 3200",
+   "vendor": "Kingston",
+   "verdict": "金士顿 FURY Beast DDR4 3200 8G×2，原厂混封颗粒（官方未公示）",
+   "note": "参考价 ¥699（Excel 报价单（威刚 8G-3200 ¥359×2 折算））。DDR4 老平台升级用；新装机不建议。",
+   "confidence": "中；报价单未收录该型号规格",
+   "sources": [
+    {
+     "name": "金士顿 FURY Beast DDR4",
+     "url": "https://www.kingston.com/cn/memory/gaming/fury-beast-ddr4"
+    }
+   ]
+  },
+  {
+   "id": "mb-h610m-k-d4",
+   "category": "mb",
+   "product": "华硕 PRIME H610M-K D4",
+   "vendor": "ASUS",
+   "verdict": "入门 H610，够带 12400F/12100F；供电相数见下表，官方未公示 MOS/电容品牌",
+   "note": "参考价 ¥389（Excel 报价单 零售价）。内存只到 DDR4-3200，M.2 通常仅一条。",
+   "confidence": "中（规格来自报价单，非拆解）",
+   "sources": [
+    {
+     "name": "作者提供的 Excel 报价单（厂家公示规格）",
+     "url": ""
+    },
+    {
+     "name": "Excel 报价单《精粤主板》第 34 行",
+     "url": ""
+    }
+   ],
+   "zx": {
+    "id": "zx-876",
+    "name": "H610M-K",
+    "price": 389,
+    "priceText": "389",
+    "sheet": "精粤主板",
+    "row": 34,
+    "inStock": false
+   },
+   "specs": []
+  },
+  {
+   "id": "mb-a620m-k",
+   "category": "mb",
+   "product": "华硕 PRIME A620M-K",
+   "vendor": "ASUS",
+   "verdict": "A620 入门，供电够 7500F/9600X；不支持 CPU 超频",
+   "note": "参考价 ¥649（折算参考（本渠道 A620M-PLUS 899））。AM5 入门首选之一，注意 A620 不支持 PBO 超频。",
+   "confidence": "中（规格来自报价单）",
+   "sources": [
+    {
+     "name": "作者提供的 Excel 报价单（厂家公示规格）",
+     "url": ""
+    },
+    {
+     "name": "Excel 报价单《华硕AMD主板》第 75 行",
+     "url": ""
+    }
+   ],
+   "zx": {
+    "id": "zx-837",
+    "name": "PRIME A620M-K",
+    "price": 799,
+    "priceText": "799",
+    "sheet": "华硕AMD主板",
+    "row": 75,
+    "inStock": false
+   },
+   "specs": [
+    {
+     "k": "供电相数",
+     "v": "4+2"
+    },
+    {
+     "k": "内存插槽",
+     "v": "2*DDR5 6400+(O.C)"
+    },
+    {
+     "k": "输出接口",
+     "v": "VGA / HDMI"
+    },
+    {
+     "k": "尺寸(CM)",
+     "v": "22.6*22.1"
+    },
+    {
+     "k": "声卡",
+     "v": "Realtek 8声道"
+    },
+    {
+     "k": "网卡芯片",
+     "v": "1 x Realtek 1Gb Ethernet"
+    },
+    {
+     "k": "数字供电",
+     "v": "V"
+    }
+   ]
+  },
+  {
+   "id": "mb-b760m-e-d4",
+   "category": "mb",
+   "product": "微星 PRO B760M-E DDR4",
+   "vendor": "MSI",
+   "verdict": "B760 DDR4 入门，供电偏薄，建议 ≤12600KF 默认频率",
+   "note": "参考价 ¥429（Excel 报价单 零售价）。DDR4 版本可用旧内存，新装机建议直接 DDR5。",
+   "confidence": "中（规格来自报价单）",
+   "sources": [
+    {
+     "name": "作者提供的 Excel 报价单（厂家公示规格）",
+     "url": ""
+    },
+    {
+     "name": "Excel 报价单《微星主板》第 15 行",
+     "url": ""
+    }
+   ],
+   "zx": {
+    "id": "zx-1764",
+    "name": "微星 PRO B760M-E DDR4/千兆网卡 HDMI+VGA",
+    "price": 519,
+    "priceText": "519",
+    "sheet": "微星主板",
+    "row": 15,
+    "inStock": true
+   },
+   "specs": []
+  },
+  {
+   "id": "mb-b760m-snowdream",
+   "category": "mb",
+   "product": "精粤 B760M Snow Dream WIFI",
+   "vendor": "JGINYUE",
+   "verdict": "精粤白牌 B760M，供电与 BIOS 生态弱于御三家，胜在便宜且白色海景房好看",
+   "note": "参考价 ¥499（Excel 报价单 零售价）。适合 12400F/12600KF 不折腾的用户；BIOS 更新与售后看店铺。",
+   "confidence": "中（规格来自报价单）",
+   "sources": [
+    {
+     "name": "作者提供的 Excel 报价单（厂家公示规格）",
+     "url": ""
+    },
+    {
+     "name": "Excel 报价单《精粤主板》第 53 行",
+     "url": ""
+    }
+   ],
+   "zx": {
+    "id": "zx-895",
+    "name": "B760M Snow dream",
+    "price": 499,
+    "priceText": "499",
+    "sheet": "精粤主板",
+    "row": 53,
+    "inStock": false
+   },
+   "specs": []
+  },
+  {
+   "id": "mb-b650m-gaming-plus-wifi",
+   "category": "mb",
+   "product": "微星 PRO B650M GAMING PLUS WIFI",
+   "vendor": "MSI",
+   "verdict": "微星 B650M 主流款，供电相数见下表，2.5G 网卡 + WiFi6E",
+   "note": "参考价 ¥1799（Excel 报价单 零售价）。带 7800X3D/9700X 无压力。",
+   "confidence": "中（规格来自报价单）",
+   "sources": [
+    {
+     "name": "作者提供的 Excel 报价单（厂家公示规格）",
+     "url": ""
+    },
+    {
+     "name": "Excel 报价单《微星主板》第 30 行",
+     "url": ""
+    }
+   ],
+   "zx": {
+    "id": "zx-1777",
+    "name": "微星 B650M GAMING PLUS WIFI 2.5G+WIFI6E+鲨鱼鳍天线",
+    "price": 960,
+    "priceText": "960",
+    "sheet": "微星主板",
+    "row": 30,
+    "inStock": true
+   },
+   "specs": []
+  },
+  {
+   "id": "mb-b650m-mortar-wifi",
+   "category": "mb",
+   "product": "微星 MAG B650M MORTAR WIFI",
+   "vendor": "MSI",
+   "verdict": "迫击炮，B650M 里供电与用料第一梯队（具体 MOS 型号官方未公示）",
+   "note": "参考价 ¥1299（未公示）。双 M.2 马甲，适合 9800X3D。",
+   "confidence": "中（规格来自报价单）",
+   "sources": [
+    {
+     "name": "作者提供的 Excel 报价单（厂家公示规格）",
+     "url": ""
+    },
+    {
+     "name": "Excel 报价单《微星主板》第 28 行",
+     "url": ""
+    }
+   ],
+   "zx": {
+    "id": "zx-1775",
+    "name": "微星 MAG B650M MORTAR WIF| 迫击炮/双 M2 马甲",
+    "price": 1130,
+    "priceText": "1130",
+    "sheet": "微星主板",
+    "row": 28,
+    "inStock": true
+   },
+   "specs": []
+  },
+  {
+   "id": "mb-b650-a-gaming-wifi",
+   "category": "mb",
+   "product": "华硕 ROG STRIX B650-A GAMING WIFI",
+   "vendor": "ASUS",
+   "verdict": "ROG STRIX B650-A，供电相数见下表，白色装甲",
+   "note": "参考价 ¥2199（Excel 报价单 零售价）。ATX 大板，扩展位比 B650M 多。",
+   "confidence": "中（规格来自报价单）",
+   "sources": [
+    {
+     "name": "作者提供的 Excel 报价单（厂家公示规格）",
+     "url": ""
+    },
+    {
+     "name": "Excel 报价单《华硕AMD主板》第 21 行",
+     "url": ""
+    }
+   ],
+   "zx": {
+    "id": "zx-785",
+    "name": "ROG STRIX B650-A GAMING WIFI",
+    "price": 2199,
+    "priceText": "2199",
+    "sheet": "华硕AMD主板",
+    "row": 21,
+    "inStock": false
+   },
+   "specs": [
+    {
+     "k": "供电相数",
+     "v": "12+2"
+    },
+    {
+     "k": "内存插槽",
+     "v": "4*DDR5 6400+(O.C)"
+    },
+    {
+     "k": "输出接口",
+     "v": "HDMI/DP"
+    },
+    {
+     "k": "尺寸(CM)",
+     "v": "30.5*24.4"
+    },
+    {
+     "k": "声卡",
+     "v": "SupremeFX ALC4080"
+    },
+    {
+     "k": "无线网络",
+     "v": "Intel® Wi-Fi 6E"
+    },
+    {
+     "k": "网卡芯片",
+     "v": "1 x Intel® 2.5Gb Ethernet"
+    },
+    {
+     "k": "数字供电",
+     "v": "V"
+    }
+   ]
+  },
+  {
+   "id": "gpu-rx9060xt-16g",
+   "category": "gpu",
+   "product": "蓝宝石 RX 9060 XT 16GB 脉动",
+   "vendor": "SAPPHIRE",
+   "verdict": "16G 大显存是这卡的核心价值；散热为双风扇、热管数官方未公示",
+   "note": "参考价 ¥4999（Excel 报价单 渠道价（蓝宝石））。1080p/2K 高画质够用，显存不吃紧。",
+   "confidence": "中（规格来自报价单）",
+   "sources": [
+    {
+     "name": "作者提供的 Excel 报价单（厂家公示规格）",
+     "url": ""
+    },
+    {
+     "name": "Excel 报价单《显卡》第 16 行",
+     "url": ""
+    }
+   ],
+   "zx": {
+    "id": "zx-984",
+    "name": "蓝宝石显卡 RX9060XT 16G OC 脉动 （黑色 双风）",
+    "price": 4999,
+    "priceText": "4999",
+    "sheet": "显卡",
+    "row": 16,
+    "inStock": true
+   },
+   "specs": [
+    {
+     "k": "基础频率",
+     "v": "2700MHz"
+    },
+    {
+     "k": "加速频率",
+     "v": "3290MHz"
+    },
+    {
+     "k": "容量",
+     "v": "16 GB"
+    },
+    {
+     "k": "位宽",
+     "v": "128-bit"
+    },
+    {
+     "k": "建议电源",
+     "v": "450W"
+    },
+    {
+     "k": "输出接口",
+     "v": "HDMI 2.1bx2 /DP2.1ax1"
+    },
+    {
+     "k": "显存速率",
+     "v": "20 Gbps"
+    },
+    {
+     "k": "尺寸",
+     "v": "240x124x46.1mm"
+    }
+   ]
+  },
+  {
+   "id": "gpu-rx9070gre-12g",
+   "category": "gpu",
+   "product": "蓝宝石 RX 9070 GRE 12G 白金版",
+   "vendor": "SAPPHIRE",
+   "verdict": "9070 GRE 12G 脉动，双风扇三热管级别（报价单未列热管数）",
+   "note": "参考价 ¥5099（Excel 报价单 渠道价（蓝宝石））。2K 高刷甜点，光追弱于同价 N 卡。",
+   "confidence": "中（规格来自报价单）",
+   "sources": [
+    {
+     "name": "作者提供的 Excel 报价单（厂家公示规格）",
+     "url": ""
+    },
+    {
+     "name": "Excel 报价单《显卡》第 20 行",
+     "url": ""
+    }
+   ],
+   "zx": {
+    "id": "zx-988",
+    "name": "蓝宝石显卡 RX 9070 GRE 12G 脉动 （黑色 双风）",
+    "price": 5099,
+    "priceText": "5099",
+    "sheet": "显卡",
+    "row": 20,
+    "inStock": true
+   },
+   "specs": [
+    {
+     "k": "基础频率",
+     "v": "2220MHz"
+    },
+    {
+     "k": "加速频率",
+     "v": "2790MHz"
+    },
+    {
+     "k": "容量",
+     "v": "12GB"
+    },
+    {
+     "k": "位宽",
+     "v": "192-bit"
+    },
+    {
+     "k": "建议电源",
+     "v": "650W"
+    },
+    {
+     "k": "输出接口",
+     "v": "HDMI 2.1b×2 / DP2.1a×2"
+    },
+    {
+     "k": "显存速率",
+     "v": "18 Gbps"
+    },
+    {
+     "k": "尺寸",
+     "v": "330×141.25×64.18 mm"
+    }
+   ]
+  },
+  {
+   "id": "psu-sfx-650w",
+   "category": "psu",
+   "product": "海韵 FOCUS SGX-650 650W 金牌全模组 SFX",
+   "vendor": "Seasonic",
+   "verdict": "海韵 FOCUS SGX-650：SFX-L 金牌全模组，海韵自研方案，官方标称日系电容、10 年保",
+   "note": "参考价 ¥899（综合参考行情（未取到该型号渠道价））。ITX 装机首选之一；SFX-L 长度 130mm，装机前确认机箱限长。",
+   "confidence": "中（官方标称，未拆解）；报价单未收录该型号规格",
+   "sources": [
+    {
+     "name": "海韵官方产品页",
+     "url": "https://seasonic.com/zh/power-supplies/"
+    }
+   ]
+  },
+  {
+   "id": "psu-sfx-750w",
+   "category": "psu",
+   "product": "酷冷至尊 V750 SFX GOLD 750W 金牌全模组",
+   "vendor": "Cooler Master",
+   "verdict": "酷冷 V750 SFX GOLD：全模组金牌，官方标称日系电容",
+   "note": "参考价 ¥899（综合参考行情（未取到该型号渠道价））。SFX 规格，适合小机箱；具体电容品牌需拆解确认。",
+   "confidence": "中（官方标称）；报价单未收录该型号规格",
+   "sources": [
+    {
+     "name": "酷冷至尊官网",
+     "url": "https://www.coolermaster.com/catalog/power-supplies/v-series/"
+    }
+   ]
+  },
+  {
+   "id": "psu-650w-gold",
+   "category": "psu",
+   "product": "长城 X6 650W 金牌全模组",
+   "vendor": "Great Wall",
+   "verdict": "长城 X6 650W：金牌全模组，官方标称 LLC + DC-DC、日系电容",
+   "note": "参考价 ¥499（综合参考行情（未取到该型号渠道价））。入门金牌，带 5060Ti 级别够用。",
+   "confidence": "中（官方标称）；报价单未收录该型号规格",
+   "sources": [
+    {
+     "name": "长城电源官网",
+     "url": "https://www.greatwall.com.cn/"
+    }
+   ]
+  },
+  {
+   "id": "psu-750w-gold",
+   "category": "psu",
+   "product": "航嘉 WD750K 750W 金牌全模组",
+   "vendor": "Huntkey",
+   "verdict": "航嘉 WD750K：金牌全模组，官方标称 LLC + DC-DC，电容品牌未公示",
+   "note": "参考价 ¥479（综合参考行情（未取到该型号渠道价））。带 5070 级别够用。",
+   "confidence": "中（官方标称）；报价单未收录该型号规格",
+   "sources": [
+    {
+     "name": "航嘉官网",
+     "url": "https://www.huntkey.com/"
+    }
+   ]
+  },
+  {
+   "id": "psu-850w-white",
+   "category": "psu",
+   "product": "微星 MAG A850GL PCIE5 850W 金牌全模组 白色",
+   "vendor": "MSI",
+   "verdict": "微星 MAG A850GL PCIE5：全模组金牌，原生 12VHPWR，官方标称日系电容",
+   "note": "参考价 ¥799（综合参考行情（未取到该型号渠道价））。白色海景房配套；带 5070Ti/5080 够用。",
+   "confidence": "中（官方标称）；报价单未收录该型号规格",
+   "sources": [
+    {
+     "name": "微星官网",
+     "url": "https://www.msi.com/Power-Supply"
+    }
+   ]
+  },
+  {
+   "id": "psu-1000w-gold",
+   "category": "psu",
+   "product": "美商海盗船 RM1000x 1000W 金牌全模组",
+   "vendor": "Corsair",
+   "verdict": "海盗船 RM1000x：全模组金牌，官方标称日系电容、10 年保",
+   "note": "参考价 ¥1299（综合参考行情（未取到该型号渠道价））。带 5080/5090 级别。",
+   "confidence": "中（官方标称）；报价单未收录该型号规格",
+   "sources": [
+    {
+     "name": "海盗船官网",
+     "url": "https://www.corsair.com/us/en/c/power-supply-units"
+    }
+   ]
+  },
+  {
+   "id": "psu-1200w-gold",
+   "category": "psu",
+   "product": "华硕 ROG STRIX 1200W 金牌全模组",
+   "vendor": "ASUS",
+   "verdict": "ROG STRIX 1200W：全模组金牌 ATX3.0，官方标称日系电容",
+   "note": "参考价 ¥1699（综合参考行情（未取到该型号渠道价））。带 5090 才需要。",
+   "confidence": "中（官方标称）；报价单未收录该型号规格",
+   "sources": [
+    {
+     "name": "ROG 官网",
+     "url": "https://rog.asus.com/power-supply-units/"
+    }
+   ]
+  },
+  {
+   "id": "psu-550w-bronze",
+   "category": "psu",
+   "product": "航嘉 WD550K 550W 铜牌",
+   "vendor": "Huntkey",
+   "verdict": "航嘉 WD550K：铜牌非模组，官方未公示电容品牌",
+   "note": "参考价 ¥259（综合参考行情（未取到该型号渠道价））。只够 12400F + 5060 级别，不建议带高功耗卡。",
+   "confidence": "低（官方未公示）；报价单未收录该型号规格",
+   "sources": [
+    {
+     "name": "航嘉官网",
+     "url": "https://www.huntkey.com/"
+    }
+   ]
+  },
+  {
+   "id": "cooler-thermalright-pa120-se",
+   "category": "cooler",
+   "product": "利民 PA120 SE",
+   "vendor": "Thermalright",
+   "verdict": "利民 PA120 SE：双塔 6 热管、回流焊，压 9800X3D 级别够用；风扇为利民自家 TL-C12",
+   "note": "参考价 ¥159（综合参考行情（未取到该型号渠道价））。高度约 155mm，装机前确认机箱限高。",
+   "confidence": "中（官方规格）；报价单未收录该型号规格",
+   "sources": [
+    {
+     "name": "利民官网",
+     "url": "https://www.thermalright.com/"
+    }
+   ]
+  },
+  {
+   "id": "cooler-thermalright-ax120r-se",
+   "category": "cooler",
+   "product": "利民 AX120R SE",
+   "vendor": "Thermalright",
+   "verdict": "利民 AX120R SE：单塔 4 热管，压 12400F/7500F 够用",
+   "note": "参考价 ¥69（综合参考行情（未取到该型号渠道价））。入门风冷性价比标杆。",
+   "confidence": "中（官方规格）；报价单未收录该型号规格",
+   "sources": [
+    {
+     "name": "利民官网",
+     "url": "https://www.thermalright.com/"
+    }
+   ]
+  },
+  {
+   "id": "cooler-valkyrie-a360w",
+   "category": "cooler",
+   "product": "瓦尔基里 A360W 白色 360 水冷",
+   "vendor": "VALKYRIE",
+   "verdict": "瓦尔基里 A360W：360 冷排、白色 ARGB，官方未公示水泵方案细节",
+   "note": "参考价 ¥499（综合参考行情（未取到该型号渠道价））。压 9950X/14900K 级别；冷排需机箱顶部或前部支持 360。",
+   "confidence": "中（官方规格）；报价单未收录该型号规格",
+   "sources": [
+    {
+     "name": "瓦尔基里官网",
+     "url": "https://www.valkyrie.com.cn/"
+    }
+   ]
+  }
+ ]
+}

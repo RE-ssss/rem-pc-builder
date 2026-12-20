@@ -1,0 +1,5469 @@
+{
+ "meta": {
+  "updatedAt": "2026-12-17",
+  "referenceDate": "2026-12-17",
+  "currency": "CNY",
+  "note": "零件基准价优先取作者提供的 Excel 批发报价单（2026-12-13）渠道报价（data/price-baseline.json），二级取公开行情指数折算，未取到渠道价的标为「折算参考」。每个零件带 priceBasis / priceSource / priceRef，界面如实展示来源。",
+  "priceSources": [
+   "作者提供的 Excel 报价单（2026-12-13，1927 条）",
+   "vramglass DDR5 / 显卡行情（2026-12-17）",
+   "ComponentPrices 历史价格指数（2026-12-17）",
+   "GPUVram 闲鱼二手行情快照（2026-12-12）",
+   "公开电商页面标价整理"
+  ],
+  "priceUpdatedAt": "2026-12-19",
+  "priceUpdateNote": "用户口述实价入库（2026-12-19）"
+ },
+ "parts": [
+  {
+   "id": "amd-r5-5600",
+   "category": "cpu",
+   "name": "AMD 锐龙 5 5600",
+   "brand": "AMD",
+   "price": 560,
+   "priceRange": [
+    511,
+    611
+   ],
+   "tags": [
+    "性价比",
+    "游戏"
+   ],
+   "notes": "AM4 平台末代甜点，6核12线程，配 B550 性价比高，需独立显卡。",
+   "stability": 84,
+   "aesthetic": 42,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "socket": "AM4",
+    "cores": 6,
+    "threads": 12,
+    "boostGhz": 4.4,
+    "tdp": 65,
+    "igpu": false,
+    "gamePerf": 68,
+    "multiPerf": 62,
+    "coolerIncluded": true,
+    "memoryType": "DDR4"
+   },
+   "seedPrice": 560,
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceRef": "AMD 锐龙 R5 5600 3.5G 6核12线程 35M/65W",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "6核12线程，主流游戏够用",
+    "AM4 平台末代甜点，6核12线程，配 B550 性价比高，需独立显卡。"
+   ],
+   "cons": [
+    "无核显，必须配独立显卡"
+   ]
+  },
+  {
+   "id": "amd-r5-5600g",
+   "category": "cpu",
+   "name": "AMD 锐龙 5 5600G（含核显）",
+   "brand": "AMD",
+   "price": 1060,
+   "priceRange": [
+    975,
+    1166
+   ],
+   "tags": [
+    "办公",
+    "核显",
+    "家影"
+   ],
+   "notes": "自带 Vega 7 核显，不装独显也能点亮，适合办公和影音。",
+   "stability": 86,
+   "aesthetic": 42,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "socket": "AM4",
+    "cores": 6,
+    "threads": 12,
+    "boostGhz": 4.4,
+    "tdp": 65,
+    "igpu": true,
+    "igpuName": "Radeon Vega 7",
+    "gamePerf": 55,
+    "multiPerf": 60,
+    "coolerIncluded": true,
+    "memoryType": "DDR4"
+   },
+   "seedPrice": 699,
+   "priceBasis": "channel-quote",
+   "priceSource": "批发报价单 渠道价（盒装）",
+   "priceSourceLabel": "批发报价单 渠道价（盒装）",
+   "priceRef": "AMD 锐龙 R5-5600G（支持集显）",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "6核12线程，主流游戏够用",
+    "自带核显，亮机/办公免独显",
+    "自带 Vega 7 核显，不装独显也能点亮，适合办公和影音。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "amd-r5-7500f",
+   "category": "cpu",
+   "name": "AMD 锐龙 5 7500F",
+   "brand": "AMD",
+   "price": 745,
+   "priceRange": [
+    685,
+    820
+   ],
+   "tags": [
+    "性价比",
+    "游戏",
+    "AM5"
+   ],
+   "notes": "AM5 入门游戏神U，无核显，需搭配独立显卡与散热器；后续可升级 9000 系。",
+   "stability": 84,
+   "aesthetic": 44,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "socket": "AM5",
+    "cores": 6,
+    "threads": 12,
+    "boostGhz": 5,
+    "tdp": 65,
+    "igpu": false,
+    "gamePerf": 82,
+    "multiPerf": 74,
+    "coolerIncluded": false,
+    "memoryType": "DDR5"
+   },
+   "seedPrice": 779,
+   "priceBasis": "channel-quote",
+   "priceSource": "批发报价单 渠道价（散片）",
+   "priceSourceLabel": "批发报价单 渠道价（散片）",
+   "priceRef": "AMD 锐龙 R5 7500F 3.7G 6核12线程",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "6核12线程，主流游戏够用",
+    "AM5 入门游戏神U，无核显，需搭配独立显卡与散热器；后续可升级 9000 系。"
+   ],
+   "cons": [
+    "无核显，必须配独立显卡",
+    "不附送散热器，需另购"
+   ]
+  },
+  {
+   "id": "amd-r5-9600x",
+   "category": "cpu",
+   "name": "AMD 锐龙 5 9600X",
+   "brand": "AMD",
+   "price": 1025,
+   "priceRange": [
+    943,
+    1128
+   ],
+   "tags": [
+    "游戏",
+    "AM5",
+    "新平台"
+   ],
+   "notes": "Zen5 6核，带基础核显，能效好；游戏表现优于 7500F 一档。",
+   "stability": 86,
+   "aesthetic": 46,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "socket": "AM5",
+    "cores": 6,
+    "threads": 12,
+    "boostGhz": 5.4,
+    "tdp": 65,
+    "igpu": true,
+    "igpuName": "Radeon 610M",
+    "gamePerf": 87,
+    "multiPerf": 80,
+    "coolerIncluded": false,
+    "memoryType": "DDR5"
+   },
+   "seedPrice": 1025,
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceRef": "AMD 锐龙 R5-9600X 4.7G",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "6核12线程，主流游戏够用",
+    "自带核显，亮机/办公免独显",
+    "Zen5 6核，带基础核显，能效好；游戏表现优于 7500F 一档。"
+   ],
+   "cons": [
+    "不附送散热器，需另购"
+   ]
+  },
+  {
+   "id": "amd-r7-9700x",
+   "category": "cpu",
+   "name": "AMD 锐龙 7 9700X",
+   "brand": "AMD",
+   "price": 1350,
+   "priceRange": [
+    1242,
+    1485
+   ],
+   "tags": [
+    "生产力",
+    "游戏",
+    "AM5"
+   ],
+   "notes": "8核16线程 Zen5，游戏和生产力兼顾，能效优秀。",
+   "stability": 87,
+   "aesthetic": 46,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "socket": "AM5",
+    "cores": 8,
+    "threads": 16,
+    "boostGhz": 5.5,
+    "tdp": 65,
+    "igpu": true,
+    "igpuName": "Radeon 610M",
+    "gamePerf": 90,
+    "multiPerf": 88,
+    "coolerIncluded": false,
+    "memoryType": "DDR5"
+   },
+   "seedPrice": 1350,
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceRef": "AMD 锐龙 R7-9700X 4.5G",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "8核16线程，多任务/生产力强",
+    "自带核显，亮机/办公免独显",
+    "8核16线程 Zen5，游戏和生产力兼顾，能效优秀。"
+   ],
+   "cons": [
+    "不附送散热器，需另购"
+   ]
+  },
+  {
+   "id": "amd-r7-7800x3d",
+   "category": "cpu",
+   "name": "AMD 锐龙 7 7800X3D",
+   "brand": "AMD",
+   "price": 1655,
+   "priceRange": [
+    1523,
+    1821
+   ],
+   "tags": [
+    "游戏神U",
+    "AM5",
+    "3D缓存"
+   ],
+   "notes": "96MB 3D V-Cache，游戏帧数天花板级别，建议配 240/360 水冷或高端风冷。",
+   "stability": 86,
+   "aesthetic": 46,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "socket": "AM5",
+    "cores": 8,
+    "threads": 16,
+    "boostGhz": 5,
+    "tdp": 120,
+    "igpu": true,
+    "igpuName": "Radeon 610M",
+    "gamePerf": 100,
+    "multiPerf": 82,
+    "coolerIncluded": false,
+    "memoryType": "DDR5"
+   },
+   "seedPrice": 2499,
+   "priceBasis": "channel-quote",
+   "priceSource": "批发报价单 渠道价（盒装）",
+   "priceSourceLabel": "批发报价单 渠道价（盒装）",
+   "priceRef": "AMD 锐龙 R7 7800X3D 4.2G",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "8核16线程，多任务/生产力强",
+    "自带核显，亮机/办公免独显",
+    "游戏性能强",
+    "96MB 3D V-Cache，游戏帧数天花板级别，建议配 240/360 水冷或高端风冷。"
+   ],
+   "cons": [
+    "功耗 120W，需要更强的散热和供电",
+    "不附送散热器，需另购"
+   ]
+  },
+  {
+   "id": "amd-r7-9800x3d",
+   "category": "cpu",
+   "name": "AMD 锐龙 7 9800X3D",
+   "brand": "AMD",
+   "price": 2300,
+   "priceRange": [
+    2185,
+    2613
+   ],
+   "tags": [
+    "游戏神U",
+    "AM5",
+    "旗舰"
+   ],
+   "notes": "当前最强游戏 CPU 之一，搭配高端显卡物有所值；需要中高端散热。",
+   "stability": 86,
+   "aesthetic": 46,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "socket": "AM5",
+    "cores": 8,
+    "threads": 16,
+    "boostGhz": 5.2,
+    "tdp": 120,
+    "igpu": true,
+    "igpuName": "Radeon 610M",
+    "gamePerf": 108,
+    "multiPerf": 90,
+    "coolerIncluded": false,
+    "memoryType": "DDR5"
+   },
+   "seedPrice": 2300,
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceRef": "AMD 锐龙 R7-9800X3D 5.2G",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "8核16线程，多任务/生产力强",
+    "自带核显，亮机/办公免独显",
+    "游戏性能强",
+    "当前最强游戏 CPU 之一，搭配高端显卡物有所值；需要中高端散热。"
+   ],
+   "cons": [
+    "功耗 120W，需要更强的散热和供电",
+    "不附送散热器，需另购"
+   ]
+  },
+  {
+   "id": "amd-r9-9950x",
+   "category": "cpu",
+   "name": "AMD 锐龙 9 9950X",
+   "brand": "AMD",
+   "price": 2655,
+   "priceRange": [
+    2443,
+    2921
+   ],
+   "tags": [
+    "生产力",
+    "旗舰",
+    "AM5"
+   ],
+   "notes": "16核32线程生产力怪兽，适合渲染、剪辑、编译；建议 360 水冷。",
+   "stability": 85,
+   "aesthetic": 46,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "socket": "AM5",
+    "cores": 16,
+    "threads": 32,
+    "boostGhz": 5.7,
+    "tdp": 170,
+    "igpu": true,
+    "igpuName": "Radeon 610M",
+    "gamePerf": 95,
+    "multiPerf": 130,
+    "coolerIncluded": false,
+    "memoryType": "DDR5"
+   },
+   "seedPrice": 4299,
+   "priceBasis": "channel-quote",
+   "priceSource": "批发报价单 渠道价（盒装）",
+   "priceSourceLabel": "批发报价单 渠道价（盒装）",
+   "priceRef": "AMD 锐龙 R9-9950X 4.3G 16核32线",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "16核32线程，多任务/生产力强",
+    "自带核显，亮机/办公免独显",
+    "游戏性能强",
+    "16核32线程生产力怪兽，适合渲染、剪辑、编译；建议 360 水冷。"
+   ],
+   "cons": [
+    "功耗 170W，需要更强的散热和供电",
+    "不附送散热器，需另购"
+   ]
+  },
+  {
+   "id": "intel-i3-12100f",
+   "category": "cpu",
+   "name": "Intel 酷睿 i3-12100F",
+   "brand": "Intel",
+   "price": 470,
+   "priceRange": [
+    432,
+    517
+   ],
+   "tags": [
+    "入门",
+    "性价比"
+   ],
+   "notes": "4核8线程入门神U，需配独显；适合预算有限的网游和办公。",
+   "stability": 85,
+   "aesthetic": 40,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "socket": "LGA1700",
+    "cores": 4,
+    "threads": 8,
+    "boostGhz": 4.3,
+    "tdp": 58,
+    "igpu": false,
+    "gamePerf": 58,
+    "multiPerf": 48,
+    "coolerIncluded": true,
+    "memoryType": "DDR4/DDR5"
+   },
+   "seedPrice": 430,
+   "priceBasis": "channel-quote",
+   "priceSource": "批发报价单 渠道价（散片）",
+   "priceSourceLabel": "批发报价单 渠道价（散片）",
+   "priceRef": "酷睿12代 i3 12100F",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "入门级核心数，网游/办公够用",
+    "4核8线程入门神U，需配独显；适合预算有限的网游和办公。"
+   ],
+   "cons": [
+    "无核显，必须配独立显卡"
+   ]
+  },
+  {
+   "id": "intel-i3-12100",
+   "category": "cpu",
+   "name": "Intel 酷睿 i3-12100（含核显）",
+   "brand": "Intel",
+   "price": 615,
+   "priceRange": [
+    566,
+    677
+   ],
+   "tags": [
+    "办公",
+    "核显"
+   ],
+   "notes": "自带 UHD 730 核显，办公/影音主机够用，配 H610 性价比高。",
+   "stability": 86,
+   "aesthetic": 40,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "socket": "LGA1700",
+    "cores": 4,
+    "threads": 8,
+    "boostGhz": 4.3,
+    "tdp": 60,
+    "igpu": true,
+    "igpuName": "UHD 730",
+    "gamePerf": 55,
+    "multiPerf": 48,
+    "coolerIncluded": true,
+    "memoryType": "DDR4/DDR5"
+   },
+   "seedPrice": 620,
+   "priceBasis": "channel-quote",
+   "priceSource": "批发报价单 渠道价（盒装）",
+   "priceSourceLabel": "批发报价单 渠道价（盒装）",
+   "priceRef": "酷睿12代 i3 12100（支持集显）",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "入门级核心数，网游/办公够用",
+    "自带核显，亮机/办公免独显",
+    "自带 UHD 730 核显，办公/影音主机够用，配 H610 性价比高。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "intel-i5-12400f",
+   "category": "cpu",
+   "name": "Intel 酷睿 i5-12400F",
+   "brand": "Intel",
+   "price": 605,
+   "priceRange": [
+    557,
+    666
+   ],
+   "tags": [
+    "性价比",
+    "游戏"
+   ],
+   "notes": "6核12线程常青树，功耗低、价格稳，需独立显卡。",
+   "stability": 87,
+   "aesthetic": 40,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "socket": "LGA1700",
+    "cores": 6,
+    "threads": 12,
+    "boostGhz": 4.4,
+    "tdp": 65,
+    "igpu": false,
+    "gamePerf": 70,
+    "multiPerf": 66,
+    "coolerIncluded": true,
+    "memoryType": "DDR4/DDR5"
+   },
+   "seedPrice": 620,
+   "priceBasis": "channel-quote",
+   "priceSource": "批发报价单 渠道价（散片）",
+   "priceSourceLabel": "批发报价单 渠道价（散片）",
+   "priceRef": "酷睿12代 i5 12400F",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "6核12线程，主流游戏够用",
+    "6核12线程常青树，功耗低、价格稳，需独立显卡。"
+   ],
+   "cons": [
+    "无核显，必须配独立显卡"
+   ]
+  },
+  {
+   "id": "intel-i5-12600kf",
+   "category": "cpu",
+   "name": "Intel 酷睿 i5-12600KF",
+   "brand": "Intel",
+   "price": 1050,
+   "priceRange": [
+    708,
+    847
+   ],
+   "tags": [
+    "游戏",
+    "超频",
+    "性价比"
+   ],
+   "notes": "6P+4E 共10核16线程，需独立显卡与塔式散热，性价比不错。",
+   "stability": 84,
+   "aesthetic": 42,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "socket": "LGA1700",
+    "cores": 10,
+    "threads": 16,
+    "boostGhz": 4.9,
+    "tdp": 125,
+    "igpu": false,
+    "gamePerf": 82,
+    "multiPerf": 80,
+    "coolerIncluded": false,
+    "memoryType": "DDR4/DDR5"
+   },
+   "seedPrice": 1050,
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceRef": "酷睿12代 i5 12600KF",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "10核16线程，多任务/生产力强",
+    "6P+4E 共10核16线程，需独立显卡与塔式散热，性价比不错。"
+   ],
+   "cons": [
+    "无核显，必须配独立显卡",
+    "功耗 125W，需要更强的散热和供电",
+    "不附送散热器，需另购"
+   ]
+  },
+  {
+   "id": "intel-i5-14600kf",
+   "category": "cpu",
+   "name": "Intel 酷睿 i5-14600KF",
+   "brand": "Intel",
+   "price": 1120,
+   "priceRange": [
+    1017,
+    1216
+   ],
+   "tags": [
+    "游戏",
+    "生产力"
+   ],
+   "notes": "14核20线程，游戏生产力双修；需注意 13/14 代 BIOS 微码与电压，建议用稳健设置。",
+   "stability": 76,
+   "aesthetic": 42,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "socket": "LGA1700",
+    "cores": 14,
+    "threads": 20,
+    "boostGhz": 5.3,
+    "tdp": 125,
+    "igpu": false,
+    "gamePerf": 92,
+    "multiPerf": 95,
+    "coolerIncluded": false,
+    "memoryType": "DDR4/DDR5"
+   },
+   "seedPrice": 1120,
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceRef": "酷睿14代 i5 14600KF",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "14核20线程，多任务/生产力强",
+    "14核20线程，游戏生产力双修；需注意 13/14 代 BIOS 微码与电压，建议用稳健设置。"
+   ],
+   "cons": [
+    "无核显，必须配独立显卡",
+    "功耗 125W，需要更强的散热和供电",
+    "不附送散热器，需另购"
+   ]
+  },
+  {
+   "id": "intel-i7-14700kf",
+   "category": "cpu",
+   "name": "Intel 酷睿 i7-14700KF",
+   "brand": "Intel",
+   "price": 1830,
+   "priceRange": [
+    1684,
+    2013
+   ],
+   "tags": [
+    "生产力",
+    "旗舰"
+   ],
+   "notes": "20核28线程，多核性能强；发热大，建议 360 水冷，注意 13/14 代稳定性设置。",
+   "stability": 72,
+   "aesthetic": 42,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "socket": "LGA1700",
+    "cores": 20,
+    "threads": 28,
+    "boostGhz": 5.6,
+    "tdp": 125,
+    "igpu": false,
+    "gamePerf": 95,
+    "multiPerf": 115,
+    "coolerIncluded": false,
+    "memoryType": "DDR4/DDR5"
+   },
+   "seedPrice": 2499,
+   "priceBasis": "channel-quote",
+   "priceSource": "批发报价单 渠道价（散片）",
+   "priceSourceLabel": "批发报价单 渠道价（散片）",
+   "priceRef": "酷睿14代 i7 14700KF 3.4G",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "20核28线程，多任务/生产力强",
+    "游戏性能强",
+    "20核28线程，多核性能强；发热大，建议 360 水冷，注意 13/14 代稳定性设置。"
+   ],
+   "cons": [
+    "无核显，必须配独立显卡",
+    "功耗 125W，需要更强的散热和供电",
+    "不附送散热器，需另购"
+   ]
+  },
+  {
+   "id": "intel-core-ultra-5-245k",
+   "category": "cpu",
+   "name": "Intel 酷睿 Ultra 5 245K",
+   "brand": "Intel",
+   "price": 1055,
+   "priceRange": [
+    971,
+    1161
+   ],
+   "tags": [
+    "新平台",
+    "生产力"
+   ],
+   "notes": "LGA1851 新平台，能效改善明显，带核显；需搭配 B860/Z890 主板。",
+   "stability": 86,
+   "aesthetic": 46,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "socket": "LGA1851",
+    "cores": 14,
+    "threads": 14,
+    "boostGhz": 5.2,
+    "tdp": 125,
+    "igpu": true,
+    "igpuName": "Intel Graphics",
+    "gamePerf": 84,
+    "multiPerf": 86,
+    "coolerIncluded": false,
+    "memoryType": "DDR5"
+   },
+   "seedPrice": 1699,
+   "priceBasis": "channel-quote",
+   "priceSource": "批发报价单 渠道价（盒装）",
+   "priceSourceLabel": "批发报价单 渠道价（盒装）",
+   "priceRef": "酷睿十五代 Ultra 5 245K",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "14核14线程，多任务/生产力强",
+    "自带核显，亮机/办公免独显",
+    "LGA1851 新平台，能效改善明显，带核显；需搭配 B860/Z890 主板。"
+   ],
+   "cons": [
+    "功耗 125W，需要更强的散热和供电",
+    "不附送散热器，需另购"
+   ]
+  },
+  {
+   "id": "intel-core-ultra-7-265k",
+   "category": "cpu",
+   "name": "Intel 酷睿 Ultra 7 265K",
+   "brand": "Intel",
+   "price": 1645,
+   "priceRange": [
+    1513,
+    1810
+   ],
+   "tags": [
+    "新平台",
+    "生产力",
+    "旗舰"
+   ],
+   "notes": "20核（8P+12E），生产力强且温度控制比上代好；需 LGA1851 主板。",
+   "stability": 87,
+   "aesthetic": 46,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "socket": "LGA1851",
+    "cores": 20,
+    "threads": 20,
+    "boostGhz": 5.5,
+    "tdp": 125,
+    "igpu": true,
+    "igpuName": "Intel Graphics",
+    "gamePerf": 88,
+    "multiPerf": 105,
+    "coolerIncluded": false,
+    "memoryType": "DDR5"
+   },
+   "seedPrice": 2699,
+   "priceBasis": "channel-quote",
+   "priceSource": "批发报价单 渠道价（盒装）",
+   "priceSourceLabel": "批发报价单 渠道价（盒装）",
+   "priceRef": "酷睿十五代 Ultra 7 265K",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "20核20线程，多任务/生产力强",
+    "自带核显，亮机/办公免独显",
+    "20核（8P+12E），生产力强且温度控制比上代好；需 LGA1851 主板。"
+   ],
+   "cons": [
+    "功耗 125W，需要更强的散热和供电",
+    "不附送散热器，需另购"
+   ]
+  },
+  {
+   "id": "mb-a620m-k",
+   "category": "mb",
+   "name": "华硕 PRIME A620M-K",
+   "brand": "ASUS",
+   "price": 649,
+   "priceRange": [
+    597,
+    714
+   ],
+   "tags": [
+    "入门",
+    "AM5"
+   ],
+   "notes": "AM5 入门板，够用但扩展性一般，适合 7500F 等 65W 处理器。",
+   "stability": 78,
+   "aesthetic": 45,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "socket": "AM5",
+    "chipset": "A620",
+    "memoryType": "DDR5",
+    "formFactor": "mATX",
+    "wifi": false,
+    "m2Slots": 1,
+    "dimmSlots": 2,
+    "pcieGen": 4
+   },
+   "seedPrice": 549,
+   "priceBasis": "estimate",
+   "priceSource": "折算参考（本渠道 A620M-PLUS 899）",
+   "priceSourceLabel": "折算参考（本渠道 A620M-PLUS 899）",
+   "priceRef": "",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "支持 PCIe 4.0",
+    "AM5 入门板，够用但扩展性一般，适合 7500F 等 65W 处理器。"
+   ],
+   "cons": [
+    "无无线网卡，需另配",
+    "M.2 盘位较少",
+    "A620 入门芯片组，扩展/供电一般"
+   ]
+  },
+  {
+   "id": "mb-b650m-snowdream",
+   "category": "mb",
+   "name": "精粤 B650M Snow Dream WIFI",
+   "brand": "JGINYUE",
+   "price": 699,
+   "priceRange": [
+    643,
+    769
+   ],
+   "tags": [
+    "白色",
+    "颜值",
+    "AM5"
+   ],
+   "notes": "白色 PCB + 银色装甲，预算有限的白色主题主板；BIOS 功能较基础。",
+   "stability": 74,
+   "aesthetic": 84,
+   "color": "white",
+   "rgb": true,
+   "spec": {
+    "socket": "AM5",
+    "chipset": "B650",
+    "memoryType": "DDR5",
+    "formFactor": "mATX",
+    "wifi": true,
+    "m2Slots": 2,
+    "dimmSlots": 4,
+    "pcieGen": 4
+   },
+   "seedPrice": 599,
+   "priceBasis": "estimate",
+   "priceSource": "折算参考（渠道 B760M 雪梦 499/699 D5）",
+   "priceSourceLabel": "折算参考（渠道 B760M 雪梦 499/699 D5）",
+   "priceRef": "",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "板载无线网卡",
+    "2 个 M.2 盘位，扩展方便",
+    "支持 PCIe 4.0",
+    "白色 PCB + 银色装甲，预算有限的白色主题主板；BIOS 功能较基础。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "mb-b650m-gaming-plus-wifi",
+   "category": "mb",
+   "name": "微星 PRO B650M GAMING PLUS WIFI",
+   "brand": "MSI",
+   "price": 1799,
+   "priceRange": [
+    1655,
+    1979
+   ],
+   "tags": [
+    "均衡",
+    "AM5"
+   ],
+   "notes": "口碑不错的 AM5 甜点板，供电和扩展平衡。",
+   "stability": 88,
+   "aesthetic": 60,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "socket": "AM5",
+    "chipset": "B650",
+    "memoryType": "DDR5",
+    "formFactor": "mATX",
+    "wifi": true,
+    "m2Slots": 2,
+    "dimmSlots": 4,
+    "pcieGen": 4
+   },
+   "seedPrice": 999,
+   "priceBasis": "channel-quote",
+   "priceSource": "批发报价单 零售价",
+   "priceSourceLabel": "批发报价单 零售价",
+   "priceRef": "TUF GAMING B650M-PLUS WIFI（供电 12+2）",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "板载无线网卡",
+    "2 个 M.2 盘位，扩展方便",
+    "支持 PCIe 4.0",
+    "口碑不错的 AM5 甜点板，供电和扩展平衡。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "mb-b650m-mortar-wifi",
+   "category": "mb",
+   "name": "微星 MAG B650M MORTAR WIFI",
+   "brand": "MSI",
+   "price": 1299,
+   "priceRange": [
+    1195,
+    1429
+   ],
+   "tags": [
+    "稳定",
+    "AM5"
+   ],
+   "notes": "迫击炮系列，供电扎实，适合 9700X/9800X3D 级别处理器。",
+   "stability": 90,
+   "aesthetic": 62,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "socket": "AM5",
+    "chipset": "B650",
+    "memoryType": "DDR5",
+    "formFactor": "mATX",
+    "wifi": true,
+    "m2Slots": 2,
+    "dimmSlots": 4,
+    "pcieGen": 4
+   },
+   "seedPrice": 1199,
+   "priceBasis": "estimate",
+   "priceSource": "折算参考",
+   "priceSourceLabel": "折算参考",
+   "priceRef": "",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "板载无线网卡",
+    "2 个 M.2 盘位，扩展方便",
+    "支持 PCIe 4.0",
+    "迫击炮系列，供电扎实，适合 9700X/9800X3D 级别处理器。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "mb-b850m-gaming-pro-wifi",
+   "category": "mb",
+   "name": "微星 B850M GAMING PRO WIFI",
+   "brand": "MSI",
+   "price": 1699,
+   "priceRange": [
+    1563,
+    1869
+   ],
+   "tags": [
+    "新平台",
+    "AM5"
+   ],
+   "notes": "B850 新芯片组，支持 PCIe 5.0 显卡与 M.2。",
+   "stability": 90,
+   "aesthetic": 56,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "socket": "AM5",
+    "chipset": "B850",
+    "memoryType": "DDR5",
+    "formFactor": "mATX",
+    "wifi": true,
+    "m2Slots": 2,
+    "dimmSlots": 4,
+    "pcieGen": 5
+   },
+   "seedPrice": 1249,
+   "priceBasis": "channel-quote",
+   "priceSource": "批发报价单 零售价",
+   "priceSourceLabel": "批发报价单 零售价",
+   "priceRef": "TUF GAMING B850M-PLUS WIFI（14+2+1）",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "板载无线网卡",
+    "2 个 M.2 盘位，扩展方便",
+    "支持 PCIe 4.0",
+    "B850 新芯片组，支持 PCIe 5.0 显卡与 M.2。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "mb-x670e-tomahawk-wifi",
+   "category": "mb",
+   "name": "微星 MAG X670E TOMAHAWK WIFI",
+   "brand": "MSI",
+   "price": 1999,
+   "priceRange": [
+    1839,
+    2199
+   ],
+   "tags": [
+    "旗舰",
+    "ATX",
+    "AM5"
+   ],
+   "notes": "ATX 大板，供电和扩展拉满，适合 9950X 等旗舰。",
+   "stability": 92,
+   "aesthetic": 58,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "socket": "AM5",
+    "chipset": "X670E",
+    "memoryType": "DDR5",
+    "formFactor": "ATX",
+    "wifi": true,
+    "m2Slots": 4,
+    "dimmSlots": 4,
+    "pcieGen": 5
+   },
+   "seedPrice": 1999,
+   "priceBasis": "estimate",
+   "priceSource": "折算参考（渠道 X670E-PLUS 2899）",
+   "priceSourceLabel": "折算参考（渠道 X670E-PLUS 2899）",
+   "priceRef": "",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "板载无线网卡",
+    "4 个 M.2 盘位，扩展方便",
+    "支持 PCIe 4.0",
+    "ATX 大板，供电和扩展拉满，适合 9950X 等旗舰。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "mb-b650-a-gaming-wifi",
+   "category": "mb",
+   "name": "华硕 ROG STRIX B650-A GAMING WIFI",
+   "brand": "ASUS",
+   "price": 2199,
+   "priceRange": [
+    2023,
+    2419
+   ],
+   "tags": [
+    "白色",
+    "颜值",
+    "ATX"
+   ],
+   "notes": "白色/银色装甲 ATX 大板，ROG 信仰税，颜值高。",
+   "stability": 90,
+   "aesthetic": 88,
+   "color": "white",
+   "rgb": true,
+   "spec": {
+    "socket": "AM5",
+    "chipset": "B650",
+    "memoryType": "DDR5",
+    "formFactor": "ATX",
+    "wifi": true,
+    "m2Slots": 3,
+    "dimmSlots": 4,
+    "pcieGen": 4
+   },
+   "seedPrice": 1699,
+   "priceBasis": "channel-quote",
+   "priceSource": "批发报价单 零售价",
+   "priceSourceLabel": "批发报价单 零售价",
+   "priceRef": "ROG STRIX B650-A GAMING WIFI",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "板载无线网卡",
+    "3 个 M.2 盘位，扩展方便",
+    "支持 PCIe 4.0",
+    "白色/银色装甲 ATX 大板，ROG 信仰税，颜值高。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "mb-b550m-pro-vdh",
+   "category": "mb",
+   "name": "微星 B550M PRO-VDH WIFI",
+   "brand": "MSI",
+   "price": 549,
+   "priceRange": [
+    505,
+    604
+   ],
+   "tags": [
+    "入门",
+    "AM4"
+   ],
+   "notes": "AM4 性价比主板，带 WiFi，搭配 5600/5600G 合适。",
+   "stability": 80,
+   "aesthetic": 45,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "socket": "AM4",
+    "chipset": "B550",
+    "memoryType": "DDR4",
+    "formFactor": "mATX",
+    "wifi": true,
+    "m2Slots": 1,
+    "dimmSlots": 4,
+    "pcieGen": 4
+   },
+   "seedPrice": 549,
+   "priceBasis": "estimate",
+   "priceSource": "折算参考（渠道 B550M-PLUS 789）",
+   "priceSourceLabel": "折算参考（渠道 B550M-PLUS 789）",
+   "priceRef": "",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "板载无线网卡",
+    "支持 PCIe 4.0",
+    "AM4 性价比主板，带 WiFi，搭配 5600/5600G 合适。"
+   ],
+   "cons": [
+    "M.2 盘位较少"
+   ]
+  },
+  {
+   "id": "mb-h610m-k-d4",
+   "category": "mb",
+   "name": "华硕 PRIME H610M-K D4",
+   "brand": "ASUS",
+   "price": 389,
+   "priceRange": [
+    358,
+    428
+   ],
+   "tags": [
+    "入门",
+    "性价比"
+   ],
+   "notes": "入门 H610 主板，仅 2 条内存槽、无 WiFi，适合 i3/i5 低功耗。",
+   "stability": 82,
+   "aesthetic": 42,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "socket": "LGA1700",
+    "chipset": "H610",
+    "memoryType": "DDR4",
+    "formFactor": "mATX",
+    "wifi": false,
+    "m2Slots": 1,
+    "dimmSlots": 2,
+    "pcieGen": 3
+   },
+   "seedPrice": 499,
+   "priceBasis": "channel-quote",
+   "priceSource": "批发报价单 零售价",
+   "priceSourceLabel": "批发报价单 零售价",
+   "priceRef": "H610M-K",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "入门 H610 主板，仅 2 条内存槽、无 WiFi，适合 i3/i5 低功耗。"
+   ],
+   "cons": [
+    "无无线网卡，需另配",
+    "M.2 盘位较少",
+    "PCIe 版本较低",
+    "H610 入门芯片组，扩展/供电一般"
+   ]
+  },
+  {
+   "id": "mb-b760m-e-d4",
+   "category": "mb",
+   "name": "微星 PRO B760M-E DDR4",
+   "brand": "MSI",
+   "price": 429,
+   "priceRange": [
+    395,
+    472
+   ],
+   "tags": [
+    "性价比",
+    "入门"
+   ],
+   "notes": "B760 入门板，DDR4 内存省钱，适合 12400F/12600KF。",
+   "stability": 82,
+   "aesthetic": 44,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "socket": "LGA1700",
+    "chipset": "B760",
+    "memoryType": "DDR4",
+    "formFactor": "mATX",
+    "wifi": false,
+    "m2Slots": 1,
+    "dimmSlots": 2,
+    "pcieGen": 4
+   },
+   "seedPrice": 649,
+   "priceBasis": "channel-quote",
+   "priceSource": "批发报价单 零售价",
+   "priceSourceLabel": "批发报价单 零售价",
+   "priceRef": "B760M-HD",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "支持 PCIe 4.0",
+    "B760 入门板，DDR4 内存省钱，适合 12400F/12600KF。"
+   ],
+   "cons": [
+    "无无线网卡，需另配",
+    "M.2 盘位较少"
+   ]
+  },
+  {
+   "id": "mb-b760m-snowdream",
+   "category": "mb",
+   "name": "精粤 B760M Snow Dream WIFI",
+   "brand": "JGINYUE",
+   "price": 499,
+   "priceRange": [
+    459,
+    549
+   ],
+   "tags": [
+    "白色",
+    "颜值",
+    "性价比"
+   ],
+   "notes": "白色 mATX 主板，带 WiFi，颜值高、BIOS 较基础。",
+   "stability": 78,
+   "aesthetic": 84,
+   "color": "white",
+   "rgb": true,
+   "spec": {
+    "socket": "LGA1700",
+    "chipset": "B760",
+    "memoryType": "DDR5",
+    "formFactor": "mATX",
+    "wifi": true,
+    "m2Slots": 2,
+    "dimmSlots": 4,
+    "pcieGen": 4
+   },
+   "seedPrice": 699,
+   "priceBasis": "channel-quote",
+   "priceSource": "批发报价单 零售价",
+   "priceSourceLabel": "批发报价单 零售价",
+   "priceRef": "B760M Snow dream",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "板载无线网卡",
+    "2 个 M.2 盘位，扩展方便",
+    "支持 PCIe 4.0",
+    "白色 mATX 主板，带 WiFi，颜值高、BIOS 较基础。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "mb-b760m-mortar-wifi-d5",
+   "category": "mb",
+   "name": "微星 MAG B760M MORTAR WIFI",
+   "brand": "MSI",
+   "price": 1199,
+   "priceRange": [
+    1103,
+    1319
+   ],
+   "tags": [
+    "稳定",
+    "均衡"
+   ],
+   "notes": "迫击炮 B760，供电扎实，适合 13600K/14600KF 级别。",
+   "stability": 88,
+   "aesthetic": 60,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "socket": "LGA1700",
+    "chipset": "B760",
+    "memoryType": "DDR5",
+    "formFactor": "mATX",
+    "wifi": true,
+    "m2Slots": 2,
+    "dimmSlots": 4,
+    "pcieGen": 4
+   },
+   "seedPrice": 1099,
+   "priceBasis": "estimate",
+   "priceSource": "折算参考（渠道 B760M-K WIFI 539）",
+   "priceSourceLabel": "折算参考（渠道 B760M-K WIFI 539）",
+   "priceRef": "",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "板载无线网卡",
+    "2 个 M.2 盘位，扩展方便",
+    "支持 PCIe 4.0",
+    "迫击炮 B760，供电扎实，适合 13600K/14600KF 级别。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "mb-b760-gaming-plus-wifi",
+   "category": "mb",
+   "name": "微星 B760 GAMING PLUS WIFI",
+   "brand": "MSI",
+   "price": 1099,
+   "priceRange": [
+    1011,
+    1209
+   ],
+   "tags": [
+    "ATX",
+    "均衡"
+   ],
+   "notes": "ATX 大板，扩展性好，适合搭配 i7 与中高端显卡。",
+   "stability": 88,
+   "aesthetic": 52,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "socket": "LGA1700",
+    "chipset": "B760",
+    "memoryType": "DDR5",
+    "formFactor": "ATX",
+    "wifi": true,
+    "m2Slots": 3,
+    "dimmSlots": 4,
+    "pcieGen": 4
+   },
+   "seedPrice": 1099,
+   "priceBasis": "estimate",
+   "priceSource": "折算参考",
+   "priceSourceLabel": "折算参考",
+   "priceRef": "",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "板载无线网卡",
+    "3 个 M.2 盘位，扩展方便",
+    "支持 PCIe 4.0",
+    "ATX 大板，扩展性好，适合搭配 i7 与中高端显卡。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "mb-z790-a-wifi",
+   "category": "mb",
+   "name": "微星 PRO Z790-A WIFI",
+   "brand": "MSI",
+   "price": 1899,
+   "priceRange": [
+    1747,
+    2089
+   ],
+   "tags": [
+    "旗舰",
+    "ATX",
+    "超频"
+   ],
+   "notes": "Z790 大板，支持超频与 PCIe 5.0，适合 i7/i9。",
+   "stability": 90,
+   "aesthetic": 60,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "socket": "LGA1700",
+    "chipset": "Z790",
+    "memoryType": "DDR5",
+    "formFactor": "ATX",
+    "wifi": true,
+    "m2Slots": 4,
+    "dimmSlots": 4,
+    "pcieGen": 5
+   },
+   "seedPrice": 1899,
+   "priceBasis": "estimate",
+   "priceSource": "折算参考",
+   "priceSourceLabel": "折算参考",
+   "priceRef": "",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "板载无线网卡",
+    "4 个 M.2 盘位，扩展方便",
+    "支持 PCIe 4.0",
+    "Z790 大板，支持超频与 PCIe 5.0，适合 i7/i9。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "mb-b860m-a-wifi",
+   "category": "mb",
+   "name": "微星 PRO B860M-A WIFI",
+   "brand": "MSI",
+   "price": 1499,
+   "priceRange": [
+    1379,
+    1649
+   ],
+   "tags": [
+    "新平台",
+    "白色",
+    "颜值"
+   ],
+   "notes": "LGA1851 白色/银色 mATX 主板，支持 PCIe 5.0。",
+   "stability": 88,
+   "aesthetic": 74,
+   "color": "white",
+   "rgb": false,
+   "spec": {
+    "socket": "LGA1851",
+    "chipset": "B860",
+    "memoryType": "DDR5",
+    "formFactor": "mATX",
+    "wifi": true,
+    "m2Slots": 2,
+    "dimmSlots": 4,
+    "pcieGen": 5
+   },
+   "seedPrice": 1299,
+   "priceBasis": "estimate",
+   "priceSource": "折算参考（PRIME B850M-K 1249 参考）",
+   "priceSourceLabel": "折算参考（PRIME B850M-K 1249 参考）",
+   "priceRef": "",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "板载无线网卡",
+    "2 个 M.2 盘位，扩展方便",
+    "支持 PCIe 4.0",
+    "LGA1851 白色/银色 mATX 主板，支持 PCIe 5.0。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "ram-ddr4-16g-3200",
+   "category": "ram",
+   "name": "金士顿 16GB(8G×2) DDR4 3200",
+   "brand": "Kingston",
+   "price": 699,
+   "priceRange": [
+    643,
+    769
+   ],
+   "tags": [
+    "入门",
+    "双通道"
+   ],
+   "notes": "DDR4 16GB 双通道，入门游戏和办公够用。",
+   "stability": 84,
+   "aesthetic": 44,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "memoryType": "DDR4",
+    "capacityGb": 16,
+    "sticks": 2,
+    "speedMhz": 3200,
+    "cl": 16
+   },
+   "seedPrice": 250,
+   "priceBasis": "channel-quote",
+   "priceSource": "批发报价单（威刚 8G-3200 ¥359×2 折算）",
+   "priceSourceLabel": "批发报价单（威刚 8G-3200 ¥359×2 折算）",
+   "priceRef": "威刚 8G 3200 DDR4 万紫千红",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "双条组成双通道",
+    "16GB 满足主流使用",
+    "DDR4 16GB 双通道，入门游戏和办公够用。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "ram-ddr4-32g-3200-silver",
+   "category": "ram",
+   "name": "金百达 银爵 32GB(16G×2) DDR4 3200",
+   "brand": "KingBank",
+   "price": 1050,
+   "priceRange": [
+    1103,
+    1319
+   ],
+   "tags": [
+    "白色",
+    "颜值",
+    "大容量"
+   ],
+   "notes": "银色马甲 32GB 双通道，适合白色主题与多开需求。",
+   "stability": 84,
+   "aesthetic": 68,
+   "color": "white",
+   "rgb": false,
+   "spec": {
+    "memoryType": "DDR4",
+    "capacityGb": 32,
+    "sticks": 2,
+    "speedMhz": 3200,
+    "cl": 16
+   },
+   "seedPrice": 1050,
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceRef": "威刚 16G 3200 DDR4",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "双条组成双通道",
+    "32GB 容量充足，游戏/剪辑够用",
+    "银色马甲 32GB 双通道，适合白色主题与多开需求。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "ram-ddr5-16g-5600",
+   "category": "ram",
+   "name": "光威 天策 16GB(8G×2) DDR5 5600",
+   "brand": "GLOWAY",
+   "price": 1599,
+   "priceRange": [
+    1471,
+    1759
+   ],
+   "tags": [
+    "入门",
+    "DDR5"
+   ],
+   "notes": "DDR5 16GB 双通道，适合预算有限的 AM5 新机。",
+   "stability": 76,
+   "aesthetic": 52,
+   "color": "white",
+   "rgb": false,
+   "spec": {
+    "memoryType": "DDR5",
+    "capacityGb": 16,
+    "sticks": 2,
+    "speedMhz": 5600,
+    "cl": 36
+   },
+   "seedPrice": 459,
+   "priceBasis": "channel-quote",
+   "priceSource": "批发报价单（8G-5600 ¥839×2 折算）",
+   "priceSourceLabel": "批发报价单（8G-5600 ¥839×2 折算）",
+   "priceRef": "威刚 8G 5600 DDR5",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "双条组成双通道",
+    "16GB 满足主流使用",
+    "DDR5 16GB 双通道，适合预算有限的 AM5 新机。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "ram-ddr5-16g-6000-silver",
+   "category": "ram",
+   "name": "金百达 银爵 16GB(8G×2) DDR5 6000",
+   "brand": "KingBank",
+   "price": 1500,
+   "priceRange": [
+    1526,
+    1825
+   ],
+   "tags": [
+    "白色",
+    "颜值",
+    "DDR5"
+   ],
+   "notes": "6000MHz C30 甜点频率 16GB 套装。",
+   "stability": 80,
+   "aesthetic": 64,
+   "color": "white",
+   "rgb": false,
+   "spec": {
+    "memoryType": "DDR5",
+    "capacityGb": 16,
+    "sticks": 2,
+    "speedMhz": 6000,
+    "cl": 30
+   },
+   "seedPrice": 1500,
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceRef": "",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "双条组成双通道",
+    "16GB 满足主流使用",
+    "6000MHz 高频",
+    "6000MHz C30 甜点频率 16GB 套装。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "ram-ddr5-32g-6000-silver",
+   "category": "ram",
+   "name": "金百达 银爵 32GB(16G×2) DDR5 6000",
+   "brand": "KingBank",
+   "price": 3000,
+   "priceRange": [
+    2714,
+    3245
+   ],
+   "tags": [
+    "白色",
+    "颜值",
+    "DDR5",
+    "主流"
+   ],
+   "notes": "AM5/新平台甜点 32GB 6000 C32，海力士颗粒版本更稳。",
+   "stability": 82,
+   "aesthetic": 64,
+   "color": "white",
+   "rgb": false,
+   "spec": {
+    "memoryType": "DDR5",
+    "capacityGb": 32,
+    "sticks": 2,
+    "speedMhz": 6000,
+    "cl": 32
+   },
+   "seedPrice": 3000,
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceRef": "DDR5-6000 32GB ≈ ¥2950",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "双条组成双通道",
+    "32GB 容量充足，游戏/剪辑够用",
+    "6000MHz 高频",
+    "AM5/新平台甜点 32GB 6000 C32，海力士颗粒版本更稳。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "ram-ddr5-32g-6400-rgb-white",
+   "category": "ram",
+   "name": "金百达 刃 32GB(16G×2) DDR5 6400 RGB",
+   "brand": "KingBank",
+   "price": 3299,
+   "priceRange": [
+    3035,
+    3629
+   ],
+   "tags": [
+    "白色",
+    "RGB",
+    "颜值"
+   ],
+   "notes": "白色 RGB 灯条，6400MHz 高频，适合白色灯效主机。",
+   "stability": 84,
+   "aesthetic": 86,
+   "color": "white",
+   "rgb": true,
+   "spec": {
+    "memoryType": "DDR5",
+    "capacityGb": 32,
+    "sticks": 2,
+    "speedMhz": 6400,
+    "cl": 32
+   },
+   "seedPrice": 1299,
+   "priceBasis": "estimate",
+   "priceSource": "折算参考（32G-5600 渠道价 ¥3030 + 高频 RGB 溢价）",
+   "priceSourceLabel": "折算参考（32G-5600 渠道价 ¥3030 + 高频 RGB 溢价）",
+   "priceRef": "威刚 32G 5600 DDR5 ¥3030",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "双条组成双通道",
+    "32GB 容量充足，游戏/剪辑够用",
+    "6400MHz 高频",
+    "RGB 灯效，颜值加分",
+    "白色 RGB 灯条，6400MHz 高频，适合白色灯效主机。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "ram-ddr5-32g-6400-rgb-black",
+   "category": "ram",
+   "name": "金士顿 叛逆者 32GB(16G×2) DDR5 6400 RGB",
+   "brand": "Kingston",
+   "price": 3399,
+   "priceRange": [
+    3127,
+    3739
+   ],
+   "tags": [
+    "RGB",
+    "颜值",
+    "高频"
+   ],
+   "notes": "黑色 RGB 灯条，6400MHz 高频，兼容性好。",
+   "stability": 86,
+   "aesthetic": 82,
+   "color": "black",
+   "rgb": true,
+   "spec": {
+    "memoryType": "DDR5",
+    "capacityGb": 32,
+    "sticks": 2,
+    "speedMhz": 6400,
+    "cl": 32
+   },
+   "seedPrice": 1399,
+   "priceBasis": "estimate",
+   "priceSource": "折算参考（同上，金士顿品牌溢价）",
+   "priceSourceLabel": "折算参考（同上，金士顿品牌溢价）",
+   "priceRef": "",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "双条组成双通道",
+    "32GB 容量充足，游戏/剪辑够用",
+    "6400MHz 高频",
+    "RGB 灯效，颜值加分",
+    "黑色 RGB 灯条，6400MHz 高频，兼容性好。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "ram-ddr5-64g-6000",
+   "category": "ram",
+   "name": "芝奇 焰锋戟 64GB(32G×2) DDR5 6000 CL30",
+   "brand": "G.SKILL",
+   "price": 5899,
+   "priceRange": [
+    5427,
+    6489
+   ],
+   "tags": [
+    "大容量",
+    "生产力",
+    "RGB"
+   ],
+   "notes": "64GB 大容量套装，适合剪辑、渲染和虚拟机。",
+   "stability": 88,
+   "aesthetic": 76,
+   "color": "black",
+   "rgb": true,
+   "spec": {
+    "memoryType": "DDR5",
+    "capacityGb": 64,
+    "sticks": 2,
+    "speedMhz": 6000,
+    "cl": 30
+   },
+   "seedPrice": 2299,
+   "priceBasis": "estimate",
+   "priceSource": "折算参考（32G 行情 ×2）",
+   "priceSourceLabel": "折算参考（32G 行情 ×2）",
+   "priceRef": "",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "双条组成双通道",
+    "64GB 容量充足，游戏/剪辑够用",
+    "6000MHz 高频",
+    "RGB 灯效，颜值加分",
+    "64GB 大容量套装，适合剪辑、渲染和虚拟机。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "gpu-rx6500xt-4g",
+   "category": "gpu",
+   "name": "蓝宝石 RX 6500 XT 4GB 白金版",
+   "brand": "SAPPHIRE",
+   "price": 899,
+   "priceRange": [
+    827,
+    989
+   ],
+   "tags": [
+    "入门",
+    "1080P"
+   ],
+   "notes": "低价亮机卡，1080P 网游尚可；显存仅 4GB，建议 PCIe 4.0 平台。",
+   "stability": 78,
+   "aesthetic": 46,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "vramGb": 4,
+    "tdp": 107,
+    "lengthMm": 240,
+    "gamePerf": 38,
+    "rayPerf": 20
+   },
+   "seedPrice": 899,
+   "priceBasis": "channel-quote",
+   "priceSource": "批发报价单 渠道价",
+   "priceSourceLabel": "批发报价单 渠道价",
+   "priceRef": "RX 6500 4G D6",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "低价亮机卡，1080P 网游尚可；显存仅 4GB，建议 PCIe 4.0 平台。"
+   ],
+   "cons": [
+    "4GB 显存偏小，高画质可能爆显存"
+   ]
+  },
+  {
+   "id": "gpu-rtx5050-8g",
+   "category": "gpu",
+   "name": "技嘉 RTX 5050 8G 风魔",
+   "brand": "GIGABYTE",
+   "price": 2899,
+   "priceRange": [
+    2667,
+    3189
+   ],
+   "tags": [
+    "1080P",
+    "入门"
+   ],
+   "notes": "50 系入门卡，支持 DLSS 4，1080P 游戏够用。",
+   "stability": 85,
+   "aesthetic": 50,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "vramGb": 8,
+    "tdp": 130,
+    "lengthMm": 250,
+    "gamePerf": 62,
+    "rayPerf": 60
+   },
+   "seedPrice": 1999,
+   "priceBasis": "channel-quote",
+   "priceSource": "批发报价单 渠道价（索泰）",
+   "priceSourceLabel": "批发报价单 渠道价（索泰）",
+   "priceRef": "索泰 RTX 5050 8GB TWIN EDGE OC",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "8GB 显存，主流游戏够用",
+    "50 系入门卡，支持 DLSS 4，1080P 游戏够用。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "gpu-arc-b570-10g",
+   "category": "gpu",
+   "name": "铭瑄 Intel Arc B570 10G",
+   "brand": "MAXSUN",
+   "price": 2699,
+   "priceRange": [
+    2483,
+    2969
+   ],
+   "tags": [
+    "性价比",
+    "1080P"
+   ],
+   "notes": "10GB 显存性价比高，支持 XeSS；部分老游戏和驱动兼容性需留意。",
+   "stability": 70,
+   "aesthetic": 54,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "vramGb": 10,
+    "tdp": 150,
+    "lengthMm": 260,
+    "gamePerf": 66,
+    "rayPerf": 56
+   },
+   "seedPrice": 2699,
+   "priceBasis": "estimate",
+   "priceSource": "折算参考（本渠道无此型号）",
+   "priceSourceLabel": "折算参考（本渠道无此型号）",
+   "priceRef": "",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "10GB 显存，主流游戏够用",
+    "10GB 显存性价比高，支持 XeSS；部分老游戏和驱动兼容性需留意。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "gpu-rtx5060-8g-techan",
+   "category": "gpu",
+   "name": "七彩虹 战斧 RTX 5060 8G",
+   "brand": "Colorful",
+   "price": 3300,
+   "priceRange": [
+    2851,
+    3347
+   ],
+   "tags": [
+    "主流",
+    "1080P/2K"
+   ],
+   "notes": "主流甜点卡，DLSS 4 加持，8GB 显存够 1080P/2K 中高画质。",
+   "stability": 84,
+   "aesthetic": 50,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "vramGb": 8,
+    "tdp": 145,
+    "lengthMm": 280,
+    "gamePerf": 78,
+    "rayPerf": 76
+   },
+   "seedPrice": 3300,
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceRef": "索泰 RTX 5060 8GB 星夜 OC",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "8GB 显存，主流游戏够用",
+    "主流甜点卡，DLSS 4 加持，8GB 显存够 1080P/2K 中高画质。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "gpu-rtx5060-8g-ultraw",
+   "category": "gpu",
+   "name": "七彩虹 iGame RTX 5060 Ultra W OC 8G 白色",
+   "brand": "Colorful",
+   "price": 3300,
+   "priceRange": [
+    2851,
+    3347
+   ],
+   "tags": [
+    "白色",
+    "颜值",
+    "RGB",
+    "主流"
+   ],
+   "notes": "白色三风扇 + RGB，颜值高，适合白色海景房。",
+   "stability": 84,
+   "aesthetic": 92,
+   "color": "white",
+   "rgb": true,
+   "spec": {
+    "vramGb": 8,
+    "tdp": 145,
+    "lengthMm": 300,
+    "gamePerf": 80,
+    "rayPerf": 78
+   },
+   "seedPrice": 3300,
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceRef": "索泰 RTX 5060 8GB",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "8GB 显存，主流游戏够用",
+    "游戏性能不错",
+    "白色三风扇 + RGB，颜值高，适合白色海景房。"
+   ],
+   "cons": [
+    "长度 300mm，需确认机箱限长"
+   ]
+  },
+  {
+   "id": "gpu-rtx5060ti-8g",
+   "category": "gpu",
+   "name": "微星 RTX 5060 Ti VENTUS 2X 8G",
+   "brand": "MSI",
+   "price": 3800,
+   "priceRange": [
+    3400,
+    4736
+   ],
+   "tags": [
+    "2K",
+    "主流"
+   ],
+   "notes": "5060 Ti 8G 版本，2K 游戏性能不错，但 8GB 显存在大型 3A 高画质下略紧。",
+   "stability": 85,
+   "aesthetic": 50,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "vramGb": 8,
+    "tdp": 180,
+    "lengthMm": 250,
+    "gamePerf": 86,
+    "rayPerf": 85
+   },
+   "seedPrice": 3800,
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceRef": "索泰 RTX 5060TI 8GB 星夜 OC",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "8GB 显存，主流游戏够用",
+    "游戏性能不错",
+    "5060 Ti 8G 版本，2K 游戏性能不错，但 8GB 显存在大型 3A 高画质下略紧。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "gpu-rtx5060ti-16g-ultraw",
+   "category": "gpu",
+   "name": "七彩虹 iGame RTX 5060 Ti Ultra W OC 16G 白色",
+   "brand": "Colorful",
+   "price": 6398,
+   "priceRange": [
+    3400,
+    4851
+   ],
+   "tags": [
+    "白色",
+    "颜值",
+    "2K",
+    "大显存"
+   ],
+   "notes": "16GB 大显存 + 白色外观，兼顾 2K 游戏和 AI/剪辑显存需求。",
+   "stability": 85,
+   "aesthetic": 93,
+   "color": "white",
+   "rgb": true,
+   "spec": {
+    "vramGb": 16,
+    "tdp": 180,
+    "lengthMm": 310,
+    "gamePerf": 88,
+    "rayPerf": 87
+   },
+   "seedPrice": 6398,
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceRef": "",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "16GB 大显存，适合高画质/创作",
+    "游戏性能不错",
+    "16GB 大显存 + 白色外观，兼顾 2K 游戏和 AI/剪辑显存需求。"
+   ],
+   "cons": [
+    "长度 310mm，需确认机箱限长"
+   ]
+  },
+  {
+   "id": "gpu-rx9060xt-16g",
+   "category": "gpu",
+   "name": "蓝宝石 RX 9060 XT 16GB 脉动",
+   "brand": "SAPPHIRE",
+   "price": 4700,
+   "priceRange": [
+    4599,
+    5499
+   ],
+   "tags": [
+    "2K",
+    "大显存",
+    "性价比"
+   ],
+   "notes": "16GB 显存性价比出色，光栅性能好，光追弱于 N 卡。",
+   "stability": 78,
+   "aesthetic": 55,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "vramGb": 16,
+    "tdp": 182,
+    "lengthMm": 280,
+    "gamePerf": 87,
+    "rayPerf": 77
+   },
+   "seedPrice": 4999,
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceRef": "蓝宝石 RX9060XT 16G OC 脉动",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "16GB 大显存，适合高画质/创作",
+    "游戏性能不错",
+    "16GB 显存性价比出色，光栅性能好，光追弱于 N 卡。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "gpu-rx9070gre-12g",
+   "category": "gpu",
+   "name": "蓝宝石 RX 9070 GRE 12G 白金版",
+   "brand": "SAPPHIRE",
+   "price": 3900,
+   "priceRange": [
+    4691,
+    5609
+   ],
+   "tags": [
+    "2K 高刷",
+    "性能"
+   ],
+   "notes": "2K 高刷性价比之选，12GB 显存，建议 650W 以上电源。",
+   "stability": 80,
+   "aesthetic": 55,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "vramGb": 12,
+    "tdp": 220,
+    "lengthMm": 300,
+    "gamePerf": 96,
+    "rayPerf": 88
+   },
+   "seedPrice": 4000,
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceRef": "蓝宝石 RX 9070 GRE 12G 脉动",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "12GB 大显存，适合高画质/创作",
+    "游戏性能不错",
+    "2K 高刷性价比之选，12GB 显存，建议 650W 以上电源。"
+   ],
+   "cons": [
+    "功耗 220W，需要更大电源和机箱风道",
+    "长度 300mm，需确认机箱限长"
+   ]
+  },
+  {
+   "id": "gpu-rx9070-16g-white",
+   "category": "gpu",
+   "name": "蓝宝石 RX 9070 16G 超白金 白色",
+   "brand": "SAPPHIRE",
+   "price": 5699,
+   "priceRange": [
+    5243,
+    6269
+   ],
+   "tags": [
+    "白色",
+    "颜值",
+    "2K/4K",
+    "RGB"
+   ],
+   "notes": "白色超白金，16GB 显存，2K 高刷/入门 4K；建议 750W+ 电源。",
+   "stability": 82,
+   "aesthetic": 86,
+   "color": "white",
+   "rgb": true,
+   "spec": {
+    "vramGb": 16,
+    "tdp": 260,
+    "lengthMm": 320,
+    "gamePerf": 108,
+    "rayPerf": 97
+   },
+   "seedPrice": 5298,
+   "priceBasis": "channel-quote",
+   "priceSource": "批发报价单 渠道价（蓝宝石）",
+   "priceSourceLabel": "批发报价单 渠道价（蓝宝石）",
+   "priceRef": "蓝宝石 RX9070 16G 脉动",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "16GB 大显存，适合高画质/创作",
+    "游戏性能不错",
+    "白色超白金，16GB 显存，2K 高刷/入门 4K；建议 750W+ 电源。"
+   ],
+   "cons": [
+    "功耗 260W，需要更大电源和机箱风道",
+    "长度 320mm，需确认机箱限长"
+   ]
+  },
+  {
+   "id": "gpu-rtx5070-12g",
+   "category": "gpu",
+   "name": "微星 RTX 5070 VENTUS 3X OC 12G",
+   "brand": "MSI",
+   "price": 6800,
+   "priceRange": [
+    5979,
+    7149
+   ],
+   "tags": [
+    "2K 高刷",
+    "光追"
+   ],
+   "notes": "5070 12GB，光追和 DLSS 生态强，2K 高刷主力。",
+   "stability": 85,
+   "aesthetic": 55,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "vramGb": 12,
+    "tdp": 250,
+    "lengthMm": 310,
+    "gamePerf": 102,
+    "rayPerf": 100
+   },
+   "seedPrice": 6800,
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceRef": "",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "12GB 大显存，适合高画质/创作",
+    "游戏性能不错",
+    "5070 12GB，光追和 DLSS 生态强，2K 高刷主力。"
+   ],
+   "cons": [
+    "功耗 250W，需要更大电源和机箱风道",
+    "长度 310mm，需确认机箱限长"
+   ]
+  },
+  {
+   "id": "gpu-rtx5070-12g-white",
+   "category": "gpu",
+   "name": "七彩虹 iGame RTX 5070 Ultra W OC 12G 白色",
+   "brand": "Colorful",
+   "price": 6499,
+   "priceRange": [
+    5979,
+    7149
+   ],
+   "tags": [
+    "白色",
+    "颜值",
+    "RGB",
+    "2K 高刷"
+   ],
+   "notes": "白色 Ultra W 5070，颜值和性能兼顾。",
+   "stability": 85,
+   "aesthetic": 93,
+   "color": "white",
+   "rgb": true,
+   "spec": {
+    "vramGb": 12,
+    "tdp": 250,
+    "lengthMm": 320,
+    "gamePerf": 104,
+    "rayPerf": 101
+   },
+   "seedPrice": 5699,
+   "priceBasis": "estimate",
+   "priceSource": "折算参考（本渠道仅 5070Ti/5080）",
+   "priceSourceLabel": "折算参考（本渠道仅 5070Ti/5080）",
+   "priceRef": "",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "12GB 大显存，适合高画质/创作",
+    "游戏性能不错",
+    "白色 Ultra W 5070，颜值和性能兼顾。"
+   ],
+   "cons": [
+    "功耗 250W，需要更大电源和机箱风道",
+    "长度 320mm，需确认机箱限长"
+   ]
+  },
+  {
+   "id": "gpu-rtx5070ti-16g",
+   "category": "gpu",
+   "name": "微星 RTX 5070 Ti VENTUS 3X 16G",
+   "brand": "MSI",
+   "price": 10000,
+   "priceRange": [
+    6862,
+    8056
+   ],
+   "tags": [
+    "4K",
+    "生产力",
+    "旗舰"
+   ],
+   "notes": "16GB 显存，2K 高刷/4K 游戏和生产力都强；价格处于高位。",
+   "stability": 86,
+   "aesthetic": 55,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "vramGb": 16,
+    "tdp": 300,
+    "lengthMm": 320,
+    "gamePerf": 112,
+    "rayPerf": 110
+   },
+   "seedPrice": 10000,
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceRef": "索泰 RTX 5070TI 16GB XGAMING OC",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "16GB 大显存，适合高画质/创作",
+    "游戏性能不错",
+    "16GB 显存，2K 高刷/4K 游戏和生产力都强；价格处于高位。"
+   ],
+   "cons": [
+    "功耗 300W，需要更大电源和机箱风道",
+    "长度 320mm，需确认机箱限长"
+   ]
+  },
+  {
+   "id": "gpu-rtx5080-16g",
+   "category": "gpu",
+   "name": "微星 RTX 5080 GAMING TRIO OC 16G",
+   "brand": "MSI",
+   "price": 14309,
+   "priceRange": [
+    11480,
+    15631
+   ],
+   "tags": [
+    "4K",
+    "旗舰",
+    "生产力"
+   ],
+   "notes": "4K 高画质/光追旗舰，建议 850W 以上电源。",
+   "stability": 86,
+   "aesthetic": 65,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "vramGb": 16,
+    "tdp": 360,
+    "lengthMm": 330,
+    "gamePerf": 122,
+    "rayPerf": 122
+   },
+   "seedPrice": 14309,
+   "priceBasis": "market-range",
+   "priceSource": "公开均价区间（样本分歧，待核价）",
+   "priceSourceLabel": "公开均价区间（样本分歧，待核价）",
+   "priceRef": "索泰 RTX 5080 16GB SOLID CORE OC",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "16GB 大显存，适合高画质/创作",
+    "游戏性能不错",
+    "4K 高画质/光追旗舰，建议 850W 以上电源。"
+   ],
+   "cons": [
+    "功耗 360W，需要更大电源和机箱风道",
+    "长度 330mm，需确认机箱限长"
+   ]
+  },
+  {
+   "id": "gpu-rtx5090-32g",
+   "category": "gpu",
+   "name": "微星 RTX 5090 SUPRIM 32G",
+   "brand": "MSI",
+   "price": 24399,
+   "priceRange": [
+    40698,
+    56350
+   ],
+   "tags": [
+    "4K",
+    "旗舰",
+    "AI 生产力",
+    "RGB"
+   ],
+   "notes": "旗舰卡皇，4K 光追与 AI 生产力拉满，需 1000W+ 电源。",
+   "stability": 84,
+   "aesthetic": 75,
+   "color": "black",
+   "rgb": true,
+   "spec": {
+    "vramGb": 32,
+    "tdp": 575,
+    "lengthMm": 360,
+    "gamePerf": 140,
+    "rayPerf": 140
+   },
+   "seedPrice": 24399,
+   "priceBasis": "market-range",
+   "priceSource": "公开均价区间（样本分歧，待核价）",
+   "priceSourceLabel": "公开均价区间（样本分歧，待核价）",
+   "priceRef": "",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "32GB 大显存，适合高画质/创作",
+    "游戏性能不错",
+    "旗舰卡皇，4K 光追与 AI 生产力拉满，需 1000W+ 电源。"
+   ],
+   "cons": [
+    "功耗 575W，需要更大电源和机箱风道",
+    "长度 360mm，需确认机箱限长"
+   ]
+  },
+  {
+   "id": "ssd-nvme-512g-gen3",
+   "category": "ssd",
+   "name": "致态 TiPlus5000 512GB",
+   "brand": "致态",
+   "price": 549,
+   "priceRange": [
+    505,
+    604
+   ],
+   "tags": [
+    "入门",
+    "系统盘"
+   ],
+   "notes": "PCIe 3.0 入门固态，适合低预算系统盘。",
+   "stability": 82,
+   "aesthetic": 50,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "capacityGb": 512,
+    "interface": "PCIe 3.0 NVMe",
+    "readMbps": 3500,
+    "writeMbps": 2500
+   },
+   "seedPrice": 299,
+   "priceBasis": "estimate",
+   "priceSource": "折算参考（渠道 S30 500G ¥699）",
+   "priceSourceLabel": "折算参考（渠道 S30 500G ¥699）",
+   "priceRef": "",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "512GB 入门容量",
+    "PCIe 3.0 入门固态，适合低预算系统盘。"
+   ],
+   "cons": [
+    "PCIe 3.0，速度较新一代慢"
+   ]
+  },
+  {
+   "id": "ssd-nvme-1tb-gen4",
+   "category": "ssd",
+   "name": "致态 TiPlus7100 1TB",
+   "brand": "致态",
+   "price": 750,
+   "priceRange": [
+    919,
+    1099
+   ],
+   "tags": [
+    "主流",
+    "性价比",
+    "PCIe 4.0"
+   ],
+   "notes": "国产 PCIe 4.0 口碑盘，功耗低、速度快，适合大众装机。",
+   "stability": 88,
+   "aesthetic": 55,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "capacityGb": 1024,
+    "interface": "PCIe 4.0 NVMe",
+    "readMbps": 7000,
+    "writeMbps": 6000
+   },
+   "seedPrice": 750,
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceRef": "威刚 XPG GAMMIX S30 1000GB",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "1024GB 容量，系统和游戏都够放",
+    "PCIe 4.0 高速",
+    "国产 PCIe 4.0 口碑盘，功耗低、速度快，适合大众装机。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "ssd-nvme-2tb-gen4",
+   "category": "ssd",
+   "name": "致态 TiPlus7100 2TB",
+   "brand": "致态",
+   "price": 1300,
+   "priceRange": [
+    1747,
+    2089
+   ],
+   "tags": [
+    "大容量",
+    "PCIe 4.0",
+    "主推"
+   ],
+   "notes": "2TB 大容量 PCIe 4.0，游戏库和剪辑素材都够放。",
+   "stability": 88,
+   "aesthetic": 55,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "capacityGb": 2048,
+    "interface": "PCIe 4.0 NVMe",
+    "readMbps": 7000,
+    "writeMbps": 6000
+   },
+   "seedPrice": 1300,
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceRef": "",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "2048GB 容量，系统和游戏都够放",
+    "PCIe 4.0 高速",
+    "2TB 大容量 PCIe 4.0，游戏库和剪辑素材都够放。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "ssd-nvme-1tb-990pro",
+   "category": "ssd",
+   "name": "三星 990 PRO 1TB",
+   "brand": "SAMSUNG",
+   "price": 1099,
+   "priceRange": [
+    1011,
+    1209
+   ],
+   "tags": [
+    "旗舰",
+    "PCIe 4.0"
+   ],
+   "notes": "旗舰级 PCIe 4.0，性能强、兼容性好。",
+   "stability": 90,
+   "aesthetic": 55,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "capacityGb": 1024,
+    "interface": "PCIe 4.0 NVMe",
+    "readMbps": 7450,
+    "writeMbps": 6900
+   },
+   "seedPrice": 699,
+   "priceBasis": "estimate",
+   "priceSource": "折算参考（S50 Pro 1TB 渠道 ¥1039）",
+   "priceSourceLabel": "折算参考（S50 Pro 1TB 渠道 ¥1039）",
+   "priceRef": "",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "1024GB 容量，系统和游戏都够放",
+    "PCIe 4.0 高速",
+    "旗舰级 PCIe 4.0，性能强、兼容性好。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "ssd-nvme-2tb-990pro",
+   "category": "ssd",
+   "name": "三星 990 PRO 2TB",
+   "brand": "SAMSUNG",
+   "price": 2099,
+   "priceRange": [
+    1931,
+    2309
+   ],
+   "tags": [
+    "旗舰",
+    "大容量"
+   ],
+   "notes": "2TB 旗舰级 PCIe 4.0，适合重载生产力与游戏。",
+   "stability": 90,
+   "aesthetic": 55,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "capacityGb": 2048,
+    "interface": "PCIe 4.0 NVMe",
+    "readMbps": 7450,
+    "writeMbps": 6900
+   },
+   "seedPrice": 1199,
+   "priceBasis": "estimate",
+   "priceSource": "折算参考",
+   "priceSourceLabel": "折算参考",
+   "priceRef": "",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "2048GB 容量，系统和游戏都够放",
+    "PCIe 4.0 高速",
+    "2TB 旗舰级 PCIe 4.0，适合重载生产力与游戏。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "ssd-nvme-1tb-gen5",
+   "category": "ssd",
+   "name": "三星 9100 PRO 1TB",
+   "brand": "SAMSUNG",
+   "price": 1425,
+   "priceRange": [
+    1311,
+    1568
+   ],
+   "tags": [
+    "PCIe 5.0",
+    "旗舰"
+   ],
+   "notes": "PCIe 5.0 新旗舰，顺序读写极高，发热也更高。",
+   "stability": 86,
+   "aesthetic": 62,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "capacityGb": 1024,
+    "interface": "PCIe 5.0 NVMe",
+    "readMbps": 14800,
+    "writeMbps": 13400
+   },
+   "seedPrice": 1099,
+   "priceBasis": "channel-quote",
+   "priceSource": "批发报价单 渠道价",
+   "priceSourceLabel": "批发报价单 渠道价",
+   "priceRef": "三星 9100PRO 1T PCIe 5.0",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "1024GB 容量，系统和游戏都够放",
+    "PCIe 5.0 新旗舰，顺序读写极高，发热也更高。"
+   ],
+   "cons": [
+    "PCIe 3.0，速度较新一代慢"
+   ]
+  },
+  {
+   "id": "ssd-nvme-2tb-gen5",
+   "category": "ssd",
+   "name": "三星 9100 PRO 2TB",
+   "brand": "SAMSUNG",
+   "price": 2585,
+   "priceRange": [
+    2378,
+    2844
+   ],
+   "tags": [
+    "PCIe 5.0",
+    "旗舰",
+    "大容量"
+   ],
+   "notes": "2TB PCIe 5.0 旗舰，适合高端生产力平台。",
+   "stability": 86,
+   "aesthetic": 62,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "capacityGb": 2048,
+    "interface": "PCIe 5.0 NVMe",
+    "readMbps": 14800,
+    "writeMbps": 13400
+   },
+   "seedPrice": 1899,
+   "priceBasis": "channel-quote",
+   "priceSource": "批发报价单 渠道价",
+   "priceSourceLabel": "批发报价单 渠道价",
+   "priceRef": "三星 9100PRO 2T PCIe 5.0",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "2048GB 容量，系统和游戏都够放",
+    "2TB PCIe 5.0 旗舰，适合高端生产力平台。"
+   ],
+   "cons": [
+    "PCIe 3.0，速度较新一代慢"
+   ]
+  },
+  {
+   "id": "ssd-sata-1tb",
+   "category": "ssd",
+   "name": "金士顿 A400 1TB SATA",
+   "brand": "Kingston",
+   "price": 899,
+   "priceRange": [
+    827,
+    989
+   ],
+   "tags": [
+    "SATA",
+    "入门"
+   ],
+   "notes": "SATA 入门盘，适合老平台或不支持 NVMe 的机器。",
+   "stability": 76,
+   "aesthetic": 40,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "capacityGb": 1024,
+    "interface": "SATA 3.0",
+    "readMbps": 500,
+    "writeMbps": 450
+   },
+   "seedPrice": 499,
+   "priceBasis": "estimate",
+   "priceSource": "折算参考（渠道 SATA 1TB 约 ¥900）",
+   "priceSourceLabel": "折算参考（渠道 SATA 1TB 约 ¥900）",
+   "priceRef": "",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "1024GB 容量，系统和游戏都够放",
+    "SATA 入门盘，适合老平台或不支持 NVMe 的机器。"
+   ],
+   "cons": [
+    "PCIe 3.0，速度较新一代慢"
+   ]
+  },
+  {
+   "id": "psu-550w-bronze",
+   "category": "psu",
+   "name": "航嘉 WD550K 550W 铜牌",
+   "brand": "Huntkey",
+   "price": 259,
+   "priceRange": [
+    233,
+    290
+   ],
+   "tags": [
+    "入门",
+    "性价比"
+   ],
+   "notes": "550W 铜牌非模组，适合核显办公机或入门显卡。",
+   "stability": 74,
+   "aesthetic": 40,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "wattage": 550,
+    "efficiency": "铜牌",
+    "modular": "非模组",
+    "standard": "ATX",
+    "atx3": false
+   },
+   "priceBasis": "estimate",
+   "priceSource": "综合参考行情（未取到该型号渠道价）",
+   "priceSourceLabel": "综合参考行情（未取到该型号渠道价）",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "550W 额定功率",
+    "550W 铜牌非模组，适合核显办公机或入门显卡。"
+   ],
+   "cons": [
+    "铜牌能效",
+    "非模组，线材固定",
+    "非 ATX3，新显卡建议确认供电线"
+   ]
+  },
+  {
+   "id": "psu-650w-gold",
+   "category": "psu",
+   "name": "长城 X6 650W 金牌全模组",
+   "brand": "Great Wall",
+   "price": 300,
+   "priceRange": [
+    449,
+    559
+   ],
+   "tags": [
+    "主流",
+    "全模组"
+   ],
+   "notes": "650W 金牌全模组，适合 5060/9060 级别显卡。",
+   "stability": 82,
+   "aesthetic": 55,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "wattage": 650,
+    "efficiency": "金牌",
+    "modular": "全模组",
+    "standard": "ATX",
+    "atx3": false
+   },
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "650W 额定功率",
+    "金牌能效",
+    "全模组，理线方便",
+    "650W 金牌全模组，适合 5060/9060 级别显卡。"
+   ],
+   "cons": [
+    "非 ATX3，新显卡建议确认供电线"
+   ],
+   "seedPrice": 300
+  },
+  {
+   "id": "psu-750w-gold",
+   "category": "psu",
+   "name": "航嘉 WD750K 750W 金牌全模组",
+   "brand": "Huntkey",
+   "price": 399,
+   "priceRange": [
+    431,
+    536
+   ],
+   "tags": [
+    "主流",
+    "ATX3.0",
+    "全模组"
+   ],
+   "notes": "750W 金牌全模组 ATX3.0，性价比不错。",
+   "stability": 84,
+   "aesthetic": 55,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "wattage": 750,
+    "efficiency": "金牌",
+    "modular": "全模组",
+    "standard": "ATX",
+    "atx3": true
+   },
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "750W 额定功率",
+    "金牌能效",
+    "全模组，理线方便",
+    "750W 金牌全模组 ATX3.0，性价比不错。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ],
+   "seedPrice": 399
+  },
+  {
+   "id": "psu-750w-white",
+   "category": "psu",
+   "name": "美商海盗船 RM750e 750W 金牌全模组 白色",
+   "brand": "Corsair",
+   "price": 699,
+   "priceRange": [
+    629,
+    783
+   ],
+   "tags": [
+    "白色",
+    "颜值",
+    "ATX3.0"
+   ],
+   "notes": "白色全模组金牌电源 + 白色模组线，适合白色主题。",
+   "stability": 88,
+   "aesthetic": 86,
+   "color": "white",
+   "rgb": false,
+   "spec": {
+    "wattage": 750,
+    "efficiency": "金牌",
+    "modular": "全模组",
+    "standard": "ATX",
+    "atx3": true
+   },
+   "priceBasis": "estimate",
+   "priceSource": "综合参考行情（未取到该型号渠道价）",
+   "priceSourceLabel": "综合参考行情（未取到该型号渠道价）",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "750W 额定功率",
+    "金牌能效",
+    "全模组，理线方便",
+    "白色全模组金牌电源 + 白色模组线，适合白色主题。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "psu-850w-white",
+   "category": "psu",
+   "name": "微星 MAG A850GL PCIE5 850W 金牌全模组 白色",
+   "brand": "MSI",
+   "price": 799,
+   "priceRange": [
+    719,
+    895
+   ],
+   "tags": [
+    "白色",
+    "颜值",
+    "ATX3.0",
+    "主流"
+   ],
+   "notes": "白色 850W ATX3.0 电源，原生 PCIe 5 供电，中高端显卡首选。",
+   "stability": 88,
+   "aesthetic": 88,
+   "color": "white",
+   "rgb": false,
+   "spec": {
+    "wattage": 850,
+    "efficiency": "金牌",
+    "modular": "全模组",
+    "standard": "ATX",
+    "atx3": true
+   },
+   "priceBasis": "estimate",
+   "priceSource": "综合参考行情（未取到该型号渠道价）",
+   "priceSourceLabel": "综合参考行情（未取到该型号渠道价）",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "850W 额定功率",
+    "金牌能效",
+    "全模组，理线方便",
+    "白色 850W ATX3.0 电源，原生 PCIe 5 供电，中高端显卡首选。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "psu-1000w-gold",
+   "category": "psu",
+   "name": "美商海盗船 RM1000x 1000W 金牌全模组",
+   "brand": "Corsair",
+   "price": 1299,
+   "priceRange": [
+    1169,
+    1455
+   ],
+   "tags": [
+    "高端",
+    "ATX3.0",
+    "全模组"
+   ],
+   "notes": "1000W 金牌全模组，适合 5070 Ti/5080 主机。",
+   "stability": 90,
+   "aesthetic": 75,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "wattage": 1000,
+    "efficiency": "金牌",
+    "modular": "全模组",
+    "standard": "ATX",
+    "atx3": true
+   },
+   "priceBasis": "estimate",
+   "priceSource": "综合参考行情（未取到该型号渠道价）",
+   "priceSourceLabel": "综合参考行情（未取到该型号渠道价）",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "1000W 额定功率",
+    "金牌能效",
+    "全模组，理线方便",
+    "1000W 金牌全模组，适合 5070 Ti/5080 主机。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "psu-1200w-gold",
+   "category": "psu",
+   "name": "华硕 ROG STRIX 1200W 金牌全模组",
+   "brand": "ASUS",
+   "price": 1699,
+   "priceRange": [
+    1529,
+    1903
+   ],
+   "tags": [
+    "旗舰",
+    "ATX3.0",
+    "RGB"
+   ],
+   "notes": "1200W 旗舰电源，适合 5090/5080 级别。",
+   "stability": 92,
+   "aesthetic": 80,
+   "color": "black",
+   "rgb": true,
+   "spec": {
+    "wattage": 1200,
+    "efficiency": "金牌",
+    "modular": "全模组",
+    "standard": "ATX",
+    "atx3": true
+   },
+   "priceBasis": "estimate",
+   "priceSource": "综合参考行情（未取到该型号渠道价）",
+   "priceSourceLabel": "综合参考行情（未取到该型号渠道价）",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "1200W 额定功率",
+    "金牌能效",
+    "全模组，理线方便",
+    "1200W 旗舰电源，适合 5090/5080 级别。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "psu-sfx-650w",
+   "category": "psu",
+   "name": "海韵 FOCUS SGX-650 650W 金牌全模组 SFX",
+   "brand": "Seasonic",
+   "price": 899,
+   "priceRange": [
+    809,
+    1007
+   ],
+   "tags": [
+    "SFX",
+    "ITX"
+   ],
+   "notes": "SFX 小电源，适合 ITX 小机箱。",
+   "stability": 90,
+   "aesthetic": 60,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "wattage": 650,
+    "efficiency": "金牌",
+    "modular": "全模组",
+    "standard": "SFX",
+    "atx3": false
+   },
+   "priceBasis": "estimate",
+   "priceSource": "综合参考行情（未取到该型号渠道价）",
+   "priceSourceLabel": "综合参考行情（未取到该型号渠道价）",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "650W 额定功率",
+    "金牌能效",
+    "全模组，理线方便",
+    "SFX 小电源，适合 ITX 小机箱。"
+   ],
+   "cons": [
+    "非 ATX3，新显卡建议确认供电线"
+   ]
+  },
+  {
+   "id": "psu-sfx-750w",
+   "category": "psu",
+   "name": "酷冷至尊 V750 SFX GOLD 750W 金牌全模组",
+   "brand": "Cooler Master",
+   "price": 899,
+   "priceRange": [
+    809,
+    1007
+   ],
+   "tags": [
+    "SFX",
+    "ITX",
+    "ATX3.0"
+   ],
+   "notes": "750W 金牌 SFX 电源，适合 ITX 高性能小主机。",
+   "stability": 90,
+   "aesthetic": 60,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "wattage": 750,
+    "efficiency": "金牌",
+    "modular": "全模组",
+    "standard": "SFX",
+    "atx3": true
+   },
+   "priceBasis": "estimate",
+   "priceSource": "综合参考行情（未取到该型号渠道价）",
+   "priceSourceLabel": "综合参考行情（未取到该型号渠道价）",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "750W 额定功率",
+    "金牌能效",
+    "全模组，理线方便",
+    "750W 金牌 SFX 电源，适合 ITX 高性能小主机。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "case-xianma-pingtouge-m1",
+   "category": "case",
+   "name": "先马 平头哥 M1 机箱",
+   "brand": "SAMA",
+   "price": 169,
+   "priceRange": [
+    152,
+    189
+   ],
+   "tags": [
+    "入门",
+    "性价比"
+   ],
+   "notes": "紧凑 mATX 机箱，便宜实用，但风道和质感一般。",
+   "stability": 72,
+   "aesthetic": 45,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "supportedMb": [
+     "mATX",
+     "ITX"
+    ],
+    "maxGpuLengthMm": 320,
+    "maxCoolerHeightMm": 165,
+    "radiatorSupportMm": [
+     240
+    ],
+    "includedFans": 1,
+    "psuType": "ATX",
+    "sizeType": "mATX",
+    "seaView": false
+   },
+   "priceBasis": "estimate",
+   "priceSource": "综合参考行情（未取到该型号渠道价）",
+   "priceSourceLabel": "综合参考行情（未取到该型号渠道价）",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "附带 1 把风扇",
+    "支持显卡最长 320mm",
+    "紧凑 mATX 机箱，便宜实用，但风道和质感一般。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "case-hangjia-s960-white",
+   "category": "case",
+   "name": "航嘉 S960 暴风雪 X 白色 海景房",
+   "brand": "Huntkey",
+   "price": 219,
+   "priceRange": [
+    197,
+    245
+   ],
+   "tags": [
+    "白色",
+    "海景房",
+    "颜值",
+    "RGB"
+   ],
+   "notes": "白色海景房机箱，带 4 把 ARGB 风扇，性价比颜值之选。",
+   "stability": 74,
+   "aesthetic": 88,
+   "color": "white",
+   "rgb": true,
+   "spec": {
+    "supportedMb": [
+     "mATX",
+     "ITX"
+    ],
+    "maxGpuLengthMm": 360,
+    "maxCoolerHeightMm": 170,
+    "radiatorSupportMm": [
+     360,
+     240
+    ],
+    "includedFans": 4,
+    "psuType": "ATX",
+    "sizeType": "mATX",
+    "seaView": true
+   },
+   "priceBasis": "estimate",
+   "priceSource": "综合参考行情（未取到该型号渠道价）",
+   "priceSourceLabel": "综合参考行情（未取到该型号渠道价）",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "海景房侧透，颜值高",
+    "附带 4 把风扇",
+    "支持显卡最长 360mm",
+    "白色海景房机箱，带 4 把 ARGB 风扇，性价比颜值之选。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "case-hangjia-s960-black",
+   "category": "case",
+   "name": "航嘉 S960 暴风雪 X 黑色 海景房",
+   "brand": "Huntkey",
+   "price": 219,
+   "priceRange": [
+    197,
+    245
+   ],
+   "tags": [
+    "海景房",
+    "RGB",
+    "颜值"
+   ],
+   "notes": "黑色海景房机箱，带 4 把 ARGB 风扇。",
+   "stability": 74,
+   "aesthetic": 80,
+   "color": "black",
+   "rgb": true,
+   "spec": {
+    "supportedMb": [
+     "mATX",
+     "ITX"
+    ],
+    "maxGpuLengthMm": 360,
+    "maxCoolerHeightMm": 170,
+    "radiatorSupportMm": [
+     360,
+     240
+    ],
+    "includedFans": 4,
+    "psuType": "ATX",
+    "sizeType": "mATX",
+    "seaView": true
+   },
+   "priceBasis": "estimate",
+   "priceSource": "综合参考行情（未取到该型号渠道价）",
+   "priceSourceLabel": "综合参考行情（未取到该型号渠道价）",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "海景房侧透，颜值高",
+    "附带 4 把风扇",
+    "支持显卡最长 360mm",
+    "黑色海景房机箱，带 4 把 ARGB 风扇。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "case-msi-mag-forge-m100r",
+   "category": "case",
+   "name": "微星 MAG FORGE M100R 黑色",
+   "brand": "MSI",
+   "price": 249,
+   "priceRange": [
+    224,
+    279
+   ],
+   "tags": [
+    "风道",
+    "RGB"
+   ],
+   "notes": "网孔风道机箱，自带 4 把 RGB 风扇，散热不错。",
+   "stability": 76,
+   "aesthetic": 72,
+   "color": "black",
+   "rgb": true,
+   "spec": {
+    "supportedMb": [
+     "mATX",
+     "ITX"
+    ],
+    "maxGpuLengthMm": 330,
+    "maxCoolerHeightMm": 160,
+    "radiatorSupportMm": [
+     240
+    ],
+    "includedFans": 4,
+    "psuType": "ATX",
+    "sizeType": "mATX",
+    "seaView": false
+   },
+   "priceBasis": "estimate",
+   "priceSource": "综合参考行情（未取到该型号渠道价）",
+   "priceSourceLabel": "综合参考行情（未取到该型号渠道价）",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "附带 4 把风扇",
+    "支持显卡最长 330mm",
+    "网孔风道机箱，自带 4 把 RGB 风扇，散热不错。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "case-jonsbo-d31-white",
+   "category": "case",
+   "name": "乔思伯 D31 MESH 白色",
+   "brand": "JONSBO",
+   "price": 399,
+   "priceRange": [
+    359,
+    447
+   ],
+   "tags": [
+    "白色",
+    "颜值",
+    "风道"
+   ],
+   "notes": "白色网孔 mATX 机箱，支持长显卡和 360 水冷。",
+   "stability": 84,
+   "aesthetic": 88,
+   "color": "white",
+   "rgb": false,
+   "spec": {
+    "supportedMb": [
+     "mATX",
+     "ITX"
+    ],
+    "maxGpuLengthMm": 400,
+    "maxCoolerHeightMm": 168,
+    "radiatorSupportMm": [
+     360,
+     240
+    ],
+    "includedFans": 0,
+    "psuType": "ATX",
+    "sizeType": "mATX",
+    "seaView": false
+   },
+   "priceBasis": "estimate",
+   "priceSource": "综合参考行情（未取到该型号渠道价）",
+   "priceSourceLabel": "综合参考行情（未取到该型号渠道价）",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "支持显卡最长 400mm",
+    "白色网孔 mATX 机箱，支持长显卡和 360 水冷。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "case-lianli-a3-white",
+   "category": "case",
+   "name": "联力 A3 木纹 mATX 机箱 白色",
+   "brand": "LIAN LI",
+   "price": 499,
+   "priceRange": [
+    449,
+    559
+   ],
+   "tags": [
+    "白色",
+    "颜值",
+    "木纹",
+    "紧凑"
+   ],
+   "notes": "白色 + 木纹格栅，颜值很高，支持大显卡和大水冷。",
+   "stability": 82,
+   "aesthetic": 94,
+   "color": "white",
+   "rgb": false,
+   "spec": {
+    "supportedMb": [
+     "mATX",
+     "ITX"
+    ],
+    "maxGpuLengthMm": 415,
+    "maxCoolerHeightMm": 165,
+    "radiatorSupportMm": [
+     360,
+     240
+    ],
+    "includedFans": 0,
+    "psuType": "ATX",
+    "sizeType": "mATX",
+    "seaView": false
+   },
+   "priceBasis": "estimate",
+   "priceSource": "综合参考行情（未取到该型号渠道价）",
+   "priceSourceLabel": "综合参考行情（未取到该型号渠道价）",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "支持显卡最长 415mm",
+    "白色 + 木纹格栅，颜值很高，支持大显卡和大水冷。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "case-lianli-o11d-evo-white",
+   "category": "case",
+   "name": "联力 O11D EVO 中塔 白色",
+   "brand": "LIAN LI",
+   "price": 899,
+   "priceRange": [
+    809,
+    1007
+   ],
+   "tags": [
+    "白色",
+    "海景房",
+    "颜值",
+    "ATX",
+    "RGB"
+   ],
+   "notes": "白色双面玻璃海景房 ATX 中塔，装机展示效果好。",
+   "stability": 86,
+   "aesthetic": 94,
+   "color": "white",
+   "rgb": true,
+   "spec": {
+    "supportedMb": [
+     "ATX",
+     "mATX",
+     "ITX"
+    ],
+    "maxGpuLengthMm": 423,
+    "maxCoolerHeightMm": 167,
+    "radiatorSupportMm": [
+     360,
+     240
+    ],
+    "includedFans": 0,
+    "psuType": "ATX",
+    "sizeType": "ATX",
+    "seaView": true
+   },
+   "priceBasis": "estimate",
+   "priceSource": "综合参考行情（未取到该型号渠道价）",
+   "priceSourceLabel": "综合参考行情（未取到该型号渠道价）",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "海景房侧透，颜值高",
+    "支持显卡最长 423mm",
+    "白色双面玻璃海景房 ATX 中塔，装机展示效果好。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "case-nzxt-h5-flow-white",
+   "category": "case",
+   "name": "NZXT H5 Flow 白色",
+   "brand": "NZXT",
+   "price": 549,
+   "priceRange": [
+    494,
+    615
+   ],
+   "tags": [
+    "白色",
+    "ATX",
+    "颜值"
+   ],
+   "notes": "简约白色 ATX 机箱，网孔前面板风道好。",
+   "stability": 86,
+   "aesthetic": 86,
+   "color": "white",
+   "rgb": false,
+   "spec": {
+    "supportedMb": [
+     "ATX",
+     "mATX",
+     "ITX"
+    ],
+    "maxGpuLengthMm": 365,
+    "maxCoolerHeightMm": 165,
+    "radiatorSupportMm": [
+     280,
+     240
+    ],
+    "includedFans": 2,
+    "psuType": "ATX",
+    "sizeType": "ATX",
+    "seaView": false
+   },
+   "priceBasis": "estimate",
+   "priceSource": "综合参考行情（未取到该型号渠道价）",
+   "priceSourceLabel": "综合参考行情（未取到该型号渠道价）",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "附带 2 把风扇",
+    "支持显卡最长 365mm",
+    "简约白色 ATX 机箱，网孔前面板风道好。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "case-shanshu-s400-white",
+   "category": "case",
+   "name": "闪鳞 S400 白色 ITX 机箱",
+   "brand": "Shanshu",
+   "price": 399,
+   "priceRange": [
+    359,
+    447
+   ],
+   "tags": [
+    "ITX",
+    "白色",
+    "颜值",
+    "便携"
+   ],
+   "notes": "白色 ITX 小机箱，支持 335mm 显卡，需 SFX 电源和矮散热。",
+   "stability": 80,
+   "aesthetic": 85,
+   "color": "white",
+   "rgb": false,
+   "spec": {
+    "supportedMb": [
+     "ITX"
+    ],
+    "maxGpuLengthMm": 335,
+    "maxCoolerHeightMm": 75,
+    "radiatorSupportMm": [
+     240
+    ],
+    "includedFans": 0,
+    "psuType": "SFX",
+    "sizeType": "ITX",
+    "seaView": false
+   },
+   "priceBasis": "estimate",
+   "priceSource": "综合参考行情（未取到该型号渠道价）",
+   "priceSourceLabel": "综合参考行情（未取到该型号渠道价）",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "支持显卡最长 335mm",
+    "白色 ITX 小机箱，支持 335mm 显卡，需 SFX 电源和矮散热。"
+   ],
+   "cons": [
+    "ITX 小机箱，装机理线和兼容性受限"
+   ]
+  },
+  {
+   "id": "cooler-stock",
+   "category": "cooler",
+   "name": "原装散热器（CPU 自带）",
+   "brand": "Stock",
+   "price": 0,
+   "priceRange": [
+    0,
+    0
+   ],
+   "tags": [
+    "原装",
+    "入门"
+   ],
+   "notes": "CPU 盒装自带，仅适合低功耗 CPU，静音和温度表现一般。",
+   "stability": 64,
+   "aesthetic": 28,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "type": "air",
+    "heightMm": 60,
+    "radiatorMm": 0,
+    "ratingTdp": 95,
+    "sockets": [
+     "AM4",
+     "AM5",
+     "LGA1700",
+     "LGA1851"
+    ],
+    "stock": true
+   },
+   "priceBasis": "estimate",
+   "priceSource": "综合参考行情（未取到该型号渠道价）",
+   "priceSourceLabel": "综合参考行情（未取到该型号渠道价）",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "风冷结构，稳定免维护",
+    "CPU 盒装自带，仅适合低功耗 CPU，静音和温度表现一般。"
+   ],
+   "cons": [
+    "原装散热器，解热和静音一般",
+    "高度 60mm，需确认机箱限高"
+   ]
+  },
+  {
+   "id": "cooler-thermalright-ax120r-se",
+   "category": "cooler",
+   "name": "利民 AX120R SE",
+   "brand": "Thermalright",
+   "price": 69,
+   "priceRange": [
+    62,
+    77
+   ],
+   "tags": [
+    "性价比",
+    "风冷"
+   ],
+   "notes": "百元内单塔风冷口碑款，压制 65W-180W CPU。",
+   "stability": 82,
+   "aesthetic": 50,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "type": "air",
+    "heightMm": 154,
+    "radiatorMm": 0,
+    "ratingTdp": 180,
+    "sockets": [
+     "AM4",
+     "AM5",
+     "LGA1700",
+     "LGA1851"
+    ]
+   },
+   "priceBasis": "estimate",
+   "priceSource": "综合参考行情（未取到该型号渠道价）",
+   "priceSourceLabel": "综合参考行情（未取到该型号渠道价）",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "风冷结构，稳定免维护",
+    "百元内单塔风冷口碑款，压制 65W-180W CPU。"
+   ],
+   "cons": [
+    "高度 154mm，需确认机箱限高"
+   ]
+  },
+  {
+   "id": "cooler-thermalright-pa120-se",
+   "category": "cooler",
+   "name": "利民 PA120 SE",
+   "brand": "Thermalright",
+   "price": 159,
+   "priceRange": [
+    143,
+    178
+   ],
+   "tags": [
+    "双塔",
+    "风冷",
+    "性能"
+   ],
+   "notes": "双塔六热管风冷，压 125W-200W 处理器没问题。",
+   "stability": 85,
+   "aesthetic": 55,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "type": "air",
+    "heightMm": 155,
+    "radiatorMm": 0,
+    "ratingTdp": 245,
+    "sockets": [
+     "AM4",
+     "AM5",
+     "LGA1700",
+     "LGA1851"
+    ]
+   },
+   "priceBasis": "estimate",
+   "priceSource": "综合参考行情（未取到该型号渠道价）",
+   "priceSourceLabel": "综合参考行情（未取到该型号渠道价）",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "风冷结构，稳定免维护",
+    "双塔六热管风冷，压 125W-200W 处理器没问题。"
+   ],
+   "cons": [
+    "高度 155mm，需确认机箱限高"
+   ]
+  },
+  {
+   "id": "cooler-thermalright-ak400-white",
+   "category": "cooler",
+   "name": "利民 AK400 白色 ARGB",
+   "brand": "Thermalright",
+   "price": 119,
+   "priceRange": [
+    107,
+    133
+   ],
+   "tags": [
+    "白色",
+    "颜值",
+    "ARGB",
+    "风冷"
+   ],
+   "notes": "白色 ARGB 单塔风冷，适合白色主题，压制 65W-160W CPU。",
+   "stability": 82,
+   "aesthetic": 86,
+   "color": "white",
+   "rgb": true,
+   "spec": {
+    "type": "air",
+    "heightMm": 155,
+    "radiatorMm": 0,
+    "ratingTdp": 220,
+    "sockets": [
+     "AM4",
+     "AM5",
+     "LGA1700",
+     "LGA1851"
+    ]
+   },
+   "priceBasis": "estimate",
+   "priceSource": "综合参考行情（未取到该型号渠道价）",
+   "priceSourceLabel": "综合参考行情（未取到该型号渠道价）",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "风冷结构，稳定免维护",
+    "白色 ARGB 单塔风冷，适合白色主题，压制 65W-160W CPU。"
+   ],
+   "cons": [
+    "高度 155mm，需确认机箱限高"
+   ]
+  },
+  {
+   "id": "cooler-frozen-magic-240",
+   "category": "cooler",
+   "name": "利民 Frozen Magic 240 ARGB 水冷",
+   "brand": "Thermalright",
+   "price": 269,
+   "priceRange": [
+    242,
+    301
+   ],
+   "tags": [
+    "水冷",
+    "ARGB",
+    "240"
+   ],
+   "notes": "240 一体水冷，性价比高，适合中端 CPU。",
+   "stability": 82,
+   "aesthetic": 84,
+   "color": "black",
+   "rgb": true,
+   "spec": {
+    "type": "aio",
+    "heightMm": 55,
+    "radiatorMm": 240,
+    "ratingTdp": 250,
+    "sockets": [
+     "AM4",
+     "AM5",
+     "LGA1700",
+     "LGA1851"
+    ]
+   },
+   "priceBasis": "estimate",
+   "priceSource": "综合参考行情（未取到该型号渠道价）",
+   "priceSourceLabel": "综合参考行情（未取到该型号渠道价）",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "水冷散热，压制高功耗 CPU",
+    "240 一体水冷，性价比高，适合中端 CPU。"
+   ],
+   "cons": [
+    "高度 55mm，需确认机箱限高"
+   ]
+  },
+  {
+   "id": "cooler-frozen-magic-360-white",
+   "category": "cooler",
+   "name": "利民 Frozen Magic 360 白色 ARGB 水冷",
+   "brand": "Thermalright",
+   "price": 399,
+   "priceRange": [
+    359,
+    447
+   ],
+   "tags": [
+    "白色",
+    "颜值",
+    "ARGB",
+    "360 水冷"
+   ],
+   "notes": "白色 360 水冷，颜值与散热兼顾。",
+   "stability": 84,
+   "aesthetic": 90,
+   "color": "white",
+   "rgb": true,
+   "spec": {
+    "type": "aio",
+    "heightMm": 55,
+    "radiatorMm": 360,
+    "ratingTdp": 300,
+    "sockets": [
+     "AM4",
+     "AM5",
+     "LGA1700",
+     "LGA1851"
+    ]
+   },
+   "priceBasis": "estimate",
+   "priceSource": "综合参考行情（未取到该型号渠道价）",
+   "priceSourceLabel": "综合参考行情（未取到该型号渠道价）",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "水冷散热，压制高功耗 CPU",
+    "白色 360 水冷，颜值与散热兼顾。"
+   ],
+   "cons": [
+    "高度 55mm，需确认机箱限高"
+   ]
+  },
+  {
+   "id": "cooler-valkyrie-a360w",
+   "category": "cooler",
+   "name": "瓦尔基里 A360W 白色 360 水冷",
+   "brand": "VALKYRIE",
+   "price": 499,
+   "priceRange": [
+    449,
+    559
+   ],
+   "tags": [
+    "白色",
+    "颜值",
+    "旗舰",
+    "360 水冷"
+   ],
+   "notes": "白色 360 水冷，带 ARGB 冷头，压制旗舰 CPU。",
+   "stability": 86,
+   "aesthetic": 92,
+   "color": "white",
+   "rgb": true,
+   "spec": {
+    "type": "aio",
+    "heightMm": 55,
+    "radiatorMm": 360,
+    "ratingTdp": 320,
+    "sockets": [
+     "AM4",
+     "AM5",
+     "LGA1700",
+     "LGA1851"
+    ]
+   },
+   "priceBasis": "estimate",
+   "priceSource": "综合参考行情（未取到该型号渠道价）",
+   "priceSourceLabel": "综合参考行情（未取到该型号渠道价）",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "水冷散热，压制高功耗 CPU",
+    "白色 360 水冷，带 ARGB 冷头，压制旗舰 CPU。"
+   ],
+   "cons": [
+    "高度 55mm，需确认机箱限高"
+   ]
+  },
+  {
+   "id": "cooler-thermalright-axp90-x47",
+   "category": "cooler",
+   "name": "利民 AXP90-X47 下压式风冷",
+   "brand": "Thermalright",
+   "price": 159,
+   "priceRange": [
+    143,
+    178
+   ],
+   "tags": [
+    "ITX",
+    "下压",
+    "风冷"
+   ],
+   "notes": "47mm 矮下压散热，适合 ITX 小机箱，压制 65W CPU。",
+   "stability": 78,
+   "aesthetic": 50,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "type": "air",
+    "heightMm": 47,
+    "radiatorMm": 0,
+    "ratingTdp": 90,
+    "sockets": [
+     "AM4",
+     "AM5",
+     "LGA1700",
+     "LGA1851"
+    ]
+   },
+   "priceBasis": "estimate",
+   "priceSource": "综合参考行情（未取到该型号渠道价）",
+   "priceSourceLabel": "综合参考行情（未取到该型号渠道价）",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "风冷结构，稳定免维护",
+    "47mm 矮下压散热，适合 ITX 小机箱，压制 65W CPU。"
+   ],
+   "cons": [
+    "高度 47mm，需确认机箱限高"
+   ]
+  },
+  {
+   "id": "cooler-thermalright-axp90-x47-white",
+   "category": "cooler",
+   "name": "利民 AXP90-X47 白色 下压式风冷",
+   "brand": "Thermalright",
+   "price": 179,
+   "priceRange": [
+    161,
+    200
+   ],
+   "tags": [
+    "ITX",
+    "下压",
+    "白色",
+    "颜值"
+   ],
+   "notes": "白色 47mm 矮下压散热，适合白色 ITX 主机。",
+   "stability": 78,
+   "aesthetic": 76,
+   "color": "white",
+   "rgb": false,
+   "spec": {
+    "type": "air",
+    "heightMm": 47,
+    "radiatorMm": 0,
+    "ratingTdp": 90,
+    "sockets": [
+     "AM4",
+     "AM5",
+     "LGA1700",
+     "LGA1851"
+    ]
+   },
+   "priceBasis": "estimate",
+   "priceSource": "综合参考行情（未取到该型号渠道价）",
+   "priceSourceLabel": "综合参考行情（未取到该型号渠道价）",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "风冷结构，稳定免维护",
+    "白色 47mm 矮下压散热，适合白色 ITX 主机。"
+   ],
+   "cons": [
+    "高度 47mm，需确认机箱限高"
+   ]
+  },
+  {
+   "id": "fan-thermalright-tlc12c-3pack",
+   "category": "fan",
+   "name": "利民 TL-C12C 三连包 黑色 无光",
+   "brand": "Thermalright",
+   "price": 59,
+   "priceRange": [
+    53,
+    66
+   ],
+   "tags": [
+    "性价比",
+    "风道"
+   ],
+   "notes": "三把 120mm 静音风扇，补齐机箱风道。",
+   "stability": 78,
+   "aesthetic": 45,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "pack": 3,
+    "sizeMm": 120
+   },
+   "priceBasis": "estimate",
+   "priceSource": "综合参考行情（未取到该型号渠道价）",
+   "priceSourceLabel": "综合参考行情（未取到该型号渠道价）",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "120mm 风扇，补齐机箱风道",
+    "三把 120mm 静音风扇，补齐机箱风道。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "fan-thermalright-tlc12cw-3pack",
+   "category": "fan",
+   "name": "利民 TL-C12CW-S 三连包 白色 ARGB",
+   "brand": "Thermalright",
+   "price": 99,
+   "priceRange": [
+    89,
+    111
+   ],
+   "tags": [
+    "白色",
+    "ARGB",
+    "颜值"
+   ],
+   "notes": "三把白色 ARGB 风扇，白色海景房氛围担当。",
+   "stability": 78,
+   "aesthetic": 88,
+   "color": "white",
+   "rgb": true,
+   "spec": {
+    "pack": 3,
+    "sizeMm": 120
+   },
+   "priceBasis": "estimate",
+   "priceSource": "综合参考行情（未取到该型号渠道价）",
+   "priceSourceLabel": "综合参考行情（未取到该型号渠道价）",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "120mm 风扇，补齐机箱风道",
+    "三把白色 ARGB 风扇，白色海景房氛围担当。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "fan-lianli-sl-inf-3pack",
+   "category": "fan",
+   "name": "联力 积木风扇 SL-INF 三连包 白色",
+   "brand": "LIAN LI",
+   "price": 399,
+   "priceRange": [
+    359,
+    447
+   ],
+   "tags": [
+    "白色",
+    "ARGB",
+    "颜值",
+    "旗舰"
+   ],
+   "notes": "联力积木风扇，免线拼接、无限镜灯效，颜值顶级。",
+   "stability": 86,
+   "aesthetic": 95,
+   "color": "white",
+   "rgb": true,
+   "spec": {
+    "pack": 3,
+    "sizeMm": 120
+   },
+   "priceBasis": "estimate",
+   "priceSource": "综合参考行情（未取到该型号渠道价）",
+   "priceSourceLabel": "综合参考行情（未取到该型号渠道价）",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "120mm 风扇，补齐机箱风道",
+    "联力积木风扇，免线拼接、无限镜灯效，颜值顶级。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "monitor-24-1080p-144",
+   "category": "monitor",
+   "name": "泰坦军团 P24H2G 23.8英寸 1080P 144Hz",
+   "brand": "TITAN ARMY",
+   "price": 699,
+   "priceRange": [
+    629,
+    783
+   ],
+   "tags": [
+    "入门",
+    "高刷"
+   ],
+   "notes": "入门电竞屏，1080P 144Hz，适合网游。",
+   "stability": 76,
+   "aesthetic": 45,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "sizeInch": 23.8,
+    "resolution": "1920×1080",
+    "refreshHz": 144,
+    "panel": "IPS"
+   },
+   "priceBasis": "estimate",
+   "priceSource": "综合参考行情（未取到该型号渠道价）",
+   "priceSourceLabel": "综合参考行情（未取到该型号渠道价）",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "144Hz 高刷，游戏更顺滑",
+    "入门电竞屏，1080P 144Hz，适合网游。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "monitor-27-2k-165",
+   "category": "monitor",
+   "name": "泰坦军团 P27H2R 27英寸 2K 165Hz",
+   "brand": "TITAN ARMY",
+   "price": 999,
+   "priceRange": [
+    899,
+    1119
+   ],
+   "tags": [
+    "主流",
+    "2K",
+    "高刷"
+   ],
+   "notes": "27 英寸 2K 165Hz，游戏办公兼顾。",
+   "stability": 78,
+   "aesthetic": 50,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "sizeInch": 27,
+    "resolution": "2560×1440",
+    "refreshHz": 165,
+    "panel": "IPS"
+   },
+   "priceBasis": "estimate",
+   "priceSource": "综合参考行情（未取到该型号渠道价）",
+   "priceSourceLabel": "综合参考行情（未取到该型号渠道价）",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "165Hz 高刷，游戏更顺滑",
+    "2K 分辨率更清晰",
+    "27 英寸 2K 165Hz，游戏办公兼顾。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "monitor-27-2k-180-white",
+   "category": "monitor",
+   "name": "HKC 27英寸 2K 180Hz 白色显示器",
+   "brand": "HKC",
+   "price": 1299,
+   "priceRange": [
+    1169,
+    1455
+   ],
+   "tags": [
+    "白色",
+    "颜值",
+    "2K",
+    "高刷"
+   ],
+   "notes": "白色外观 2K 高刷，搭配白色主机更协调。",
+   "stability": 78,
+   "aesthetic": 86,
+   "color": "white",
+   "rgb": false,
+   "spec": {
+    "sizeInch": 27,
+    "resolution": "2560×1440",
+    "refreshHz": 180,
+    "panel": "IPS"
+   },
+   "priceBasis": "estimate",
+   "priceSource": "综合参考行情（未取到该型号渠道价）",
+   "priceSourceLabel": "综合参考行情（未取到该型号渠道价）",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "180Hz 高刷，游戏更顺滑",
+    "2K 分辨率更清晰",
+    "白色外观 2K 高刷，搭配白色主机更协调。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "monitor-27-2k-240",
+   "category": "monitor",
+   "name": "蚂蚁电竞 ANT27VQ 27英寸 2K 240Hz",
+   "brand": "ANTGAMER",
+   "price": 1499,
+   "priceRange": [
+    1349,
+    1679
+   ],
+   "tags": [
+    "2K 高刷",
+    "电竞"
+   ],
+   "notes": "2K 240Hz 电竞屏，适合 FPS 玩家。",
+   "stability": 78,
+   "aesthetic": 55,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "sizeInch": 27,
+    "resolution": "2560×1440",
+    "refreshHz": 240,
+    "panel": "IPS"
+   },
+   "priceBasis": "estimate",
+   "priceSource": "综合参考行情（未取到该型号渠道价）",
+   "priceSourceLabel": "综合参考行情（未取到该型号渠道价）",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "240Hz 高刷，游戏更顺滑",
+    "2K 分辨率更清晰",
+    "2K 240Hz 电竞屏，适合 FPS 玩家。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "monitor-32-4k-144",
+   "category": "monitor",
+   "name": "泰坦军团 P32A2V 32英寸 4K 144Hz",
+   "brand": "TITAN ARMY",
+   "price": 2199,
+   "priceRange": [
+    1979,
+    2463
+   ],
+   "tags": [
+    "4K",
+    "高刷",
+    "大屏"
+   ],
+   "notes": "32 英寸 4K 144Hz，适合 4K 游戏和影音。",
+   "stability": 80,
+   "aesthetic": 50,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "sizeInch": 32,
+    "resolution": "3840×2160",
+    "refreshHz": 144,
+    "panel": "IPS"
+   },
+   "priceBasis": "estimate",
+   "priceSource": "综合参考行情（未取到该型号渠道价）",
+   "priceSourceLabel": "综合参考行情（未取到该型号渠道价）",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "144Hz 高刷，游戏更顺滑",
+    "32 英寸 4K 144Hz，适合 4K 游戏和影音。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "peripheral-kbmouse-black",
+   "category": "peripheral",
+   "name": "狼蛛 键鼠套装（机械键盘 + 游戏鼠标）黑色",
+   "brand": "AULA",
+   "price": 199,
+   "priceRange": [
+    179,
+    223
+   ],
+   "tags": [
+    "入门",
+    "性价比"
+   ],
+   "notes": "入门键鼠套装，够用且便宜。",
+   "stability": 72,
+   "aesthetic": 50,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "type": "键鼠套装"
+   },
+   "priceBasis": "estimate",
+   "priceSource": "综合参考行情（未取到该型号渠道价）",
+   "priceSourceLabel": "综合参考行情（未取到该型号渠道价）",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "日常输入外设",
+    "入门键鼠套装，够用且便宜。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "peripheral-kbmouse-white",
+   "category": "peripheral",
+   "name": "狼蛛 键鼠套装（机械键盘 + 游戏鼠标）白色",
+   "brand": "AULA",
+   "price": 229,
+   "priceRange": [
+    206,
+    256
+   ],
+   "tags": [
+    "白色",
+    "颜值",
+    "入门"
+   ],
+   "notes": "白色键鼠套装，搭配白色主题。",
+   "stability": 72,
+   "aesthetic": 78,
+   "color": "white",
+   "rgb": false,
+   "spec": {
+    "type": "键鼠套装"
+   },
+   "priceBasis": "estimate",
+   "priceSource": "综合参考行情（未取到该型号渠道价）",
+   "priceSourceLabel": "综合参考行情（未取到该型号渠道价）",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "日常输入外设",
+    "白色键鼠套装，搭配白色主题。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "gpu-rx7650gre-8g",
+   "category": "gpu",
+   "name": "蓝宝石 RX 7650 GRE 8G 白金版",
+   "brand": "AMD",
+   "price": 2399,
+   "priceRange": [
+    2280,
+    2520
+   ],
+   "tags": [
+    "1080P",
+    "性价比"
+   ],
+   "notes": "1080P 网游/轻度 3A 够用，2026 年入门首选（公开价 2400 左右）。",
+   "stability": 82,
+   "aesthetic": 48,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "vramGb": 8,
+    "tdp": 150,
+    "lengthMm": 240,
+    "gamePerf": 64,
+    "rayPerf": 54
+   },
+   "seedPrice": 2399,
+   "priceBasis": "market-verified",
+   "priceSource": "公开行情 2026-12（约 2400）",
+   "priceSourceLabel": "公开行情 2026-12（约 2400）",
+   "priceRef": "vgover 2026-11 显卡避坑：7650GRE 8G 2400 左右",
+   "priceDate": "2026-12-17",
+   "pros": [
+    "2400 元档 1080P 网游足够",
+    "功耗低，老电源也带得动"
+   ],
+   "cons": [
+    "显存 8G，2K 3A 要降画质"
+   ]
+  },
+  {
+   "id": "gpu-rx9060xt-8g",
+   "category": "gpu",
+   "name": "蓝宝石 RX 9060 XT 8G 脉动",
+   "brand": "AMD",
+   "price": 3199,
+   "priceRange": [
+    3050,
+    3360
+   ],
+   "tags": [
+    "2K",
+    "性价比"
+   ],
+   "notes": "2026 年最值 A 卡，2K 中高画质 3A 主流；8G 版 3199 左右。",
+   "stability": 83,
+   "aesthetic": 50,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "vramGb": 8,
+    "tdp": 160,
+    "lengthMm": 245,
+    "gamePerf": 84,
+    "rayPerf": 74
+   },
+   "seedPrice": 3199,
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceRef": "vgover 2026-11 显卡避坑：9060XT 8G 3000 出头最值",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "3000 元档 2K 中高画质 3A",
+    "能效比高"
+   ],
+   "cons": [
+    "光追弱于同价 N 卡"
+   ]
+  },
+  {
+   "id": "amd-r5-5600x",
+   "category": "cpu",
+   "name": "AMD 锐龙 5 5600X",
+   "brand": "AMD",
+   "price": 620,
+   "priceRange": [
+    511,
+    611
+   ],
+   "tags": [
+    "性价比",
+    "游戏"
+   ],
+   "notes": "AM4 高频版，散片价差小，预算够就换。",
+   "stability": 84,
+   "aesthetic": 42,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "socket": "AM4",
+    "cores": 6,
+    "threads": 12,
+    "boostGhz": 4.4,
+    "tdp": 65,
+    "igpu": false,
+    "gamePerf": 72,
+    "multiPerf": 66,
+    "coolerIncluded": true,
+    "memoryType": "DDR4"
+   },
+   "seedPrice": 620,
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceRef": "AMD 锐龙 R5 5600 3.5G 6核12线程 35M/65W",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "6核12线程，主流游戏够用",
+    "AM4 平台末代甜点，6核12线程，配 B550 性价比高，需独立显卡。"
+   ],
+   "cons": [
+    "无核显，必须配独立显卡"
+   ]
+  },
+  {
+   "id": "amd-r5-5700x",
+   "category": "cpu",
+   "name": "AMD 锐龙 7 5700X",
+   "brand": "AMD",
+   "price": 780,
+   "priceRange": [
+    511,
+    611
+   ],
+   "tags": [
+    "性价比",
+    "游戏"
+   ],
+   "notes": "8 核 16 线程，D4 平台的性价比之选。",
+   "stability": 84,
+   "aesthetic": 42,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "socket": "AM4",
+    "cores": 8,
+    "threads": 16,
+    "boostGhz": 4.4,
+    "tdp": 65,
+    "igpu": false,
+    "gamePerf": 76,
+    "multiPerf": 74,
+    "coolerIncluded": true,
+    "memoryType": "DDR4"
+   },
+   "seedPrice": 780,
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceRef": "AMD 锐龙 R5 5600 3.5G 6核12线程 35M/65W",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "6核12线程，主流游戏够用",
+    "AM4 平台末代甜点，6核12线程，配 B550 性价比高，需独立显卡。"
+   ],
+   "cons": [
+    "无核显，必须配独立显卡"
+   ]
+  },
+  {
+   "id": "gpu-750ti",
+   "category": "gpu",
+   "name": "GTX 750Ti 2G（二手）",
+   "brand": "GTX",
+   "price": 280,
+   "priceRange": [
+    2851,
+    3347
+   ],
+   "tags": [
+    "二手",
+    "性价比"
+   ],
+   "notes": "新卡，按公开价。",
+   "stability": 84,
+   "aesthetic": 50,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "vramGb": 8,
+    "tdp": 75,
+    "lengthMm": 180,
+    "gamePerf": 20,
+    "rayPerf": 76,
+    "vram": 2
+   },
+   "seedPrice": 280,
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceRef": "索泰 RTX 5060 8GB 星夜 OC",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "8GB 显存，主流游戏够用",
+    "主流甜点卡，DLSS 4 加持，8GB 显存够 1080P/2K 中高画质。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "gpu-1060-3g",
+   "category": "gpu",
+   "name": "GTX 1060 3G（二手）",
+   "brand": "GTX",
+   "price": 450,
+   "priceRange": [
+    2851,
+    3347
+   ],
+   "tags": [
+    "二手",
+    "性价比"
+   ],
+   "notes": "新卡，按公开价。",
+   "stability": 84,
+   "aesthetic": 50,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "vramGb": 8,
+    "tdp": 120,
+    "lengthMm": 250,
+    "gamePerf": 30,
+    "rayPerf": 76,
+    "vram": 3
+   },
+   "seedPrice": 450,
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceRef": "索泰 RTX 5060 8GB 星夜 OC",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "8GB 显存，主流游戏够用",
+    "主流甜点卡，DLSS 4 加持，8GB 显存够 1080P/2K 中高画质。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "gpu-rx580-8g",
+   "category": "gpu",
+   "name": "RX 580 8G（二手）",
+   "brand": "RX",
+   "price": 650,
+   "priceRange": [
+    2851,
+    3347
+   ],
+   "tags": [
+    "二手",
+    "性价比"
+   ],
+   "notes": "新卡，按公开价。",
+   "stability": 84,
+   "aesthetic": 50,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "vramGb": 8,
+    "tdp": 185,
+    "lengthMm": 280,
+    "gamePerf": 34,
+    "rayPerf": 76,
+    "vram": 8
+   },
+   "seedPrice": 650,
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceRef": "索泰 RTX 5060 8GB 星夜 OC",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "8GB 显存，主流游戏够用",
+    "主流甜点卡，DLSS 4 加持，8GB 显存够 1080P/2K 中高画质。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "gpu-1660s",
+   "category": "gpu",
+   "name": "GTX 1660S 6G（二手）",
+   "brand": "GTX",
+   "price": 750,
+   "priceRange": [
+    2851,
+    3347
+   ],
+   "tags": [
+    "二手",
+    "性价比"
+   ],
+   "notes": "新卡，按公开价。",
+   "stability": 84,
+   "aesthetic": 50,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "vramGb": 8,
+    "tdp": 125,
+    "lengthMm": 240,
+    "gamePerf": 40,
+    "rayPerf": 76,
+    "vram": 6
+   },
+   "seedPrice": 750,
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceRef": "索泰 RTX 5060 8GB 星夜 OC",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "8GB 显存，主流游戏够用",
+    "主流甜点卡，DLSS 4 加持，8GB 显存够 1080P/2K 中高画质。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "gpu-2060",
+   "category": "gpu",
+   "name": "RTX 2060 6G（二手）",
+   "brand": "RTX",
+   "price": 1100,
+   "priceRange": [
+    2851,
+    3347
+   ],
+   "tags": [
+    "二手",
+    "性价比"
+   ],
+   "notes": "新卡，按公开价。",
+   "stability": 84,
+   "aesthetic": 50,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "vramGb": 8,
+    "tdp": 160,
+    "lengthMm": 250,
+    "gamePerf": 46,
+    "rayPerf": 76,
+    "vram": 6
+   },
+   "seedPrice": 1100,
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceRef": "索泰 RTX 5060 8GB 星夜 OC",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "8GB 显存，主流游戏够用",
+    "主流甜点卡，DLSS 4 加持，8GB 显存够 1080P/2K 中高画质。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "gpu-3060-8g",
+   "category": "gpu",
+   "name": "RTX 3060 8G（二手）",
+   "brand": "RTX",
+   "price": 1500,
+   "priceRange": [
+    2851,
+    3347
+   ],
+   "tags": [
+    "二手",
+    "性价比"
+   ],
+   "notes": "新卡，按公开价。",
+   "stability": 84,
+   "aesthetic": 50,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "vramGb": 8,
+    "tdp": 170,
+    "lengthMm": 280,
+    "gamePerf": 52,
+    "rayPerf": 76,
+    "vram": 8
+   },
+   "seedPrice": 1500,
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceRef": "索泰 RTX 5060 8GB 星夜 OC",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "8GB 显存，主流游戏够用",
+    "主流甜点卡，DLSS 4 加持，8GB 显存够 1080P/2K 中高画质。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "gpu-3060-12g",
+   "category": "gpu",
+   "name": "RTX 3060 12G（二手）",
+   "brand": "RTX",
+   "price": 1900,
+   "priceRange": [
+    2851,
+    3347
+   ],
+   "tags": [
+    "二手",
+    "性价比"
+   ],
+   "notes": "新卡，按公开价。",
+   "stability": 84,
+   "aesthetic": 50,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "vramGb": 8,
+    "tdp": 170,
+    "lengthMm": 280,
+    "gamePerf": 54,
+    "rayPerf": 76,
+    "vram": 12
+   },
+   "seedPrice": 1900,
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceRef": "索泰 RTX 5060 8GB 星夜 OC",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "8GB 显存，主流游戏够用",
+    "主流甜点卡，DLSS 4 加持，8GB 显存够 1080P/2K 中高画质。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "gpu-3060ti",
+   "category": "gpu",
+   "name": "RTX 3060Ti 8G（二手）",
+   "brand": "RTX",
+   "price": 1890,
+   "priceRange": [
+    2851,
+    3347
+   ],
+   "tags": [
+    "二手",
+    "性价比"
+   ],
+   "notes": "新卡，按公开价。",
+   "stability": 84,
+   "aesthetic": 50,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "vramGb": 8,
+    "tdp": 200,
+    "lengthMm": 280,
+    "gamePerf": 60,
+    "rayPerf": 76,
+    "vram": 8
+   },
+   "seedPrice": 1890,
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceRef": "索泰 RTX 5060 8GB 星夜 OC",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "8GB 显存，主流游戏够用",
+    "主流甜点卡，DLSS 4 加持，8GB 显存够 1080P/2K 中高画质。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "gpu-3070",
+   "category": "gpu",
+   "name": "RTX 3070 8G（二手）",
+   "brand": "RTX",
+   "price": 1750,
+   "priceRange": [
+    2851,
+    3347
+   ],
+   "tags": [
+    "二手",
+    "性价比"
+   ],
+   "notes": "新卡，按公开价。",
+   "stability": 84,
+   "aesthetic": 50,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "vramGb": 8,
+    "tdp": 220,
+    "lengthMm": 280,
+    "gamePerf": 62,
+    "rayPerf": 76,
+    "vram": 8
+   },
+   "seedPrice": 1750,
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceRef": "索泰 RTX 5060 8GB 星夜 OC",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "8GB 显存，主流游戏够用",
+    "主流甜点卡，DLSS 4 加持，8GB 显存够 1080P/2K 中高画质。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "gpu-3070ti",
+   "category": "gpu",
+   "name": "RTX 3070Ti 8G（二手）",
+   "brand": "RTX",
+   "price": 2250,
+   "priceRange": [
+    2851,
+    3347
+   ],
+   "tags": [
+    "二手",
+    "性价比"
+   ],
+   "notes": "新卡，按公开价。",
+   "stability": 84,
+   "aesthetic": 50,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "vramGb": 8,
+    "tdp": 290,
+    "lengthMm": 300,
+    "gamePerf": 68,
+    "rayPerf": 76,
+    "vram": 8
+   },
+   "seedPrice": 2250,
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceRef": "索泰 RTX 5060 8GB 星夜 OC",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "8GB 显存，主流游戏够用",
+    "主流甜点卡，DLSS 4 加持，8GB 显存够 1080P/2K 中高画质。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "gpu-4060",
+   "category": "gpu",
+   "name": "RTX 4060 8G（二手）",
+   "brand": "RTX",
+   "price": 2300,
+   "priceRange": [
+    2851,
+    3347
+   ],
+   "tags": [
+    "二手",
+    "性价比"
+   ],
+   "notes": "新卡，按公开价。",
+   "stability": 84,
+   "aesthetic": 50,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "vramGb": 8,
+    "tdp": 115,
+    "lengthMm": 240,
+    "gamePerf": 60,
+    "rayPerf": 76,
+    "vram": 8
+   },
+   "seedPrice": 2300,
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceRef": "索泰 RTX 5060 8GB 星夜 OC",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "8GB 显存，主流游戏够用",
+    "主流甜点卡，DLSS 4 加持，8GB 显存够 1080P/2K 中高画质。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "gpu-4060ti",
+   "category": "gpu",
+   "name": "RTX 4060Ti 8G（二手）",
+   "brand": "RTX",
+   "price": 3000,
+   "priceRange": [
+    2851,
+    3347
+   ],
+   "tags": [
+    "二手",
+    "性价比"
+   ],
+   "notes": "新卡，按公开价。",
+   "stability": 84,
+   "aesthetic": 50,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "vramGb": 8,
+    "tdp": 160,
+    "lengthMm": 250,
+    "gamePerf": 72,
+    "rayPerf": 76,
+    "vram": 8
+   },
+   "seedPrice": 3000,
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceRef": "索泰 RTX 5060 8GB 星夜 OC",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "8GB 显存，主流游戏够用",
+    "主流甜点卡，DLSS 4 加持，8GB 显存够 1080P/2K 中高画质。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "gpu-5050",
+   "category": "gpu",
+   "name": "RTX 5050 8G",
+   "brand": "RTX",
+   "price": 3000,
+   "priceRange": [
+    2851,
+    3347
+   ],
+   "tags": [
+    "二手",
+    "性价比"
+   ],
+   "notes": "新卡，按公开价。",
+   "stability": 84,
+   "aesthetic": 50,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "vramGb": 8,
+    "tdp": 130,
+    "lengthMm": 240,
+    "gamePerf": 62,
+    "rayPerf": 76,
+    "vram": 8
+   },
+   "seedPrice": 3000,
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceRef": "索泰 RTX 5060 8GB 星夜 OC",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "8GB 显存，主流游戏够用",
+    "主流甜点卡，DLSS 4 加持，8GB 显存够 1080P/2K 中高画质。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "ram-ddr4-16-3200-budget",
+   "category": "ram",
+   "name": "DDR4 16G(8G×2) 3200 入门条",
+   "brand": "Kingston",
+   "price": 400,
+   "priceRange": [
+    643,
+    769
+   ],
+   "tags": [
+    "入门",
+    "双通道"
+   ],
+   "notes": "DDR4 16GB 双通道，入门游戏和办公够用。",
+   "stability": 84,
+   "aesthetic": 44,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "memoryType": "DDR4",
+    "capacityGb": 16,
+    "sticks": 2,
+    "speedMhz": 3200,
+    "cl": 16,
+    "capacity": 16
+   },
+   "seedPrice": 400,
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceRef": "威刚 8G 3200 DDR4 万紫千红",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "双条组成双通道",
+    "16GB 满足主流使用",
+    "DDR4 16GB 双通道，入门游戏和办公够用。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "ram-ddr4-32-3200-budget",
+   "category": "ram",
+   "name": "DDR4 32G(16G×2) 3200 入门条",
+   "brand": "KingBank",
+   "price": 1050,
+   "priceRange": [
+    1103,
+    1319
+   ],
+   "tags": [
+    "白色",
+    "颜值",
+    "大容量"
+   ],
+   "notes": "银色马甲 32GB 双通道，适合白色主题与多开需求。",
+   "stability": 84,
+   "aesthetic": 68,
+   "color": "white",
+   "rgb": false,
+   "spec": {
+    "memoryType": "DDR4",
+    "capacityGb": 32,
+    "sticks": 2,
+    "speedMhz": 3200,
+    "cl": 16,
+    "capacity": 32
+   },
+   "seedPrice": 1050,
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceRef": "威刚 16G 3200 DDR4",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "双条组成双通道",
+    "32GB 容量充足，游戏/剪辑够用",
+    "银色马甲 32GB 双通道，适合白色主题与多开需求。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ]
+  },
+  {
+   "id": "ssd-512-budget",
+   "category": "ssd",
+   "name": "512G NVMe TLC 入门",
+   "brand": "致态",
+   "price": 350,
+   "priceRange": [
+    505,
+    604
+   ],
+   "tags": [
+    "入门",
+    "系统盘"
+   ],
+   "notes": "PCIe 3.0 入门固态，适合低预算系统盘。",
+   "stability": 82,
+   "aesthetic": 50,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "capacityGb": 512,
+    "interface": "PCIe 3.0 NVMe",
+    "readMbps": 3500,
+    "writeMbps": 2500,
+    "capacity": 512
+   },
+   "seedPrice": 350,
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceRef": "",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "512GB 入门容量",
+    "PCIe 3.0 入门固态，适合低预算系统盘。"
+   ],
+   "cons": [
+    "PCIe 3.0，速度较新一代慢"
+   ]
+  },
+  {
+   "id": "ssd-512-used",
+   "category": "ssd",
+   "name": "512G NVMe（二手）",
+   "brand": "致态",
+   "price": 300,
+   "priceRange": [
+    505,
+    604
+   ],
+   "tags": [
+    "二手"
+   ],
+   "notes": "PCIe 3.0 入门固态，适合低预算系统盘。",
+   "stability": 82,
+   "aesthetic": 50,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "capacityGb": 512,
+    "interface": "PCIe 3.0 NVMe",
+    "readMbps": 3500,
+    "writeMbps": 2500,
+    "capacity": 512
+   },
+   "seedPrice": 300,
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceRef": "",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "512GB 入门容量",
+    "PCIe 3.0 入门固态，适合低预算系统盘。"
+   ],
+   "cons": [
+    "PCIe 3.0，速度较新一代慢"
+   ]
+  },
+  {
+   "id": "psu-500-basic",
+   "category": "psu",
+   "name": "500W 普通电源",
+   "brand": "Huntkey",
+   "price": 120,
+   "priceRange": [
+    233,
+    290
+   ],
+   "tags": [
+    "入门",
+    "性价比"
+   ],
+   "notes": "550W 铜牌非模组，适合核显办公机或入门显卡。",
+   "stability": 74,
+   "aesthetic": 40,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "wattage": 500,
+    "efficiency": "铜牌",
+    "modular": "非模组",
+    "standard": "ATX",
+    "atx3": false
+   },
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "550W 额定功率",
+    "550W 铜牌非模组，适合核显办公机或入门显卡。"
+   ],
+   "cons": [
+    "铜牌能效",
+    "非模组，线材固定",
+    "非 ATX3，新显卡建议确认供电线"
+   ],
+   "seedPrice": 120
+  },
+  {
+   "id": "psu-500-bronze",
+   "category": "psu",
+   "name": "500W 铜牌电源",
+   "brand": "Huntkey",
+   "price": 200,
+   "priceRange": [
+    233,
+    290
+   ],
+   "tags": [
+    "入门",
+    "性价比"
+   ],
+   "notes": "550W 铜牌非模组，适合核显办公机或入门显卡。",
+   "stability": 74,
+   "aesthetic": 40,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "wattage": 500,
+    "efficiency": "铜牌",
+    "modular": "非模组",
+    "standard": "ATX",
+    "atx3": false
+   },
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "550W 额定功率",
+    "550W 铜牌非模组，适合核显办公机或入门显卡。"
+   ],
+   "cons": [
+    "铜牌能效",
+    "非模组，线材固定",
+    "非 ATX3，新显卡建议确认供电线"
+   ],
+   "seedPrice": 200
+  },
+  {
+   "id": "case-100",
+   "category": "case",
+   "name": "百元机箱",
+   "brand": "SAMA",
+   "price": 120,
+   "priceRange": [
+    152,
+    189
+   ],
+   "tags": [
+    "入门",
+    "性价比"
+   ],
+   "notes": "紧凑 mATX 机箱，便宜实用，但风道和质感一般。",
+   "stability": 72,
+   "aesthetic": 45,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "supportedMb": [
+     "mATX",
+     "ITX"
+    ],
+    "maxGpuLengthMm": 320,
+    "maxCoolerHeightMm": 165,
+    "radiatorSupportMm": [
+     240
+    ],
+    "includedFans": 1,
+    "psuType": "ATX",
+    "sizeType": "mATX",
+    "seaView": false
+   },
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "附带 1 把风扇",
+    "支持显卡最长 320mm",
+    "紧凑 mATX 机箱，便宜实用，但风道和质感一般。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ],
+   "seedPrice": 120
+  },
+  {
+   "id": "case-sea-250",
+   "category": "case",
+   "name": "海景房机箱（黑白可选）",
+   "brand": "Huntkey",
+   "price": 250,
+   "priceRange": [
+    197,
+    245
+   ],
+   "tags": [
+    "白色",
+    "海景房",
+    "颜值",
+    "RGB"
+   ],
+   "notes": "白色海景房机箱，带 4 把 ARGB 风扇，性价比颜值之选。",
+   "stability": 74,
+   "aesthetic": 88,
+   "color": "white",
+   "rgb": true,
+   "spec": {
+    "supportedMb": [
+     "mATX",
+     "ITX"
+    ],
+    "maxGpuLengthMm": 360,
+    "maxCoolerHeightMm": 170,
+    "radiatorSupportMm": [
+     360,
+     240
+    ],
+    "includedFans": 4,
+    "psuType": "ATX",
+    "sizeType": "mATX",
+    "seaView": true
+   },
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "海景房侧透，颜值高",
+    "附带 4 把风扇",
+    "支持显卡最长 360mm",
+    "白色海景房机箱，带 4 把 ARGB 风扇，性价比颜值之选。"
+   ],
+   "cons": [
+    "暂无明显短板"
+   ],
+   "seedPrice": 250
+  },
+  {
+   "id": "mb-a520m-budget",
+   "category": "mb",
+   "name": "A520M 入门主板",
+   "brand": "MSI",
+   "price": 350,
+   "priceRange": [
+    505,
+    604
+   ],
+   "tags": [
+    "入门",
+    "AM4"
+   ],
+   "notes": "AM4 性价比主板，带 WiFi，搭配 5600/5600G 合适。",
+   "stability": 80,
+   "aesthetic": 45,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "socket": "AM4",
+    "chipset": "B550",
+    "memoryType": "DDR4",
+    "formFactor": "mATX",
+    "wifi": true,
+    "m2Slots": 1,
+    "dimmSlots": 4,
+    "pcieGen": 4
+   },
+   "seedPrice": 350,
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceRef": "",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "板载无线网卡",
+    "支持 PCIe 4.0",
+    "AM4 性价比主板，带 WiFi，搭配 5600/5600G 合适。"
+   ],
+   "cons": [
+    "M.2 盘位较少"
+   ]
+  },
+  {
+   "id": "mb-b450m-budget",
+   "category": "mb",
+   "name": "B450M 入门主板",
+   "brand": "MSI",
+   "price": 320,
+   "priceRange": [
+    505,
+    604
+   ],
+   "tags": [
+    "入门",
+    "AM4"
+   ],
+   "notes": "AM4 性价比主板，带 WiFi，搭配 5600/5600G 合适。",
+   "stability": 80,
+   "aesthetic": 45,
+   "color": "black",
+   "rgb": false,
+   "spec": {
+    "socket": "AM4",
+    "chipset": "B550",
+    "memoryType": "DDR4",
+    "formFactor": "mATX",
+    "wifi": true,
+    "m2Slots": 1,
+    "dimmSlots": 4,
+    "pcieGen": 4
+   },
+   "seedPrice": 320,
+   "priceBasis": "user-quote",
+   "priceSource": "用户实价 2026-12-19",
+   "priceSourceLabel": "用户实价 2026-12-19",
+   "priceRef": "",
+   "priceDate": "2026-12-19",
+   "pros": [
+    "板载无线网卡",
+    "支持 PCIe 4.0",
+    "AM4 性价比主板，带 WiFi，搭配 5600/5600G 合适。"
+   ],
+   "cons": [
+    "M.2 盘位较少"
+   ]
+  }
+ ]
+}

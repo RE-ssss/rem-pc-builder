@@ -1,0 +1,587 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f4f8ff">
+  <meta name="color-scheme" content="light">
+  <meta name="application-name" content="Rem装机参谋">
+  <meta name="description" content="Rem装机参谋 2.9.2 —— 多平台比价、真实价格走势、CPU/显卡天梯、闲鱼大盘、厂家用料分析与 PC 配置单生成">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="format-detection" content="telephone=no">
+  <title>Rem装机参谋 2.9.2 · PC 配置与比价</title>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/ui/tokens.css">
+  <link rel="stylesheet" href="/ui/shell.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主内容</a>
+  <div class="bg">
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="blob b3"></div>
+    <div class="grid-overlay"></div>
+    <img src="/images/rem.png" alt="" class="rem-art" aria-hidden="true" draggable="false">
+  </div>
+
+  <!-- 2.8 · 冷启动 2s 仪式动画（可跳过，只播一次） -->
+  <div id="boot" class="boot" aria-hidden="true">
+    <div class="boot-bg"></div>
+    <div class="boot-stage" aria-hidden="true">
+      <div class="boot-line"><img src="/images/rem-line.jpg" alt="" draggable="false"></div>
+      <div class="boot-color"><img src="/images/rem-cover-hi.jpg" alt="" draggable="false"></div>
+    </div>
+    <div class="boot-core">
+      <div class="boot-word" aria-label="Rem 装机参谋"><span>R</span><span>E</span><span>M</span></div>
+      <div class="boot-sub">把预算，配到天花板</div>
+      <div class="boot-bar"><i></i></div>
+    </div>
+    <div class="boot-dust" aria-hidden="true"></div>
+    <button class="boot-skip" id="bootSkip" type="button">跳过</button>
+  </div>
+
+
+  <!-- 2.8 · 封面落地页 -->
+  <section id="cover" class="cover" hidden aria-label="封面">
+    <div class="cover-bg" aria-hidden="true">
+      <div class="cover-glow g1"></div>
+      <div class="cover-glow g2"></div>
+      <div class="cover-grid"></div>
+
+    </div>
+    <header class="cover-top">
+      <div class="cover-brand">
+        <span class="cover-mark"><img src="/images/rem.png" alt="" draggable="false"></span>
+        <span class="cover-name">Rem 装机参谋<em>2.9</em></span>
+      </div>
+      <div class="cover-tools">
+        <button class="cover-pill" id="coverDecl" type="button">免责声明</button>
+        <button class="cover-pill" id="coverSettings" type="button" aria-label="设置">⚙</button>
+      </div>
+    </header>
+    <div class="cover-main">
+      <div class="cover-copy">
+        <p class="cover-eyebrow"><i></i>PRICE-FIRST PC BUILDER</p>
+        <h1 class="cover-title">把预算<br>配到<span class="cover-hl">天花板</span></h1>
+        <p class="cover-sub">先说预算和用途。价格中枢先给一份基准配置，登录平台后再按基准价 / 区间复核——<b>先看价格，再下单。</b></p>
+        <div class="cover-actions">
+          <button class="cover-cta" id="coverStart" type="button"><span>开始配机</span><i aria-hidden="true">→</i></button>
+          <button class="cover-ghost" id="coverBudget" type="button">我只有预算，帮我配</button>
+        </div>
+        <p class="cover-note">价格中枢起步 · 登录后抓平台价格（基准价 / 区间） · 数据只留在这台电脑</p>
+      </div>
+      <div class="cover-art-wrap" aria-hidden="true">
+        <img id="coverArt" class="cover-art" src="/images/rem-cover-hi.jpg" alt="" draggable="false"
+             onerror="this.onerror=null;this.classList.add('is-rem');this.src='/images/rem.png'">
+      </div>
+    </div>
+    <footer class="cover-foot">
+      <div class="cover-stats">
+        <div><b id="coverStatParts">—</b><span>在库零件</span></div>
+        <div><b>8 大件</b><span>兼容校验</span></div>
+        <div><b>±6%</b><span>预算收口</span></div>
+        <div><b>0</b><span>广告与抽佣</span></div>
+      </div>
+      <div class="cover-legal">
+        <button class="cover-legal-btn" id="coverDeclFoot" type="button">免责声明</button>
+        <span>·</span>
+        <button class="cover-legal-btn" id="coverAbout" type="button">关于</button>
+        <span>·</span>
+        <span>素材来自公开同人创作，署名见「关于」</span>
+      </div>
+    </footer>
+  </section>
+
+  <header class="topbar" role="banner">
+    <div class="tb-brand">
+      <span class="tb-mark"><img src="/images/rem.png" alt="" draggable="false"></span>
+      <span class="tb-name">Rem 装机参谋<em id="verBadge">v2.9.2</em></span>
+    </div>
+    <nav class="nav-desktop" id="navDesktop" aria-label="主导航">
+      <button class="nav-btn active" data-tab="plan">装机</button>
+      <button class="nav-btn" data-tab="market">行情</button>
+      <button class="nav-btn" data-tab="quotes">报价</button>
+      <button class="nav-btn" data-tab="reference">参考配置</button>
+      <button class="nav-btn" data-tab="detect">本机检测</button>
+      <button class="nav-btn" data-tab="game">抽配置</button>
+      <button class="nav-btn" data-tab="saved">已保存</button>
+    </nav>
+    <div class="tb-right">
+      <button class="tb-pill" id="declPill" type="button" aria-haspopup="dialog">免责声明</button>
+      <button class="tb-pill tb-icon" id="openSettings" type="button" aria-label="设置与帮助">⚙</button>
+      <span class="conn-pill" id="connPill" hidden><i></i><span>本机在线</span></span>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- 统一流程：接入平台 → 抓价格 → 分析 → 生成配置 -->
+    <section class="panel active" data-tab="plan">
+  <div class="home-grid">
+    <aside class="home-side" aria-label="侧边栏">
+      <section class="side-card glass" id="platformSetup">
+        <header class="side-head"><h3>平台接入</h3><span class="side-note">勾选并登录后，才能抓平台价格（抓不到会回退基准价 / 区间）</span></header>
+        <div class="platform-cards" id="platformCards"></div>
+        <div class="flow-platforms" id="flowPlatforms"></div>
+        <div class="live-actions"><span class="badge" id="liveEngineBadge">检测中</span><span class="muted" id="liveMetaInline"></span></div>
+        <details class="side-fold">
+          <summary>抓价记录 · 自动保存到本地</summary>
+          <div class="ls-head"><span class="muted">每次抓取后生成文件</span><button class="ghost tiny" id="liveOpenDir">打开保存目录</button></div>
+          <p class="muted" id="liveSessionsDir"></p>
+          <div class="ls-list" id="liveSessions"></div>
+        </details>
+      </section>
+      <section class="side-card glass" id="prefPanel">
+        <header class="side-head"><h3>预算与偏好</h3><span class="side-note">默认展开 · 留空则按文字解析</span></header>
+        <button id="prefToggle" type="button" hidden>收起参数</button>
+        <div class="pref-stack" id="planForm">
+          <div class="pref-block">
+            <div class="pref-budget-head">
+              <span class="pref-k">预算</span>
+              <label class="pref-num"><input type="number" id="fBudget" min="800" max="200000" step="100" placeholder="8000" inputmode="numeric"><em>元</em></label>
+            </div>
+            <input type="range" id="fBudgetRange" min="3000" max="30000" step="100" value="8000" aria-label="预算滑块">
+            <div class="budget-presets" id="budgetPresets">
+              <button type="button" data-budget="3000">3k</button>
+              <button type="button" data-budget="5000">5k</button>
+              <button type="button" data-budget="8000" class="active">8k</button>
+              <button type="button" data-budget="10000">10k</button>
+              <button type="button" data-budget="15000">15k</button>
+              <button type="button" data-budget="20000">20k</button>
+            </div>
+          </div>
+          <div class="pref-block">
+            <h4>用途</h4>
+            <div class="pref-chips" data-for="fUsage"><button type="button" data-value="gaming" class="active">游戏</button><button type="button" data-value="content">创作</button><button type="button" data-value="office">办公</button><button type="button" data-value="allround">全能</button><button type="button" data-value="">自动</button></div>
+          </div>
+          <div class="pref-block">
+            <h4>优先侧重</h4>
+            <div class="pref-chips" data-for="fPriority"><button type="button" data-value="balanced" class="active">均衡</button><button type="button" data-value="performance">性能</button><button type="button" data-value="aesthetic">颜值</button><button type="button" data-value="value">性价比</button><button type="button" data-value="stability">稳定</button><button type="button" data-value="">自动</button></div>
+          </div>
+          <div class="pref-block">
+            <h4>外观</h4>
+            <div class="pref-chips" data-for="fColor"><button type="button" data-value="white">白色</button><button type="button" data-value="black">黑色</button><button type="button" data-value="" class="active">自动</button></div><div class="pref-chips" data-for="fCase"><button type="button" data-value="sea">海景房</button><button type="button" data-value="itx">ITX</button><button type="button" data-value="matx">MATX</button><button type="button" data-value="atx">ATX</button><button type="button" data-value="" class="active">不限</button></div>
+          </div>
+          <details class="pref-adv">
+            <summary>高级：品牌偏好 · 部件取舍 · 含件</summary>
+            <div class="form-grid adv-grid">
+              <label>拉高该部件投入<select id="fBoost"><option value="none">不指定</option><option value="gpu">显卡</option><option value="cpu">CPU</option><option value="ram">内存</option><option value="ssd">固态</option><option value="mb">主板</option><option value="psu">电源</option><option value="case">机箱</option><option value="cooler">散热</option><option value="fan">风扇</option></select></label>
+              <label>压缩该部件投入<select id="fShrink"><option value="none">不指定</option><option value="case">机箱</option><option value="fan">风扇</option><option value="cooler">散热</option><option value="psu">电源</option><option value="ssd">固态</option><option value="mb">主板</option></select></label>
+              <label class="check-line"><input type="checkbox" id="fCompact"> 整体紧凑小巧</label>
+              <label>CPU 品牌<select id="fCpuBrand"><option value="">不限</option></select></label>
+              <label>显卡芯片<select id="fGpuBrand"><option value="">不限</option></select></label>
+              <label>显卡品牌<select id="fGpuMaker"><option value="">不限</option></select></label>
+              <label>主板品牌<select id="fMbBrand"><option value="">不限</option></select></label>
+              <label>内存品牌<select id="fRamBrand"><option value="">不限</option></select></label>
+              <label>固态品牌<select id="fSsdBrand"><option value="">不限</option></select></label>
+              <label>电源品牌<select id="fPsuBrand"><option value="">不限</option></select></label>
+              <label>机箱品牌<select id="fCaseBrand"><option value="">不限</option></select></label>
+              <label>散热品牌<select id="fCoolerBrand"><option value="">不限</option></select></label>
+              <label>风扇品牌<select id="fFanBrand"><option value="">不限</option></select></label>
+            </div>
+            <div class="check-row">
+              <label class="check"><input type="checkbox" id="fMonitor"> 含显示器</label>
+              <label class="check"><input type="checkbox" id="fPeripherals"> 含键鼠外设</label>
+              <label class="check"><input type="checkbox" id="fSecondhand"> 接受二手（按件过滤）</label>
+            </div>
+          </details>
+        </div>
+        <div class="side-cta">
+          <p>预算够就直接出单 · 按 ±6% 收口</p>
+          <button class="primary" type="button" id="sideGenBtn">生成配置单</button>
+        </div>
+      </section>
+    </aside>
+
+    <div class="home-main">
+      <section class="hero2" aria-label="一句话配置">
+        <div class="hero2-copy">
+          <h1>先看价格，<span class="grad">再下单。</span></h1>
+          <p class="sub">说预算和用途，先用价格中枢给一份参考配置；登录平台后，再按基准价 / 区间复核。价格来自可追溯的报价与公开采价，不是拍脑袋。</p>
+        </div>
+        <div class="composer2 glass" role="region" aria-label="配置生成">
+          <textarea id="planInput" rows="2" placeholder="例：8000 打游戏 性能优先 白色海景房；或 5000 办公 带显示器"></textarea>
+          <div class="composer2-foot">
+            <label class="check switch-line" title="开启后会去已登录平台抓当前报价，较慢且经常回退为基准价 / 区间；关闭时用基准价（批发基准线 + 公开区间）直接生成。">
+              <input type="checkbox" id="fFetchLive"> 抓平台当前价（较慢 · 需登录 · 抓不到回退区间）
+            </label>
+            <button class="primary" id="planBtn"><span class="btn-label">生成配置单</span><span class="spinner"></span></button>
+          </div>
+          <div class="chips" id="quickChips">
+            <button class="chip" data-text="8000 白色海景房 颜值优先 打游戏">8000 白海景房 · 颜值</button>
+            <button class="chip" data-text="5000 办公 稳定优先 带显示器">5000 办公 · 带屏</button>
+            <button class="chip" data-text="12000 剪辑渲染 性能优先">12000 剪辑 · 性能</button>
+            <button class="chip" data-text="6000 黑金 ITX 性价比">6000 黑金 ITX · 性价比</button>
+            <button class="chip" data-text="15000 2K高刷 游戏 性能优先">15000 2K 高刷</button>
+            <button class="chip" id="luckyChip">随机抽一套</button>
+          </div>
+          <p class="muted gate-hint" id="planGateHint"></p>
+        </div>
+      </section>
+
+      <section class="live-panel glass" id="livePanel" aria-label="多平台价格采集"></section>
+
+      <div class="flow-steps slim" id="flowSteps">
+        <div class="flow-step" data-step="1"><i>1</i><span>描述需求</span></div>
+        <div class="flow-step" data-step="2"><i>2</i><span>核对价格</span></div>
+        <div class="flow-step" data-step="3"><i>3</i><span>校验兼容</span></div>
+        <div class="flow-step" data-step="4"><i>4</i><span>生成清单</span></div>
+      </div>
+
+      <div class="flow-progress glass" id="flowProgress" hidden>
+        <span class="spinner dark"></span><span id="flowText" aria-live="polite">准备中…</span>
+      </div>
+      <div class="parse-row" id="parseResult"></div>
+      <div class="plans" id="planResults">
+        <div class="empty glass">
+          <div class="empty-ico"><img src="/images/rem.png" alt="" draggable="false"></div>
+          <h3>还没有配置单</h3>
+          <p>直接输入需求点「生成配置单」，会先用价格中枢出一份参考方案；把平台登录勾上，才会按平台价格复核。</p>
+        </div>
+      </div>
+      <div class="ref-row" id="refMatches"></div>
+      <div class="ref-block glass" id="refBlock" hidden>
+        <div class="card-head"><h3>抄作业 · 主流整机方案</h3><em class="muted">在售整机拆解参考，点「按这套生成」直接套用</em></div>
+        <div class="ref-grid" id="refGrid"></div>
+      </div>
+      <div id="preview3d"></div>
+
+      <details class="advanced glass more-tools">
+        <summary><span>更多工具</span><em>单条抓价 · 手动报价 · 批量导入 · 零件目录</em></summary>
+        <div class="glass live-card inner-card">
+          <div class="card-head"><h3>单条查价</h3></div>
+          <div class="live-search-row">
+            <input type="text" id="liveQuery" placeholder="输入型号搜索，如：7500F、RTX 5060、DDR5 6000">
+            <div class="live-platforms" id="livePlatforms"></div>
+          </div>
+          <div class="live-actions">
+            <label class="check"><input type="checkbox" id="liveAutoImport" checked> 自动把匹配到的价格写入报价</label>
+            <button class="primary small-btn" id="liveSearchBtn">抓取当前价</button>
+          </div>
+          <p class="muted" id="liveMeta"></p>
+          <div id="liveResults"></div>
+        </div>
+        <div class="two-col">
+          <div class="glass inner-card">
+            <div class="card-head"><h3>手动添加报价</h3></div>
+            <div class="quote-form">
+              <label>零件<select id="qPart"></select></label>
+              <label>平台<select id="qPlatform"><option>京东</option><option>淘宝</option><option>拼多多</option><option>闲鱼</option><option>苏宁易购</option><option>手动录入</option></select></label>
+              <label>价格（元）<input type="number" id="qPrice" min="1" step="1" placeholder="如 529"></label>
+              <label>链接（可选）<input type="url" id="qUrl" placeholder="https://..."></label>
+              <button class="primary small-btn" id="qAddBtn">加入报价</button>
+            </div>
+            <p class="muted" id="qMsg"></p>
+          </div>
+          <div class="glass inner-card">
+            <div class="card-head"><h3>批量导入</h3><em class="muted">每行：平台 型号 价格 [链接]</em></div>
+            <textarea id="importText" rows="4" placeholder="京东 7500F 779&#10;淘宝 TiPlus7100 1TB 529"></textarea>
+            <button class="primary small-btn" id="importBtn">导入报价</button>
+            <p class="muted" id="importMsg"></p>
+            <div class="adapters" id="adapters"></div>
+            <button class="ghost small-btn" id="refreshApiBtn">刷新自定义价格 API</button>
+            <p class="muted" id="refreshApiMsg"></p>
+          </div>
+        </div>
+        <div class="glass catalog-card inner-card">
+          <div class="card-head">
+            <h3>零件目录与行情</h3>
+            <div class="filter-row">
+              <input type="search" id="mSearch" placeholder="搜索零件 / 型号关键词">
+              <select id="mCategory"><option value="">全部类别</option></select>
+              <button class="ghost small-btn" id="mRefresh">刷新</button>
+            </div>
+          </div>
+          <p class="muted" id="mSummary"></p>
+          <div class="table-wrap"><table id="partsTable"></table></div>
+        </div>
+        <div class="glass catalog-card inner-card">
+          <div class="card-head"><h3>已导入报价</h3><span class="badge" id="quotesCount">0 条</span></div>
+          <div class="table-wrap"><table id="quotesTable"></table></div>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- 抽配置小游戏 -->
+    <!-- 行情与天梯 -->
+    <section class="panel" data-tab="market">
+      <div class="hero small compact">
+        <p class="eyebrow">Market &amp; Tier List</p>
+        <h1>行情<span class="grad">与天梯</span></h1>
+        <p class="sub">近 30 天以上的真实报价走势、CPU / 显卡天梯、闲鱼二手大盘与厂家用料分析。每张图、每张表都标注来源与采样时间，不做无来源的折算参考。</p>
+      </div>
+      <div class="mk-toolbar">
+        <div class="seg" id="marketSeg">
+          <button class="active" data-mk="trend">价格走势</button>
+          <button data-mk="tier">天梯排名</button>
+          <button data-mk="xianyu">闲鱼大盘</button>
+          <button data-mk="mfg">厂家分析</button>
+        </div>
+        <p class="mk-note" id="marketNote">数据来源：componentprices.com、vramglass.com、olbaba、gpuvram.cloud、B站「李白-9」闲鱼行情日报等；页面内逐图标注来源链接与采样日期。</p>
+      </div>
+      <div id="marketRoot">
+        <div class="glass empty">
+          <div class="empty-ico">◌</div>
+          <h3>正在加载行情数据…</h3>
+          <p>读取 data/market.json</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 配件报价库 -->
+    <section class="panel" data-tab="quotes">
+      <div class="hero small compact">
+        <p class="eyebrow">Channel Price Library</p>
+        <h1>配件<span class="grad">报价库</span></h1>
+        <p class="sub">基准价来自作者提供的批发报价单，再逐条对照各平台网购价核价；报价、配置生成、行情共用同一套价格中枢，价格有争议会标出「偏低 / 一致 / 偏高」。</p>
+      </div>
+      <div id="quotesRoot">
+        <div class="glass empty">
+          <div class="empty-ico">◌</div>
+          <h3>正在加载渠道报价…</h3>
+          <p>读取 data/zhuoxing-prices.json</p>
+        </div>
+      </div>
+      <div class="glass import-bar" id="importBar">
+        <div class="ib-copy">
+          <b>整表导入 · CSV / TXT</b>
+          <p class="muted">支持「配件名, 规格, 价格」三列，也支持整段粘贴（每行一条）。xlsx 请先在 Excel 里另存为 CSV。</p>
+        </div>
+        <label class="ghost import-btn">选择报价单<input type="file" id="importFile" accept=".csv,.txt,.tsv" hidden></label>
+        <span class="import-hint" id="importHint"></span>
+      </div>
+      <div class="glass dispute-box" id="disputeBox"></div>
+    </section>
+
+    <section class="panel" data-tab="game">
+      <div class="hero small">
+        <h1>配置<span class="grad">老虎机</span></h1>
+        <p class="sub">随机抽一台电脑：能点亮就轮到小浣熊开跳，点不亮就只好送走灭霸。</p>
+      </div>
+      <div class="slot-stage glass">
+        <div class="slot-character raccoon" id="raccoon">
+          <svg viewBox="0 0 220 260" aria-hidden="true">
+            <g class="rc-body">
+              <g class="rc-tail">
+                <path d="M150 186 q42 -4 48 -34 q12 24 -6 46 q-16 18 -42 18 z" fill="#7f92a6"/>
+                <path d="M170 172 q16 -1 24 -12" stroke="#f8fafc" stroke-width="7" fill="none" opacity=".85" stroke-linecap="round"/>
+                <path d="M178 190 q12 0 24 8" stroke="#f8fafc" stroke-width="6" fill="none" opacity=".65" stroke-linecap="round"/>
+              </g>
+              <ellipse class="rc-body-main" cx="110" cy="172" rx="56" ry="60"/>
+              <ellipse class="rc-belly" cx="110" cy="182" rx="34" ry="40"/>
+              <path class="rc-arm rc-arm-l" d="M62 150 q-32 6 -34 38 q14 -8 36 -16 z"/>
+              <path class="rc-arm rc-arm-r" d="M158 150 q32 6 34 38 q-14 -8 -36 -16 z"/>
+              <g class="rc-feet">
+                <ellipse class="rc-foot" cx="84" cy="226" rx="22" ry="11"/>
+                <ellipse class="rc-foot" cx="136" cy="226" rx="22" ry="11"/>
+              </g>
+              <circle class="rc-ear rc-ear-l" cx="64" cy="70" r="24"/>
+              <circle class="rc-ear-inner" cx="64" cy="70" r="12"/>
+              <circle class="rc-ear rc-ear-r" cx="156" cy="70" r="24"/>
+              <circle class="rc-ear-inner" cx="156" cy="70" r="12"/>
+              <ellipse class="rc-head" cx="110" cy="108" rx="56" ry="48"/>
+              <path class="rc-mask" d="M56 100 q24 -22 54 -4 q30 -18 54 4 q-12 26 -54 18 q-42 8 -54 -18 z"/>
+              <ellipse class="rc-eye rc-eye-l" cx="86" cy="104" rx="11" ry="10"/>
+              <circle class="rc-pupil" cx="86" cy="104" r="5"/>
+              <ellipse class="rc-eye rc-eye-r" cx="134" cy="104" rx="11" ry="10"/>
+              <circle class="rc-pupil" cx="134" cy="104" r="5"/>
+              <ellipse class="rc-snout" cx="110" cy="130" rx="22" ry="15"/>
+              <circle class="rc-nose" cx="110" cy="124" r="6"/>
+              <path class="rc-mouth" d="M100 132 q10 10 20 0" stroke="#1e293b" stroke-width="3" fill="none" stroke-linecap="round"/>
+              <circle cx="80" cy="136" r="6" fill="#fbcfe8" opacity=".7"/>
+              <circle cx="140" cy="136" r="6" fill="#fbcfe8" opacity=".7"/>
+            </g>
+          </svg>
+          <div class="speech" id="raccoonSpeech">抽到能点亮的，我就跳！</div>
+        </div>
+
+        <div class="slot-machine">
+          <div class="slot-frame">
+            <div class="slot-reels" id="slotReels">
+              <div class="reel" data-slot="cpu"><span>CPU</span><b>—</b></div>
+              <div class="reel" data-slot="gpu"><span>显卡</span><b>—</b></div>
+              <div class="reel" data-slot="mb"><span>主板</span><b>—</b></div>
+              <div class="reel" data-slot="ram"><span>内存</span><b>—</b></div>
+              <div class="reel" data-slot="psu"><span>电源</span><b>—</b></div>
+            </div>
+          </div>
+          <button class="primary" id="slotSpinBtn"><span class="btn-label">抽一套配置</span><span class="spinner"></span></button>
+          <p class="muted" id="slotStatus">点一下，看看是能点亮还是翻车</p>
+        </div>
+
+        <div class="slot-character thanos" id="thanos">
+          <svg viewBox="0 0 220 260" aria-hidden="true">
+            <g class="th-body">
+              <path class="th-cape" d="M44 232 q6 -96 66 -120 q60 24 66 120 z"/>
+              <ellipse class="th-armor" cx="110" cy="196" rx="58" ry="46"/>
+              <path class="th-shoulder" d="M52 170 q-18 10 -14 32 q18 -4 28 -14 z"/>
+              <path class="th-shoulder" d="M168 170 q18 10 14 32 q-18 -4 -28 -14 z"/>
+              <rect class="th-head" x="76" y="44" width="68" height="92" rx="34"/>
+              <path class="th-brow" d="M84 88 q26 -12 52 0"/>
+              <circle class="th-eye th-eye-l" cx="96" cy="96" r="4.5"/>
+              <circle class="th-eye th-eye-r" cx="124" cy="96" r="4.5"/>
+              <path class="th-chin" d="M84 118 q26 24 52 0 q-4 26 -26 26 q-22 0 -26 -26 z"/>
+              <path class="th-mouth" d="M98 122 q12 6 24 0"/>
+              <path class="th-armor-line" d="M54 178 q56 22 112 0"/>
+              <path class="th-armor-line2" d="M84 206 q26 -14 52 0"/>
+              <g class="th-gauntlet">
+                <path d="M168 190 q24 4 30 26 q-22 6 -36 -8 z" fill="#f59e0b"/>
+                <rect x="176" y="192" width="7" height="7" rx="2" fill="#a855f7"/>
+                <rect x="186" y="198" width="7" height="7" rx="2" fill="#ef4444"/>
+                <rect x="180" y="206" width="7" height="7" rx="2" fill="#3b82f6"/>
+              </g>
+            </g>
+          </svg>
+          <div class="speech" id="thanosSpeech"></div>
+        </div>
+      </div>
+      <div id="slotResult" class="slot-result"></div>
+    </section>
+
+    <!-- 本机检测 -->
+    <section class="panel" data-tab="detect">
+      <div class="hero small">
+        <h1>本机<span class="grad">体检</span></h1>
+        <p class="sub">读取当前电脑的 CPU、内存、显卡、主板、硬盘、系统，给出升级建议。数据只留在这台电脑。</p>
+      </div>
+      <div class="detect-box glass">
+        <div class="radar" id="radar"><span></span></div>
+        <div class="detect-copy">
+          <h3>一键扫描当前电脑</h3>
+          <p>Windows 下通过系统接口读取，无需安装驱动或上传数据。</p>
+          <button class="primary" id="detectBtn"><span class="btn-label">开始检测</span><span class="spinner"></span></button>
+          <p class="muted" id="detectStatus"></p>
+        </div>
+      </div>
+      <div class="detect-hero"><img class="detect-rem" src="/images/rem-scarf.jpg" alt="" draggable="false"></div>
+        <div id="detectResult"></div>
+    </section>
+
+    <!-- 参考配置 -->
+    <section class="panel" data-tab="reference">
+      <div class="hero small">
+        <h1>参考<span class="grad">配置库</span></h1>
+        <p class="sub">2000-25000 元价位参考配置；每条配件标明来源与获取时间（含抖音商城头部商家公开报道、微信小程序公开配置收录）。</p>
+      </div>
+      <div class="mk-head">
+        <h2>微信小程序装机配置</h2>
+        <p>来源：装机猫 / 装机DIY助手（微信小程序公开分享配置，UIAutomation 采集）</p>
+      </div>
+      <div class="ref-grid" id="wechatConfigs">
+        <div class="empty glass"><p class="muted">正在加载微信小程序配置…</p></div>
+      </div>
+      <div class="mk-head">
+        <h2>参考配置库</h2>
+        <p>2000-25000 元价位 · 来源逐条标注</p>
+      </div>
+      <div class="ref-grid" id="referenceList"></div>
+    </section>
+
+    <!-- 已保存 -->
+    <section class="panel" data-tab="saved">
+      <div class="hero small">
+        <h1>已保存的<span class="grad">配置单</span></h1>
+        <p class="sub">全部保存在本机，不会上传。</p>
+      </div>
+      <div class="ref-grid" id="savedList"></div>
+        <div id="savedCompareBox" class="saved-compare-box"></div>
+        <div class="saved-cmp-bar" id="savedCmpBar" hidden>
+          <span id="savedCmpCount"></span>
+          <button class="primary sm" data-saved-compare disabled>生成对比</button>
+          <button class="ghost sm" data-saved-clear>清空</button>
+        </div>
+    </section>
+  </main>
+
+  <nav class="tabbar" id="tabbar">
+    <button class="tab-btn active" data-tab="plan"><span>▦</span><em>配置</em></button>
+    <button class="tab-btn" data-tab="market"><span>◈</span><em>行情</em></button>
+    <button class="tab-btn" data-tab="quotes"><span>▤</span><em>报价</em></button>
+    <button class="tab-btn" data-tab="reference"><span>▥</span><em>参考</em></button>
+    <button class="tab-btn" data-tab="detect"><span>◉</span><em>检测</em></button>
+    <button class="tab-btn" data-tab="saved"><span>★</span><em>保存</em></button>
+  </nav>
+
+
+  <div class="welcome-mask" id="welcomeMask" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
+  <div class="welcome-card">
+    <button class="welcome-x" id="welcomeClose" aria-label="关闭">✕</button>
+    <div class="welcome-hero">
+      <div class="welcome-avatar-ring"><img id="welcomeAvatar" src="/images/rem.png" alt="头像" draggable="false"></div>
+      <div class="welcome-headtext">
+        <h2 class="welcome-title" id="welcomeTitle">装机这点事，落木来干。</h2>
+        <p class="welcome-line">你只管说预算和用途，比价、选型、避坑交给软件。</p>
+      </div>
+    </div>
+    <div class="welcome-actions">
+      <button class="welcome-cta" id="welcomeStart"><span>开始装机</span><i aria-hidden="true">→</i></button>
+      <button type="button" class="welcome-skip" id="welcomeSkip">先逛逛</button>
+          <label class="welcome-avatar-pick" title="换一个头像（本地保存）"><input type="file" id="avatarPick" accept="image/*" hidden>换头像</label>
+    </div>
+    <p class="welcome-tip">价格仅供参考，下单前请点开平台链接确认当前价与版本。</p>
+    <footer class="welcome-foot">
+      <button class="welcome-decl-btn" id="footerDisclaimer" type="button">免责声明</button>
+      <span>·</span>
+      <a class="welcome-douyin" id="douyinLink" href="https://www.douyin.com/search/落木装机" target="_blank" rel="noopener">去抖音看看是哪个落木做的 →</a>
+    </footer>
+    <div class="welcome-decl" id="welcomeDisclaimer" hidden>
+      <div class="welcome-decl-head"><strong>免责声明</strong><button class="ghost tiny" id="welcomeDeclClose" type="button">收起</button></div>
+      <ul><li>部分素材来自公开网络，经二次裁切/调色/矢量化处理；形象版权归原作者持有，保留公开查找路径。</li><li>素材仅作视觉装饰，不涉及售卖；若权利人提出异议，会在收到通知后下架或替换。</li><li>软件不绕过登录、不抓取登录后页面；平台价格来自用户登录后的公开搜索结果，或手工报价。</li><li>平台价存在地区、时段、型号版本差异，价格仅供参考；下单前请以平台实时页面与商家承诺为准。</li><li>软件不承诺最低价，也不替用户下单；因平台改价、缺货、活动规则造成的差价不承担责任。</li><li>配置建议由本地规则与公开数据计算，不构成购买保证；兼容性问题以下单时商家/厂商为准。</li><li>抖音仅作为作品进度与装机实拍的去向，本软件不诱导关注、不强制观看、不收集账号信息。</li></ul>
+    </div>
+  </div>
+</div>
+
+<div class="actbar" id="actbar" role="region" aria-label="常驻控制条">
+  <div class="ab-left">
+    <span class="ab-dot" id="abConn" aria-hidden="true"></span>
+    <span class="ab-state" id="abState">本机服务检测中</span>
+    <span class="ab-sep"></span>
+    <span class="ab-engine" id="abEngine">引擎 ·</span>
+  </div>
+  <div class="ab-mid" id="abQuery">说一句需求，开始装机</div>
+  <div class="ab-right">
+    <button class="ab-btn" id="abDecl" type="button">免责声明</button>
+    <button class="ab-btn" id="abSettings" type="button">设置</button>
+    <button class="ab-btn ab-cta" id="abPlan" type="button">生成配置单</button>
+  </div>
+</div>
+<aside class="drawer" id="declDrawer" aria-hidden="true" aria-label="免责声明">
+  <div class="drawer-head"><h3>免责声明</h3><button class="ghost tiny" id="declDrawerClose" type="button">关闭</button></div>
+  <div class="drawer-body"><ol><li>部分素材来自公开网络，经二次裁切/调色/矢量化处理；形象版权归原作者持有，保留公开查找路径。</li><li>素材仅作视觉装饰，不涉及售卖；若权利人提出异议，会在收到通知后下架或替换。</li><li>软件不绕过登录、不抓取登录后页面；平台价格来自用户登录后的公开搜索结果，或手工报价。</li><li>平台价存在地区、时段、型号版本差异，价格仅供参考；下单前请以平台实时页面与商家承诺为准。</li><li>软件不承诺最低价，也不替用户下单；因平台改价、缺货、活动规则造成的差价不承担责任。</li><li>配置建议由本地规则与公开数据计算，不构成购买保证；兼容性问题以下单时商家/厂商为准。</li><li>抖音仅作为作品进度与装机实拍的去向，本软件不诱导关注、不强制观看、不收集账号信息。</li></ol></div>
+</aside>
+<aside class="drawer" id="settingsDrawer" aria-hidden="true" aria-label="设置与帮助">
+  <div class="drawer-head"><h3>设置与帮助</h3><button class="ghost tiny" id="settingsDrawerClose" type="button">关闭</button></div>
+  <div class="drawer-body">
+    <section class="set-group"><h4>平台与登录</h4><p class="muted">在左侧「平台接入」勾选并登录；未登录时只能生成参考配置。</p><div id="setPlatforms" class="set-plats"></div></section>
+    <section class="set-group"><h4>数据保存</h4><p class="muted">抓价记录与配置单保存在本机数据目录，可打开查看或导出。</p><button class="ghost tiny" id="setOpenData" type="button">打开数据目录</button></section>
+    <section class="set-group"><h4>外观与无障碍</h4>
+      <label class="switch-line"><input type="checkbox" id="setReduceMotion"> 减少动效</label>
+      <label class="switch-line"><input type="checkbox" id="setReduceTrans"> 降低透明度（关闭玻璃模糊）</label>
+      <label class="switch-line perf-line"><span>流畅度（目标 120fps）</span>
+        <select id="setPerf" class="perf-select" aria-label="流畅度">
+          <option value="auto">自动 · 按实测帧率调节</option>
+          <option value="high">高画质 · 全玻璃特效</option>
+          <option value="mid">均衡 · 去掉小件模糊</option>
+          <option value="low">省电 · 关闭模糊与动画</option>
+        </select>
+      </label>
+      <p class="muted perf-tip" id="setPerfTip">当前实测：-- fps</p>
+    </section>
+    <section class="set-group"><h4>快捷键</h4><ul class="kbd-list"><li><kbd>Ctrl</kbd>+<kbd>Enter</kbd> 生成配置单</li><li><kbd>Esc</kbd> 关闭浮层</li><li><kbd>Alt</kbd>+<kbd>1</kbd> 回到装机</li><li><kbd>Alt</kbd>+<kbd>2</kbd> 行情</li></ul></section>
+    <section class="set-group"><h4>关于</h4><p class="muted">Rem 装机参谋 v2.9.2 · 本地优先 · 数据不上传</p><p class="muted">字体：思源黑体 Noto Sans SC（SIL OFL 1.1）。</p></section>
+  </div>
+</aside>
+<div class="toast" id="toast"></div>
+  
+  <script type="module" src="/app.js"></script>
+  <script type="module" src="/ui/components.js"></script>
+  <script type="module" src="/ui/live-panel.js"></script>
+  <script type="module" src="/ui/shell.js"></script>
+</body>
+</html>
